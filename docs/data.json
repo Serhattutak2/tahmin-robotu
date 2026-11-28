@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:44:16.822Z",
+ "generatedAt": "2026-11-28T20:14:16.908Z",
  "strategy": {
   "minEdge": 0.04,
   "maxOdds": 10,
@@ -5910,9 +5910,9 @@
    "est": 1.95,
    "odds": null,
    "p": 0.515,
-   "status": "pending",
-   "score": "",
-   "profit": null
+   "status": "lost",
+   "score": "2-2",
+   "profit": -1
   },
   {
    "id": "pm-lal-elc-mad-2026-11-28#ftall",
@@ -5932,9 +5932,9 @@
    "est": 1.5,
    "odds": null,
    "p": 0.674,
-   "status": "pending",
-   "score": "",
-   "profit": null
+   "status": "won",
+   "score": "2-3",
+   "profit": 0.53
   },
   {
    "id": "pm-jap-zel-fct1-2026-11-29#ftall",
@@ -6211,9 +6211,9 @@
    "kar": -4
   },
   "2026-11-28": {
-   "n": 5,
-   "tutan": 2,
-   "kar": -1.53
+   "n": 7,
+   "tutan": 3,
+   "kar": -2.03
   }
  },
  "kârEğrisi": [
@@ -6394,10 +6394,10 @@
   },
   {
    "d": "2026-11-28",
-   "football": 3.14,
+   "football": 2.47,
    "basketball": 1.3,
    "volleyball": 0,
-   "n": 60
+   "n": 64
   }
  ],
  "pastDays": [
@@ -6435,14 +6435,14 @@
    "kar": -7
   },
   "canli": {
-   "n": 1014,
+   "n": 1016,
    "tutan": 693,
-   "kar": -70.2
+   "kar": -72.2
   },
   "futbol-tum": {
-   "n": 551,
-   "tutan": 356,
-   "kar": -53.3
+   "n": 555,
+   "tutan": 358,
+   "kar": -53.9
   },
   "voley": {
    "n": 21,
@@ -6532,9 +6532,9 @@
    "neden": "yeterli veri yok, açık (gölge kayıt sürüyor)"
   },
   "canli": {
-   "n": 1014,
+   "n": 1016,
    "tutan": 693,
-   "kar": 31.1,
+   "kar": 29.1,
    "clvN": 1,
    "clv100": 3.1,
    "açık": true,
@@ -6550,9 +6550,9 @@
    "neden": "kapanış oranına göre değer var ya da belirsiz"
   },
   "futbol-tum": {
-   "n": 178,
-   "tutan": 95,
-   "kar": -9.3,
+   "n": 182,
+   "tutan": 97,
+   "kar": -9.8,
    "clvN": 0,
    "clv100": null,
    "açık": true,
@@ -6709,922 +6709,6 @@
  ],
  "matches": [
   {
-   "id": "fd-I1-2026-11-28-Inter-Genoa",
-   "sport": "football",
-   "league": "Serie A",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Inter",
-   "away": "Genoa",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "I1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.9347,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.3,
-    "odds": 1.04,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.3
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 1.3
-    }
-   ],
-   "price": {
-    "ev": 0.041410050251256436,
-    "p": 0.799,
-    "key": "MS1",
-    "label": "MS 1",
-    "odds": 1.33,
-    "minPlay": 1.3,
-    "b365": 1.3,
-    "book": "en yüksek oran",
-    "rule": "fiyat",
-    "b365ok": true,
-    "strong": false,
-    "first": 1.33,
-    "move": "sabit"
-   },
-   "ftall": {
-    "rule": "ftall",
-    "key": "A35",
-    "pmId": null,
-    "pmIdx": null,
-    "label": "3,5 Alt",
-    "minPlay": 1.7,
-    "odds": null,
-    "b365": null,
-    "side": null,
-    "line": null,
-    "kayit": true
-   }
-  },
-  {
-   "id": "fd-F1-2026-11-28-Le_Havre-Strasbourg",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Le Havre",
-   "away": "Strasbourg",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "F1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7337,
-    "lowOdds": false,
-    "key": "X2",
-    "label": "Deplasman kaybetmez (X2)",
-    "minPlay": 1.39,
-    "odds": 1.33,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.39
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.82
-    }
-   ],
-   "price": {
-    "ev": 0.03047738693467328,
-    "p": 0.4673,
-    "key": "MS2",
-    "label": "MS 2",
-    "odds": 2.25,
-    "minPlay": 2.18,
-    "b365": 2.2,
-    "book": "en yüksek oran",
-    "rule": "fiyat",
-    "b365ok": true,
-    "strong": false
-   },
-   "ftall": {
-    "rule": "ftall",
-    "key": "U25",
-    "pmId": null,
-    "pmIdx": null,
-    "label": "2,5 Üst",
-    "minPlay": 1.81,
-    "odds": null,
-    "b365": null,
-    "side": null,
-    "line": null,
-    "kayit": true
-   },
-   "legs": [
-    {
-     "key": "X2",
-     "label": "Deplasman kaybetmez (X2)",
-     "mp": 0.7337,
-     "odds": 1.33,
-     "minPlay": 1.39
-    }
-   ]
-  },
-  {
-   "id": "fd-F1-2026-11-28-Le_Mans-Lille",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Le Mans",
-   "away": "Lille",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "F1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.731,
-    "lowOdds": true,
-    "key": "X2",
-    "label": "Deplasman kaybetmez (X2)",
-    "minPlay": 1.4,
-    "odds": 1.26,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.42
-    },
-    {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.86
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "MS2",
-    "label": "Lille kazanır (MS 2)",
-    "p": 0.49,
-    "est": 2.05,
-    "estReal": true,
-    "book": "bet365",
-    "val": 0.004,
-    "odds": null,
-    "minPlay": 2.1,
-    "slug": "fl1-lmf-lil-2026-11-28",
-    "goals": [
-     1,
-     1.51
-    ]
-   },
-   "price": {
-    "rule": "fiyat",
-    "key": "MS2",
-    "pmId": null,
-    "pmIdx": null,
-    "label": "MS 2",
-    "minPlay": 2.09,
-    "odds": 2.1,
-    "b365": 2.05,
-    "side": null,
-    "line": null,
-    "kayit": true
-   }
-  },
-  {
-   "id": "fd-F1-2026-11-28-Nice-Troyes",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Nice",
-   "away": "Troyes",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "F1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.806,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.3,
-    "odds": 1.17,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.35
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.78
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "MS1",
-    "label": "Nice kazanır (MS 1)",
-    "p": 0.595,
-    "est": 1.67,
-    "estReal": true,
-    "book": "bet365",
-    "val": -0.006,
-    "odds": null,
-    "minPlay": 1.73,
-    "slug": "fl1-ogc-tro-2026-11-28",
-    "goals": [
-     1.96,
-     1.03
-    ]
-   }
-  },
-  {
-   "id": "fd-F1-2026-11-28-Paris_SG-Lorient",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Paris SG",
-   "away": "Lorient",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "F1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.9236,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.3,
-    "odds": 1.01,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.3
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 1.31
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "U25",
-    "label": "2,5 Üst",
-    "p": 0.665,
-    "est": 1.44,
-    "estReal": true,
-    "book": "bet365",
-    "val": -0.042,
-    "odds": null,
-    "minPlay": 1.55,
-    "slug": null,
-    "goals": [
-     2.76,
-     0.63
-    ]
-   }
-  },
-  {
-   "id": "fd-B1-2026-11-28-Charleroi-Beveren",
-   "sport": "football",
-   "league": "Belçika Pro League",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Charleroi",
-   "away": "Beveren",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "B1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7921,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.3,
-    "odds": 1.11,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.35
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.74
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "MS1",
-    "label": "Charleroi kazanır (MS 1)",
-    "p": 0.661,
-    "est": 1.5,
-    "estReal": true,
-    "book": "bet365",
-    "val": -0.008,
-    "odds": null,
-    "minPlay": 1.56,
-    "slug": "bel1-rch-bev-2026-11-28",
-    "goals": [
-     2.12,
-     0.91
-    ]
-   }
-  },
-  {
-   "id": "fd-B1-2026-11-28-Lommel_SK-Waregem",
-   "sport": "football",
-   "league": "Belçika Pro League",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Lommel SK",
-   "away": "Waregem",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "B1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7376,
-    "lowOdds": true,
-    "key": "12",
-    "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.38,
-    "odds": 1.24,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.42
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.69
-    }
-   ],
-   "price": {
-    "ev": 0.09352475247524761,
-    "p": 0.4554,
-    "key": "MS2",
-    "label": "MS 2",
-    "odds": 2.45,
-    "minPlay": 2.24,
-    "b365": 2.4,
-    "book": "en yüksek oran",
-    "rule": "fiyat",
-    "b365ok": true,
-    "strong": true,
-    "first": 2.45,
-    "move": "sabit"
-   }
-  },
-  {
-   "id": "fd-SP1-2026-11-28-Real_Madrid-Alaves",
-   "sport": "football",
-   "league": "La Liga",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Alaves",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "SP1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.9543,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.3,
-    "odds": 1,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.3
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 1.3
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "A35",
-    "label": "3,5 Alt",
-    "p": 0.482,
-    "est": 2.15,
-    "estReal": true,
-    "book": "bet365",
-    "val": 0.037,
-    "odds": null,
-    "minPlay": 2.14,
-    "slug": "lal-rea-ala-2026-11-28",
-    "goals": [
-     3.2,
-     0.55
-    ]
-   }
-  },
-  {
-   "id": "fd-SP2-2026-11-28-Valladolid-Sociedad_B",
-   "sport": "football",
-   "league": "La Liga 2",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Valladolid",
-   "away": "Sociedad B",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "SP2",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7731,
-    "lowOdds": true,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.32,
-    "odds": 1.16,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.35
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.77
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "U25",
-    "label": "2,5 Üst",
-    "p": 0.579,
-    "est": 1.65,
-    "estReal": true,
-    "book": "bet365",
-    "val": -0.045,
-    "odds": null,
-    "minPlay": 1.78,
-    "slug": null,
-    "goals": [
-     1.88,
-     1.11
-    ]
-   }
-  },
-  {
-   "id": "fd-N1-2026-11-28-Cambuur-Sparta_Rotterdam",
-   "sport": "football",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Cambuur",
-   "away": "Sparta Rotterdam",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": "N1",
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7591,
-    "lowOdds": true,
-    "key": "12",
-    "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.34,
-    "odds": 1.22,
-    "estOdds": null,
-    "value": false,
-    "book": "bet365"
-   },
-   "alts": [
-    {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.5
-    },
-    {
-     "label": "2,5 Üst",
-     "minPlay": 1.53
-    }
-   ],
-   "ftall": {
-    "rule": "ftall",
-    "v": 2,
-    "key": "U25",
-    "label": "2,5 Üst",
-    "p": 0.681,
-    "est": 1.4,
-    "estReal": true,
-    "book": "bet365",
-    "val": -0.047,
-    "odds": null,
-    "minPlay": 1.51,
-    "slug": null,
-    "goals": [
-     1.88,
-     1.59
-    ]
-   }
-  },
-  {
-   "id": "pm-cbb-brown-airf-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Brown Bears",
-   "away": "Air Force Falcons",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7404679_1",
-    "pmId": "7404679",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 4.5,
-    "label": "Brown Bears +4,5 handikap",
-    "minPlay": 1.76,
-    "odds": 1.71,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Air Force Falcons kazanır",
-     "minPlay": 1.78
-    },
-    {
-     "label": "Toplam sayı 157,5 Üst",
-     "minPlay": 1.82
-    },
-    {
-     "label": "Air Force Falcons -1,5 handikap",
-     "minPlay": 1.86
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-semst-umkc-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Southeast Missouri State Redhawks",
-   "away": "Kansas City Roos",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7030771_1",
-    "pmId": "7030771",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Kansas City Roos kazanır",
-    "minPlay": 1.89,
-    "odds": 1.83,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 147,5 Alt",
-     "minPlay": 1.89
-    },
-    {
-     "label": "Southeast Missouri State Redhawks +2,5 handikap",
-     "minPlay": 1.94
-    },
-    {
-     "label": "Kansas City Roos -1,5 handikap",
-     "minPlay": 2.02
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-nill-eill-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Northern Illinois Huskies",
-   "away": "Eastern Illinois Panthers",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7407908_1",
-    "pmId": "7407908",
-    "pmIdx": 1,
-    "kind": "total",
-    "line": 147.5,
-    "label": "Toplam sayı 147,5 Alt",
-    "minPlay": 1.46,
-    "odds": 1.42,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Eastern Illinois Panthers +12,5 handikap",
-     "minPlay": 1.76
-    },
-    {
-     "label": "Eastern Illinois Panthers +11,5 handikap",
-     "minPlay": 1.91
-    },
-    {
-     "label": "Toplam sayı 139,5 Alt",
-     "minPlay": 1.98
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-utrgv-unlv-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Texas-Rio Grande Valley Vaqueros",
-   "away": "UNLV Runnin' Rebels",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7409157_1",
-    "pmId": "7409157",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 12.5,
-    "label": "Texas-Rio Grande Valley Vaqueros +12,5 handikap",
-    "minPlay": 1.76,
-    "odds": 1.71,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 147,5 Üst",
-     "minPlay": 1.86
-    },
-    {
-     "label": "Toplam sayı 149,5 Üst",
-     "minPlay": 1.93
-    },
-    {
-     "label": "Toplam sayı 151,5 Alt",
-     "minPlay": 1.96
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-den-nmxst-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Denver Pioneers",
-   "away": "New Mexico State Aggies",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7406892_1",
-    "pmId": "7406892",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 1.5,
-    "label": "New Mexico State Aggies +1,5 handikap",
-    "minPlay": 1.61,
-    "odds": 1.56,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "New Mexico State Aggies kazanır",
-     "minPlay": 1.69
-    },
-    {
-     "label": "New Mexico State Aggies -2,5 handikap",
-     "minPlay": 1.87
-    },
-    {
-     "label": "Toplam sayı 141,5 Alt",
-     "minPlay": 1.87
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-librty-ncw-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Liberty Flames",
-   "away": "UNCW Seahawks",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7030821_1",
-    "pmId": "7030821",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "UNCW Seahawks kazanır",
-    "minPlay": 1.57,
-    "odds": 1.53,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Liberty Flames +6,5 handikap",
-     "minPlay": 1.76
-    },
-    {
-     "label": "UNCW Seahawks -2,5 handikap",
-     "minPlay": 1.79
-    },
-    {
-     "label": "Liberty Flames +5,5 handikap",
-     "minPlay": 1.84
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-will-coast-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Western Illinois Leathernecks",
-   "away": "Coastal Carolina Chanticleers",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7407679_1",
-    "pmId": "7407679",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 13.5,
-    "label": "Western Illinois Leathernecks +13,5 handikap",
-    "minPlay": 1.73,
-    "odds": 1.68,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Coastal Carolina Chanticleers -9,5 handikap",
-     "minPlay": 1.78
-    },
-    {
-     "label": "Coastal Carolina Chanticleers -10,5 handikap",
-     "minPlay": 1.91
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-toledo-valp-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Toledo Rockets",
-   "away": "Valparaiso Beacons",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7030848_1",
-    "pmId": "7030848",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Valparaiso Beacons kazanır",
-    "minPlay": 1.6,
-    "odds": 1.55,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Valparaiso Beacons -2,5 handikap",
-     "minPlay": 1.72
-    },
-    {
-     "label": "Toledo Rockets +6,5 handikap",
-     "minPlay": 1.78
-    },
-    {
-     "label": "Valparaiso Beacons -3,5 handikap",
-     "minPlay": 1.84
-    }
-   ]
-  },
-  {
-   "id": "pm-cwbb-stmn-cabap-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "St. Thomas (MN) Tommies",
-   "away": "California Baptist Lancers (W)",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "California Baptist Lancers (W) kazanır",
-    "minPlay": 1.37,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-det-drake-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Detroit Titans",
-   "away": "Drake Bulldogs (W)",
-   "dayKey": "2026-11-28",
-   "date": "2026-11-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Drake Bulldogs (W) kazanır",
-    "minPlay": 1.44,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "fd-P1-2026-11-28-Guimaraes-Estrela",
    "sport": "football",
    "league": "Portekiz Primeira Liga",
@@ -7702,12 +6786,12 @@
    },
    "alts": [
     {
-     "label": "Buffalo Bulls +7,5 handikap",
+     "label": "Towson Tigers -1,5 handikap",
      "minPlay": 1.67
     },
     {
-     "label": "Towson Tigers -1,5 handikap",
-     "minPlay": 1.69
+     "label": "Buffalo Bulls +7,5 handikap",
+     "minPlay": 1.67
     },
     {
      "label": "Towson Tigers -2,5 handikap",
@@ -7727,28 +6811,28 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7403409_1",
-    "pmId": "7403409",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 5.5,
-    "label": "Merrimack College Warriors +5,5 handikap",
-    "minPlay": 1.57,
-    "odds": 1.53,
+    "key": "PM_7403492_0",
+    "pmId": "7403492",
+    "pmIdx": 0,
+    "kind": "total",
+    "line": 117.5,
+    "label": "Toplam sayı 117,5 Üst",
+    "minPlay": 1.53,
+    "odds": 1.48,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
+    {
+     "label": "Merrimack College Warriors +5,5 handikap",
+     "minPlay": 1.57
+    },
     {
      "label": "Merrimack College Warriors +3,5 handikap",
      "minPlay": 1.72
     },
     {
      "label": "Hofstra Pride +2,5 handikap",
-     "minPlay": 1.76
-    },
-    {
-     "label": "Toplam sayı 127,5 Alt",
      "minPlay": 1.76
     }
    ]
@@ -7778,15 +6862,15 @@
    "alts": [
     {
      "label": "North Texas Mean Green +7,5 handikap",
-     "minPlay": 1.75
+     "minPlay": 1.78
     },
     {
      "label": "Boise State Broncos -3,5 handikap",
      "minPlay": 1.79
     },
     {
-     "label": "Toplam sayı 151,5 Üst",
-     "minPlay": 1.86
+     "label": "Toplam sayı 155,5 Alt",
+     "minPlay": 1.82
     }
    ]
   },
@@ -7823,9 +6907,9 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
-    "label": "Charlotte 49ers (W) kazanır",
-    "minPlay": 1.79,
+    "key": "HOME",
+    "label": "Texas A&M Aggies kazanır",
+    "minPlay": 1.44,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -7849,23 +6933,23 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Furman Paladins kazanır",
-    "minPlay": 1.4,
-    "odds": 1.36,
+    "minPlay": 1.42,
+    "odds": 1.38,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
      "label": "Austin Peay Governors +8,5 handikap",
-     "minPlay": 1.82
+     "minPlay": 1.78
     },
     {
      "label": "Toplam sayı 152,5 Alt",
-     "minPlay": 1.91
+     "minPlay": 1.87
     },
     {
-     "label": "Furman Paladins -6,5 handikap",
-     "minPlay": 1.96
+     "label": "Austin Peay Governors +7,5 handikap",
+     "minPlay": 1.89
     }
    ]
   },
@@ -7881,29 +6965,29 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7408092_0",
-    "pmId": "7408092",
-    "pmIdx": 0,
+    "key": "PM_7408091_1",
+    "pmId": "7408091",
+    "pmIdx": 1,
     "kind": "spread",
-    "line": -12.5,
-    "label": "San Diego Toreros -12,5 handikap",
-    "minPlay": 1.86,
-    "odds": 1.8,
+    "line": 16.5,
+    "label": "Northern Colorado Bears +16,5 handikap",
+    "minPlay": 1.73,
+    "odds": 1.68,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
+     "label": "San Diego Toreros -12,5 handikap",
+     "minPlay": 1.86
+    },
+    {
      "label": "Toplam sayı 145,5 Üst",
      "minPlay": 1.89
     },
     {
-     "label": "Northern Colorado Bears +14,5 handikap",
-     "minPlay": 1.96
-    },
-    {
-     "label": "Toplam sayı 146,5 Üst",
-     "minPlay": 2.02
+     "label": "Toplam sayı 148,5 Alt",
+     "minPlay": 1.91
     }
    ]
   },
@@ -7931,16 +7015,16 @@
    },
    "alts": [
     {
-     "label": "Massachusetts-Lowell River Hawks +6,5 handikap",
-     "minPlay": 1.7
-    },
-    {
-     "label": "Massachusetts-Lowell River Hawks +5,5 handikap",
-     "minPlay": 1.78
-    },
-    {
      "label": "Toplam sayı 140,5 Üst",
      "minPlay": 1.82
+    },
+    {
+     "label": "American Eagles -2,5 handikap",
+     "minPlay": 1.86
+    },
+    {
+     "label": "Toplam sayı 141,5 Üst",
+     "minPlay": 1.91
     }
    ]
   },
@@ -7968,16 +7052,16 @@
    },
    "alts": [
     {
+     "label": "Utah Valley Wolverines -1,5 handikap",
+     "minPlay": 1.53
+    },
+    {
      "label": "San Jose State Spartans +7,5 handikap",
      "minPlay": 1.79
     },
     {
      "label": "Toplam sayı 155,5 Alt",
-     "minPlay": 1.82
-    },
-    {
-     "label": "Toplam sayı 154,5 Alt",
-     "minPlay": 1.93
+     "minPlay": 1.79
     }
    ]
   },
@@ -7998,8 +7082,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Stony Brook Seawolves kazanır",
-    "minPlay": 1.48,
-    "odds": 1.44,
+    "minPlay": 1.45,
+    "odds": 1.41,
     "unverified": true,
     "rule": "test"
    },
@@ -8009,12 +7093,12 @@
      "minPlay": 1.7
     },
     {
-     "label": "Stony Brook Seawolves -4,5 handikap",
-     "minPlay": 1.79
+     "label": "Delaware Fightin' Blue Hens +8,5 handikap",
+     "minPlay": 1.75
     },
     {
-     "label": "Toplam sayı 135,5 Üst",
-     "minPlay": 1.91
+     "label": "Stony Brook Seawolves -4,5 handikap",
+     "minPlay": 1.78
     }
    ]
   },
@@ -8043,15 +7127,15 @@
    "alts": [
     {
      "label": "Drexel Dragons -3,5 handikap",
-     "minPlay": 1.81
+     "minPlay": 1.79
     },
     {
-     "label": "Mount St. Mary's Mountaineers +5,5 handikap",
-     "minPlay": 1.96
+     "label": "Toplam sayı 135,5 Üst",
+     "minPlay": 1.91
     },
     {
-     "label": "Drexel Dragons -4,5 handikap",
-     "minPlay": 1.98
+     "label": "Toplam sayı 138,5 Alt",
+     "minPlay": 1.91
     }
    ]
   },
@@ -8084,11 +7168,11 @@
      "minPlay": 1.38
     },
     {
-     "label": "Toplam sayı 133,5 Üst",
-     "minPlay": 1.79
+     "label": "McNeese State Cowboys -6,5 handikap",
+     "minPlay": 1.82
     },
     {
-     "label": "McNeese State Cowboys -6,5 handikap",
+     "label": "Toplam sayı 133,5 Üst",
      "minPlay": 1.82
     }
    ]
@@ -8110,23 +7194,23 @@
     "pmIdx": 0,
     "kind": "side",
     "label": "Tennessee Tech Golden Eagles kazanır",
-    "minPlay": 1.5,
-    "odds": 1.46,
+    "minPlay": 1.49,
+    "odds": 1.45,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
-     "label": "Eastern Kentucky Colonels +7,5 handikap",
-     "minPlay": 1.81
+     "label": "Tennessee Tech Golden Eagles -3,5 handikap",
+     "minPlay": 1.78
     },
     {
      "label": "Tennessee Tech Golden Eagles -4,5 handikap",
-     "minPlay": 1.82
+     "minPlay": 1.79
     },
     {
-     "label": "Toplam sayı 170,5 Alt",
-     "minPlay": 1.91
+     "label": "Eastern Kentucky Colonels +7,5 handikap",
+     "minPlay": 1.84
     }
    ]
   },
@@ -8155,7 +7239,7 @@
    "alts": [
     {
      "label": "Maine Black Bears +8,5 handikap",
-     "minPlay": 1.78
+     "minPlay": 1.76
     },
     {
      "label": "Toplam sayı 135,5 Alt",
@@ -8254,12 +7338,12 @@
      "minPlay": 1.58
     },
     {
-     "label": "Monmouth Hawks +8,5 handikap",
-     "minPlay": 1.6
-    },
-    {
      "label": "Monmouth Hawks +6,5 handikap",
      "minPlay": 1.73
+    },
+    {
+     "label": "Saint Joseph's Hawks -2,5 handikap",
+     "minPlay": 1.78
     }
    ]
   },
@@ -8383,10 +7467,10 @@
     },
     "slug": "nba-orl-was-2026-11-28",
     "label": "Toplam sayı 227,5 Alt",
-    "p": 0.7169347298548969,
-    "est": 1.33,
-    "minPlay": 1.44,
-    "odds": 1.39,
+    "p": 0.7037535004289074,
+    "est": 1.35,
+    "minPlay": 1.46,
+    "odds": 1.42,
     "unverified": true,
     "rule": "test"
    },
@@ -8406,7 +7490,7 @@
    "bet": {
     "key": "HOME",
     "label": "Rutgers Scarlet Knights kazanır",
-    "minPlay": 1.7,
+    "minPlay": 1.62,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8425,18 +7509,22 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7408457_1",
-    "pmId": "7408457",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 15.5,
-    "label": "VMI Keydets +15,5 handikap",
-    "minPlay": 1.87,
-    "odds": 1.82,
+    "key": "PM_7408499_0",
+    "pmId": "7408499",
+    "pmIdx": 0,
+    "kind": "total",
+    "line": 146.5,
+    "label": "Toplam sayı 146,5 Üst",
+    "minPlay": 1.79,
+    "odds": 1.74,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
+    {
+     "label": "VMI Keydets +15,5 handikap",
+     "minPlay": 1.87
+    },
     {
      "label": "Richmond Spiders -13,5 handikap",
      "minPlay": 1.87
@@ -8444,10 +7532,6 @@
     {
      "label": "Toplam sayı 148,5 Üst",
      "minPlay": 1.94
-    },
-    {
-     "label": "Toplam sayı 150,5 Alt",
-     "minPlay": 1.96
     }
    ]
   },
@@ -8484,8 +7568,8 @@
      "minPlay": 1.81
     },
     {
-     "label": "Toplam sayı 148,5 Alt",
-     "minPlay": 1.86
+     "label": "Toplam sayı 144,5 Üst",
+     "minPlay": 1.84
     }
    ]
   },
@@ -8578,7 +7662,7 @@
    "bet": {
     "key": "HOME",
     "label": "Saint Louis Billikens kazanır",
-    "minPlay": 1.4,
+    "minPlay": 1.42,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8599,7 +7683,7 @@
    "bet": {
     "key": "HOME",
     "label": "Purdue Fort Wayne Mastodons kazanır",
-    "minPlay": 1.67,
+    "minPlay": 1.69,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8651,18 +7735,22 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7408582_0",
-    "pmId": "7408582",
-    "pmIdx": 0,
+    "key": "PM_7408583_1",
+    "pmId": "7408583",
+    "pmIdx": 1,
     "kind": "spread",
-    "line": -11.5,
-    "label": "Santa Clara Broncos -11,5 handikap",
-    "minPlay": 1.48,
-    "odds": 1.44,
+    "line": 25.5,
+    "label": "Utah Tech Trailblazers +25,5 handikap",
+    "minPlay": 1.33,
+    "odds": 1.29,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
+    {
+     "label": "Toplam sayı 177,5 Alt",
+     "minPlay": 1.36
+    },
     {
      "label": "Toplam sayı 157,5 Üst",
      "minPlay": 1.53
@@ -8670,10 +7758,6 @@
     {
      "label": "Utah Tech Trailblazers +21,5 handikap",
      "minPlay": 1.6
-    },
-    {
-     "label": "Utah Tech Trailblazers +19,5 handikap",
-     "minPlay": 1.69
     }
    ]
   },
@@ -8689,22 +7773,17 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7409731_1",
-    "pmId": "7409731",
+    "key": "PM_7030712_1",
+    "pmId": "7030712",
     "pmIdx": 1,
-    "kind": "spread",
-    "line": 1.5,
-    "label": "Charleston Southern Buccaneers +1,5 handikap",
-    "minPlay": 1.78,
-    "odds": 1.72,
+    "kind": "side",
+    "label": "Charleston Southern Buccaneers kazanır",
+    "minPlay": 1.89,
+    "odds": 1.83,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
-    {
-     "label": "Charleston Southern Buccaneers kazanır",
-     "minPlay": 1.89
-    },
     {
      "label": "Toplam sayı 151,5 Alt",
      "minPlay": 1.93
@@ -8712,6 +7791,10 @@
     {
      "label": "Charleston Southern Buccaneers -1,5 handikap",
      "minPlay": 1.93
+    },
+    {
+     "label": "Morehead State Eagles +2,5 handikap",
+     "minPlay": 1.94
     }
    ]
   },
@@ -8747,7 +7830,7 @@
      "minPlay": 1.66
     },
     {
-     "label": "San Francisco Dons -7,5 handikap",
+     "label": "Bethune-Cookman Wildcats +11,5 handikap",
      "minPlay": 1.75
     }
    ]
@@ -8766,7 +7849,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Connecticut Huskies (W) kazanır",
-    "minPlay": 1.43,
+    "minPlay": 1.42,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8787,7 +7870,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Saint Mary's Gaels (W) kazanır",
-    "minPlay": 1.67,
+    "minPlay": 1.72,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8833,23 +7916,23 @@
     "kind": "spread",
     "line": 20.5,
     "label": "South Carolina State Bulldogs +20,5 handikap",
-    "minPlay": 1.7,
-    "odds": 1.65,
+    "minPlay": 1.73,
+    "odds": 1.68,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
      "label": "South Carolina State Bulldogs +19,5 handikap",
-     "minPlay": 1.81
+     "minPlay": 1.79
+    },
+    {
+     "label": "Toplam sayı 144,5 Alt",
+     "minPlay": 1.84
     },
     {
      "label": "Duquesne Dukes -16,5 handikap",
-     "minPlay": 1.86
-    },
-    {
-     "label": "South Carolina State Bulldogs +18,5 handikap",
-     "minPlay": 1.94
+     "minPlay": 1.87
     }
    ]
   },
@@ -8865,9 +7948,9 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "HOME",
-    "label": "San Diego State Aztecs kazanır",
-    "minPlay": 1.69,
+    "key": "AWAY",
+    "label": "Stanford Cardinal (W) kazanır",
+    "minPlay": 1.63,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -8886,29 +7969,28 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7408525_1",
-    "pmId": "7408525",
+    "key": "PM_7030709_1",
+    "pmId": "7030709",
     "pmIdx": 1,
-    "kind": "spread",
-    "line": 13.5,
-    "label": "California Golden Bears +13,5 handikap",
-    "minPlay": 1.36,
-    "odds": 1.32,
+    "kind": "side",
+    "label": "Minnesota Golden Gophers kazanır",
+    "minPlay": 1.46,
+    "odds": 1.42,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
-     "label": "Minnesota Golden Gophers kazanır",
-     "minPlay": 1.46
+     "label": "California Golden Bears +11,5 handikap",
+     "minPlay": 1.51
     },
     {
-     "label": "California Golden Bears +9,5 handikap",
-     "minPlay": 1.7
+     "label": "California Golden Bears +8,5 handikap",
+     "minPlay": 1.76
     },
     {
-     "label": "Toplam sayı 139,5 Üst",
-     "minPlay": 1.72
+     "label": "California Golden Bears +7,5 handikap",
+     "minPlay": 1.84
     }
    ]
   },
@@ -8937,16 +8019,16 @@
    },
    "alts": [
     {
+     "label": "Toplam sayı 146,5 Üst",
+     "minPlay": 1.79
+    },
+    {
      "label": "Notre Dame Fighting Irish -28,5 handikap",
      "minPlay": 1.84
     },
     {
      "label": "Stonehill Skyhawks +30,5 handikap",
      "minPlay": 1.94
-    },
-    {
-     "label": "Toplam sayı 149,5 Üst",
-     "minPlay": 2
     }
    ]
   },
@@ -8995,22 +8077,22 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "ALT_T_U_235.5",
+    "key": "ALT_T_U_233.5",
     "pmId": null,
     "pmIdx": null,
     "kind": "total",
-    "line": 235.5,
+    "line": 233.5,
     "alt": {
      "type": "total",
-     "line": 235.5,
+     "line": 233.5,
      "dir": "under"
     },
     "slug": "nba-okc-mil-2026-11-28",
-    "label": "Toplam sayı 235,5 Alt",
-    "p": 0.7045761673672116,
-    "est": 1.35,
-    "minPlay": 1.46,
-    "odds": 1.42,
+    "label": "Toplam sayı 233,5 Alt",
+    "p": 0.7097132972828424,
+    "est": 1.34,
+    "minPlay": 1.45,
+    "odds": 1.41,
     "unverified": true,
     "rule": "test"
    },
@@ -9028,14 +8110,14 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "ev": 0.15236867178401248,
+    "ev": 0.1676637428012251,
     "key": "PM_7031361_0",
     "pmId": "7031361",
     "pmIdx": 0,
     "kind": "side",
     "label": "76ers kazanır",
-    "minPlay": 5.71,
-    "odds": 5.71,
+    "minPlay": 6.06,
+    "odds": 6.06,
     "unverified": true,
     "rule": "basket"
    },
@@ -9053,17 +8135,22 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7030731_1",
-    "pmId": "7030731",
+    "key": "PM_7408405_1",
+    "pmId": "7408405",
     "pmIdx": 1,
-    "kind": "side",
-    "label": "California-San Diego Tritons kazanır",
-    "minPlay": 1.87,
-    "odds": 1.82,
+    "kind": "spread",
+    "line": 3.5,
+    "label": "Loyola Marymount Lions +3,5 handikap",
+    "minPlay": 1.78,
+    "odds": 1.72,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
+    {
+     "label": "California-San Diego Tritons kazanır",
+     "minPlay": 1.87
+    },
     {
      "label": "Toplam sayı 151,5 Üst",
      "minPlay": 1.91
@@ -9218,7 +8305,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8643,
+    "p": 0.86,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -9235,7 +8322,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.55
+     "minPlay": 1.56
     }
    ]
   },
@@ -9650,11 +8737,11 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7327,
+    "p": 0.7313,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.39,
+    "minPlay": 1.4,
     "odds": 1.37,
     "estOdds": null,
     "value": false,
@@ -9667,7 +8754,7 @@
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.81
+     "minPlay": 1.8
     }
    ]
   },
@@ -9758,12 +8845,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7586,
+    "p": 0.761,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.35,
-    "odds": 1.32,
+    "minPlay": 1.34,
+    "odds": 1.31,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -9774,7 +8861,7 @@
      "minPlay": 1.38
     },
     {
-     "label": "Deplasman kaybetmez (X2)",
+     "label": "MS 1",
      "minPlay": 2.03
     }
    ],
@@ -9783,17 +8870,17 @@
     "v": 2,
     "key": "MS1",
     "label": "Kawasaki Frontale kazanır (MS 1)",
-    "p": 0.508,
+    "p": 0.517,
     "est": 1.91,
     "estReal": true,
     "book": "DraftKings",
-    "val": -0.03,
+    "val": -0.013,
     "odds": null,
-    "minPlay": 2.03,
+    "minPlay": 1.99,
     "slug": "jap-kaw-gam-2026-11-29",
     "goals": [
      1.96,
-     1.39
+     1.35
     ]
    }
   },
@@ -10118,12 +9205,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7208,
+    "p": 0.7136,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.42,
-    "odds": 1.39,
+    "minPlay": 1.43,
+    "odds": 1.4,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -10131,11 +9218,11 @@
    "alts": [
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.51
+     "minPlay": 1.52
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.69
+     "minPlay": 1.66
     }
    ]
   },
@@ -10388,12 +9475,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7525,
+    "p": 0.7574,
     "lowOdds": false,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
-    "minPlay": 1.36,
-    "odds": 1.33,
+    "minPlay": 1.35,
+    "odds": 1.32,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -10401,7 +9488,7 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.39
+     "minPlay": 1.4
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
@@ -10496,7 +9583,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7129,
+    "p": 0.7143,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -10509,7 +9596,7 @@
    "alts": [
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.55
+     "minPlay": 1.56
     },
     {
      "label": "Deplasman kaybetmez (X2)",
@@ -11036,7 +10123,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8473,
+    "p": 0.8465,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -11234,7 +10321,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9021,
+    "p": 0.9036,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -11251,7 +10338,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.41
+     "minPlay": 1.46
     }
    ]
   },
@@ -11324,12 +10411,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.92,
+    "p": 0.9246,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.09,
+    "odds": 1.08,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -11609,11 +10696,11 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7487,
+    "p": 0.745,
     "lowOdds": false,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.36,
+    "minPlay": 1.37,
     "odds": 1.34,
     "estOdds": null,
     "value": false,
@@ -12131,24 +11218,24 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7277,
+    "p": 0.7456,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.4,
-    "odds": 1.37,
+    "minPlay": 1.37,
+    "odds": 1.34,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
    },
    "alts": [
     {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.56
+     "label": "Deplasman kaybetmez (X2)",
+     "minPlay": 1.5
     },
     {
-     "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.65
+     "label": "Ev sahibi kaybetmez (1X)",
+     "minPlay": 1.78
     }
    ]
   },
@@ -12252,28 +11339,28 @@
    "alts": [
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.45
+     "minPlay": 1.44
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.88
+     "minPlay": 1.9
     }
    ],
    "ftall": {
     "rule": "ftall",
     "v": 2,
-    "key": "X2",
-    "label": "BK Hacken kaybetmez (X2)",
-    "p": 0.54,
-    "est": 1.76,
+    "key": "MS1",
+    "label": "Djurgardens IF kazanır (MS 1)",
+    "p": 0.47,
+    "est": 2.05,
     "estReal": true,
     "book": "DraftKings",
-    "val": -0.048,
+    "val": -0.037,
     "odds": null,
-    "minPlay": 1.91,
+    "minPlay": 2.19,
     "slug": "swe-dju-hac-2026-11-29",
     "goals": [
-     1.8,
+     1.84,
      1.43
     ]
    }
@@ -12293,12 +11380,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7783,
+    "p": 0.7805,
     "lowOdds": true,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
     "minPlay": 1.31,
-    "odds": 1.29,
+    "odds": 1.28,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -12306,11 +11393,11 @@
    "alts": [
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.33
+     "minPlay": 1.32
     },
     {
      "label": "MS 2",
-     "minPlay": 1.87
+     "minPlay": 1.85
     }
    ],
    "ftall": {
@@ -12318,17 +11405,17 @@
     "v": 2,
     "key": "MS2",
     "label": "IK Sirius kazanır (MS 2)",
-    "p": 0.544,
-    "est": 1.74,
+    "p": 0.563,
+    "est": 1.71,
     "estReal": true,
     "book": "DraftKings",
-    "val": -0.053,
+    "val": -0.034,
     "odds": null,
-    "minPlay": 1.89,
+    "minPlay": 1.83,
     "slug": "swe-ifk-sir-2026-11-29",
     "goals": [
-     1.2,
-     1.91
+     1.16,
+     1.95
     ]
    }
   },
@@ -12347,7 +11434,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.82,
+    "p": 0.8209,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -12364,7 +11451,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.66
+     "minPlay": 1.67
     }
    ],
    "ftall": {
@@ -12509,12 +11596,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.92,
+    "p": 0.9246,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.09,
+    "odds": 1.08,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -12526,7 +11613,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.32
+     "minPlay": 1.31
     }
    ],
    "ftall": {
@@ -12617,7 +11704,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8119,
+    "p": 0.8109,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -12671,12 +11758,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.91,
+    "p": 0.9146,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.1,
+    "odds": 1.09,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -12688,7 +11775,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.45
+     "minPlay": 1.44
     }
    ]
   },
@@ -12743,12 +11830,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.79,
+    "p": 0.7879,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.26,
+    "odds": 1.27,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -12760,7 +11847,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.96
+     "minPlay": 1.98
     }
    ]
   },
@@ -13149,11 +12236,11 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7525,
+    "p": 0.7562,
     "lowOdds": true,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.36,
+    "minPlay": 1.35,
     "odds": 1.22,
     "estOdds": null,
     "value": false,
@@ -13257,12 +12344,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9524,
+    "p": 0.9628,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.05,
+    "odds": 1.04,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -13274,7 +12361,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.36
+     "minPlay": 1.34
     }
    ]
   },
@@ -13293,7 +12380,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7438,
+    "p": 0.7451,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -13306,11 +12393,11 @@
    "alts": [
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.38
+     "minPlay": 1.39
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.97
+     "minPlay": 1.96
     }
    ]
   },
@@ -13527,12 +12614,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.795,
+    "p": 0.79,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.26,
+    "odds": 1.27,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -13544,7 +12631,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.79
+     "minPlay": 1.81
     }
    ]
   },
@@ -13563,12 +12650,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7586,
+    "p": 0.7624,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.35,
-    "odds": 1.32,
+    "minPlay": 1.34,
+    "odds": 1.31,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -13580,7 +12667,7 @@
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.67
+     "minPlay": 1.68
     }
    ]
   },
@@ -13996,28 +13083,28 @@
    "alts": [
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.48
+     "minPlay": 1.46
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.76
+     "minPlay": 1.79
     }
    ],
    "ftall": {
     "rule": "ftall",
     "v": 2,
-    "key": "1X",
-    "label": "Toulouse FC kaybetmez (1X)",
-    "p": 0.689,
-    "est": 1.43,
+    "key": "U25",
+    "label": "2,5 Üst",
+    "p": 0.579,
+    "est": 1.67,
     "estReal": true,
     "book": "DraftKings",
-    "val": -0.014,
+    "val": -0.035,
     "odds": null,
-    "minPlay": 1.49,
+    "minPlay": 1.78,
     "slug": "fl1-tou-ren-2026-11-29",
     "goals": [
-     1.6,
+     1.64,
      1.35
     ]
    }
@@ -14199,7 +13286,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.6881,
+    "p": 0.6897,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -14216,7 +13303,7 @@
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.62
+     "minPlay": 1.63
     }
    ]
   },
@@ -14235,7 +13322,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7688,
+    "p": 0.77,
     "lowOdds": false,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -14248,11 +13335,11 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.42
+     "minPlay": 1.43
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.99
+     "minPlay": 1.98
     }
    ]
   },
@@ -14271,24 +13358,24 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7277,
+    "p": 0.7241,
     "lowOdds": false,
-    "key": "12",
-    "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.4,
-    "odds": 1.37,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.41,
+    "odds": 1.38,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
    },
    "alts": [
     {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.41
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.42
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.86
+     "minPlay": 1.83
     }
    ]
   },
@@ -14307,7 +13394,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7264,
+    "p": 0.7277,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -14509,48 +13596,6 @@
    }
   },
   {
-   "id": "pm-cwbb-etnst-lou-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T17:00:00Z",
-   "home": "East Tennessee State Buccaneers",
-   "away": "Louisville Cardinals (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Louisville Cardinals (W) kazanır",
-    "minPlay": 1.32,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-chsou-wichst-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T17:00:00Z",
-   "home": "Charleston Southern Buccaneers",
-   "away": "Wichita State Shockers (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Wichita State Shockers (W) kazanır",
-    "minPlay": 1.25,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-vcu-flst-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -14606,7 +13651,49 @@
    "bet": {
     "key": "AWAY",
     "label": "Colgate Raiders kazanır",
-    "minPlay": 1.86,
+    "minPlay": 1.84,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-niagra-maine-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T17:00:00Z",
+   "home": "Niagara Purple Eagles",
+   "away": "Maine Black Bears",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Maine Black Bears kazanır",
+    "minPlay": 1.79,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-etnst-lou-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T17:00:00Z",
+   "home": "East Tennessee State Buccaneers",
+   "away": "Louisville Cardinals (W)",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Louisville Cardinals (W) kazanır",
+    "minPlay": 1.32,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -14628,12 +13715,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9246,
+    "p": 0.9293,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.08,
+    "odds": 1.07,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -14645,7 +13732,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.33
+     "minPlay": 1.32
     }
    ]
   },
@@ -14866,27 +13953,6 @@
    }
   },
   {
-   "id": "pm-cwbb-stbon-cans-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T18:00:00Z",
-   "home": "St. Bonaventure Bonnies",
-   "away": "Canisius Golden Griffins (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "HOME",
-    "label": "St. Bonaventure Bonnies kazanır",
-    "minPlay": 1.76,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-nhamp-cencon-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -14901,6 +13967,27 @@
     "key": "HOME",
     "label": "New Hampshire Wildcats kazanır",
     "minPlay": 1.27,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-bostu-bryant-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "home": "Boston Terriers",
+   "away": "Bryant Bulldogs (W)",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Bryant Bulldogs (W) kazanır",
+    "minPlay": 1.31,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -14942,7 +14029,7 @@
    "bet": {
     "key": "HOME",
     "label": "Youngstown State Penguins kazanır",
-    "minPlay": 1.75,
+    "minPlay": 1.73,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15005,7 +14092,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Furman Paladins (W) kazanır",
-    "minPlay": 1.87,
+    "minPlay": 1.84,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15024,10 +14111,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7058054_1",
+    "pmId": "7058054",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "Memphis Tigers kazanır",
-    "minPlay": 1.47,
-    "odds": null,
+    "minPlay": 1.46,
+    "odds": 1.42,
     "unverified": true,
     "rule": "test"
    },
@@ -15048,6 +14138,27 @@
     "key": "AWAY",
     "label": "Appalachian State Mountaineers kazanır",
     "minPlay": 1.21,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-stbon-cans-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "home": "St. Bonaventure Bonnies",
+   "away": "Canisius Golden Griffins (W)",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "HOME",
+    "label": "St. Bonaventure Bonnies kazanır",
+    "minPlay": 1.73,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15266,7 +14377,7 @@
    "bet": {
     "key": "AWAY",
     "label": "UC Davis Aggies (W) kazanır",
-    "minPlay": 1.56,
+    "minPlay": 1.45,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15418,90 +14529,6 @@
    }
   },
   {
-   "id": "pm-cbb-ndak-gb-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "North Dakota Fighting Hawks",
-   "away": "Green Bay Phoenix",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Green Bay Phoenix kazanır",
-    "minPlay": 1.3,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-howrd-char-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Howard Bison",
-   "away": "Charleston Cougars",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Charleston Cougars kazanır",
-    "minPlay": 1.46,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-norfst-radf-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Norfolk State Spartans",
-   "away": "Radford Highlanders (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Radford Highlanders (W) kazanır",
-    "minPlay": 1.3,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-valp-loych-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Valparaiso Beacons",
-   "away": "Loyola Chicago Ramblers (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Loyola Chicago Ramblers (W) kazanır",
-    "minPlay": 1.55,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-stnh-albny-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -15599,7 +14626,7 @@
    "bet": {
     "key": "HOME",
     "label": "Coastal Carolina Chanticleers kazanır",
-    "minPlay": 1.72,
+    "minPlay": 1.49,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15620,7 +14647,7 @@
    "bet": {
     "key": "HOME",
     "label": "Bethune-Cookman Wildcats kazanır",
-    "minPlay": 1.63,
+    "minPlay": 1.22,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15645,7 +14672,7 @@
     "kind": "side",
     "label": "Tulane Green Wave kazanır",
     "minPlay": 1.26,
-    "odds": 1.23,
+    "odds": 1.22,
     "unverified": true,
     "rule": "test"
    },
@@ -15665,7 +14692,7 @@
    "bet": {
     "key": "HOME",
     "label": "New Hampshire Wildcats kazanır",
-    "minPlay": 1.73,
+    "minPlay": 1.72,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15689,8 +14716,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Arkansas State Red Wolves kazanır",
-    "minPlay": 1.47,
-    "odds": 1.43,
+    "minPlay": 1.49,
+    "odds": 1.45,
     "unverified": true,
     "rule": "test"
    },
@@ -15755,7 +14782,7 @@
    "bet": {
     "key": "HOME",
     "label": "Utah State Aggies kazanır",
-    "minPlay": 1.7,
+    "minPlay": 1.75,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15776,7 +14803,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Fairfield Stags kazanır",
-    "minPlay": 1.39,
+    "minPlay": 1.38,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15795,9 +14822,96 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7058088_1",
+    "pmId": "7058088",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "Yale Bulldogs kazanır",
     "minPlay": 1.3,
+    "odds": 1.26,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-ndak-gb-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "North Dakota Fighting Hawks",
+   "away": "Green Bay Phoenix",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Green Bay Phoenix kazanır",
+    "minPlay": 1.3,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-howrd-char-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Howard Bison",
+   "away": "Charleston Cougars",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Charleston Cougars kazanır",
+    "minPlay": 1.45,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-norfst-radf-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Norfolk State Spartans",
+   "away": "Radford Highlanders (W)",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Radford Highlanders (W) kazanır",
+    "minPlay": 1.3,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-valp-loych-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Valparaiso Beacons",
+   "away": "Loyola Chicago Ramblers (W)",
+   "dayKey": "2026-11-29",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Loyola Chicago Ramblers (W) kazanır",
+    "minPlay": 1.37,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -15818,7 +14932,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Hofstra Pride kazanır",
-    "minPlay": 1.78,
+    "minPlay": 1.84,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16039,27 +15153,6 @@
    }
   },
   {
-   "id": "pm-cwbb-buck-depaul-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Bucknell Bison",
-   "away": "DePaul Blue Demons (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "DePaul Blue Demons (W) kazanır",
-    "minPlay": 1.22,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-tx-semst-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -16074,27 +15167,6 @@
     "key": "HOME",
     "label": "Texas Longhorns kazanır",
     "minPlay": 1.27,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-mphs-miss-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Memphis Tigers",
-   "away": "Ole Miss Rebels (W)",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Ole Miss Rebels (W) kazanır",
-    "minPlay": 1.21,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16136,7 +15208,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Arkansas Razorbacks (W) kazanır",
-    "minPlay": 1.47,
+    "minPlay": 1.84,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16144,62 +15216,20 @@
    "alts": []
   },
   {
-   "id": "pm-cwbb-msvlst-uab-2026-11-29",
+   "id": "pm-cwbb-hofst-fordm-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
    "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Mississippi Valley State Delta Devils",
-   "away": "UAB Blazers (W)",
+   "home": "Hofstra Pride",
+   "away": "Fordham Rams (W)",
    "dayKey": "2026-11-29",
    "date": "2026-11-29",
    "fdDiv": null,
    "sportKey": null,
    "bet": {
     "key": "AWAY",
-    "label": "UAB Blazers (W) kazanır",
-    "minPlay": 1.3,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-uwf-flst-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "West Florida Argonauts",
-   "away": "Florida State Seminoles",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Florida State Seminoles kazanır",
-    "minPlay": 1.2,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-wcar-charlt-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Western Carolina Catamounts",
-   "away": "Charlotte 49ers",
-   "dayKey": "2026-11-29",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Charlotte 49ers kazanır",
-    "minPlay": 1.2,
+    "label": "Fordham Rams (W) kazanır",
+    "minPlay": 1.82,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16277,8 +15307,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Saint Louis Billikens kazanır",
-    "minPlay": 1.58,
-    "odds": 1.54,
+    "minPlay": 1.6,
+    "odds": 1.55,
     "unverified": true,
     "rule": "test"
    },
@@ -16339,27 +15369,6 @@
    }
   },
   {
-   "id": "pm-cwbb-brown-ncar-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T21:00:00Z",
-   "home": "Brown Bears",
-   "away": "North Carolina Tar Heels (W)",
-   "dayKey": "2026-11-30",
-   "date": "2026-11-29",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "North Carolina Tar Heels (W) kazanır",
-    "minPlay": 1.25,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-sacst-arz-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -16415,7 +15424,7 @@
    "bet": {
     "key": "HOME",
     "label": "Troy Trojans kazanır",
-    "minPlay": 1.76,
+    "minPlay": 1.72,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16436,7 +15445,7 @@
    "bet": {
     "key": "HOME",
     "label": "Marquette Golden Eagles kazanır",
-    "minPlay": 1.79,
+    "minPlay": 1.84,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16483,7 +15492,7 @@
    "bet": {
     "key": "AWAY",
     "label": "James Madison Dukes kazanır",
-    "minPlay": 1.41,
+    "minPlay": 1.46,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16504,7 +15513,7 @@
    "bet": {
     "key": "AWAY",
     "label": "American Eagles kazanır",
-    "minPlay": 1.3,
+    "minPlay": 1.29,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16526,6 +15535,48 @@
     "key": "AWAY",
     "label": "Bryant Bulldogs kazanır",
     "minPlay": 1.86,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-grmbst-soumis-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T21:00:00Z",
+   "home": "Grambling State Tigers",
+   "away": "Southern Miss Golden Eagles",
+   "dayKey": "2026-11-30",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Southern Miss Golden Eagles kazanır",
+    "minPlay": 1.44,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-brown-ncar-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T21:00:00Z",
+   "home": "Brown Bears",
+   "away": "North Carolina Tar Heels (W)",
+   "dayKey": "2026-11-30",
+   "date": "2026-11-29",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "North Carolina Tar Heels (W) kazanır",
+    "minPlay": 1.25,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16614,7 +15665,7 @@
    "bet": {
     "key": "HOME",
     "label": "Florida Gulf Coast Eagles kazanır",
-    "minPlay": 1.82,
+    "minPlay": 1.86,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16698,7 +15749,7 @@
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.02,
+    "odds": 1.03,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -16729,12 +15780,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9808,
+    "p": 0.9837,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.02,
+    "odds": 1.01,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -16765,7 +15816,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9601,
+    "p": 0.9597,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -16801,7 +15852,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9861,
+    "p": 0.99,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -16956,7 +16007,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9082,
+    "p": 0.9045,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -16973,7 +16024,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.4
+     "minPlay": 1.41
     }
    ]
   },
@@ -17082,7 +16133,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9128,
+    "p": 0.9171,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -17099,7 +16150,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.37
+     "minPlay": 1.36
     }
    ]
   },
@@ -17222,6 +16273,42 @@
    }
   },
   {
+   "id": "pm-isr-mne-hbs-2026-11-30",
+   "sport": "football",
+   "league": "Israel Premier League",
+   "kickoff": "2026-11-30T18:00:00Z",
+   "home": "Maccabi Netanya FC",
+   "away": "Hapoel Be`er Sheva FC",
+   "dayKey": "2026-11-30",
+   "date": "2026-11-30",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.767,
+    "lowOdds": false,
+    "key": "12",
+    "label": "Beraberlik olmaz (12)",
+    "minPlay": 1.33,
+    "odds": 1.3,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Deplasman kaybetmez (X2)",
+     "minPlay": 1.56
+    },
+    {
+     "label": "Ev sahibi kaybetmez (1X)",
+     "minPlay": 1.77
+    }
+   ]
+  },
+  {
    "id": "fd-I2-2026-11-30-Catanzaro-Avellino",
    "sport": "football",
    "league": "Serie B",
@@ -17330,6 +16417,42 @@
    }
   },
   {
+   "id": "pm-serc-lat-gro-2026-11-30",
+   "sport": "football",
+   "league": "Serie C",
+   "kickoff": "2026-11-30T19:30:00Z",
+   "home": "Latina Calcio",
+   "away": "US Grosseto",
+   "dayKey": "2026-11-30",
+   "date": "2026-11-30",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.7908,
+    "lowOdds": true,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.3,
+    "odds": 1.26,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.38
+    },
+    {
+     "label": "MS 1",
+     "minPlay": 1.92
+    }
+   ]
+  },
+  {
    "id": "fd-I1-2026-11-30-Cagliari-Milan",
    "sport": "football",
    "league": "Serie A",
@@ -17382,6 +16505,42 @@
      1.83
     ]
    }
+  },
+  {
+   "id": "pm-serc-reg-ost-2026-11-30",
+   "sport": "football",
+   "league": "Serie C",
+   "kickoff": "2026-11-30T19:45:00Z",
+   "home": "Reggiana 1919",
+   "away": "AS Ostiamare",
+   "dayKey": "2026-11-30",
+   "date": "2026-11-30",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.8232,
+    "lowOdds": true,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.3,
+    "odds": 1.22,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.32
+    },
+    {
+     "label": "MS 1",
+     "minPlay": 1.71
+    }
+   ]
   },
   {
    "id": "fd-SP1-2026-11-30-Espanol-Getafe",
@@ -17585,7 +16744,7 @@
   "test": {
    "done": 1291,
    "won": 855,
-   "pending": 516,
+   "pending": 512,
    "profit": 42.4
   },
   "basket": {
@@ -17718,7 +16877,7 @@
    "id": "2026-11-29#deger1",
    "type": "deger",
    "dayKey": "2026-11-29",
-   "createdAt": "2026-11-28T19:44:16.822Z",
+   "createdAt": "2026-11-28T20:14:16.908Z",
    "status": "pending",
    "odds": 4.3,
    "conf": 0.2534,
@@ -17755,7 +16914,7 @@
    "id": "2026-11-29#deger2",
    "type": "deger",
    "dayKey": "2026-11-29",
-   "createdAt": "2026-11-28T19:44:16.822Z",
+   "createdAt": "2026-11-28T20:14:16.908Z",
    "status": "pending",
    "odds": 2.7,
    "conf": 0.3868,
@@ -17779,7 +16938,7 @@
    "id": "2026-11-29#deger3",
    "type": "deger",
    "dayKey": "2026-11-29",
-   "createdAt": "2026-11-28T19:44:16.822Z",
+   "createdAt": "2026-11-28T20:14:16.908Z",
    "status": "pending",
    "odds": 2.95,
    "conf": 0.3505,
@@ -18157,6 +17316,58 @@
     "minPlay": 3.03,
     "status": "pending",
     "score": ""
+   },
+   {
+    "dayKey": "2026-11-28",
+    "rule": "fiyat",
+    "league": "Ligue 1",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "home": "Le Mans",
+    "away": "Lille",
+    "label": "MS 2",
+    "odds": 2.1,
+    "minPlay": 2.09,
+    "status": "pending",
+    "score": ""
+   },
+   {
+    "dayKey": "2026-11-28",
+    "rule": "fiyat",
+    "league": "Belçika Pro League",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "home": "Lommel SK",
+    "away": "Waregem",
+    "label": "MS 2",
+    "odds": 2.45,
+    "minPlay": 2.38,
+    "status": "pending",
+    "score": ""
+   },
+   {
+    "dayKey": "2026-11-28",
+    "rule": "fiyat",
+    "league": "Serie A",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "home": "Inter",
+    "away": "Genoa",
+    "label": "MS 1",
+    "odds": 1.33,
+    "minPlay": 1.31,
+    "status": "pending",
+    "score": ""
+   },
+   {
+    "dayKey": "2026-11-28",
+    "rule": "fiyat",
+    "league": "Ligue 1",
+    "kickoff": "2026-11-28T19:45:00.000Z",
+    "home": "Le Havre",
+    "away": "Strasbourg",
+    "label": "MS 2",
+    "odds": 2.25,
+    "minPlay": 2.18,
+    "status": "pending",
+    "score": ""
    }
   ],
   "coupons": [
@@ -18364,6 +17575,121 @@
  },
  "verdict": "Geçmiş testlerde motor çok tutturdu ama kâr kanıtlanmadı; beklenti en iyi ihtimalle sıfıra yakın. Oran sınırını geçmeyen maçı oynama, küçük ve sabit birimle kal.",
  "tipRecent": [
+  {
+   "id": "pm-live-90111234#canli",
+   "rule": "canli",
+   "pmId": "7204475",
+   "pmIdx": 0,
+   "sport": "football",
+   "league": "sea",
+   "kickoff": "2026-11-28T17:00:00.000Z",
+   "date": "2026-11-28",
+   "home": "Torino FC",
+   "away": "SS Lazio",
+   "fdDiv": null,
+   "sportKey": null,
+   "key": "PM_7204475_0",
+   "kind": "spreads",
+   "side": null,
+   "line": null,
+   "unverified": false,
+   "label": "SS Lazio -1,5 handikap",
+   "minPlay": 1.46,
+   "odds": 1.46,
+   "estOdds": null,
+   "b365": null,
+   "alt": null,
+   "slug": null,
+   "p0": 0.705,
+   "est": null,
+   "val": null,
+   "book": null,
+   "v": null,
+   "recordedAt": "2026-11-28T18:14:11.559Z",
+   "safe": true,
+   "status": "lost",
+   "liveScore": "0-2",
+   "livePeriod": "2H",
+   "won": false,
+   "score": "",
+   "profit": -1
+  },
+  {
+   "id": "pm-live-90120774#canli",
+   "rule": "canli",
+   "pmId": "7313141",
+   "pmIdx": 0,
+   "sport": "football",
+   "league": "Serie B",
+   "kickoff": "2026-11-28T16:15:00.000Z",
+   "date": "2026-11-28",
+   "home": "L.R. Vicenza",
+   "away": "Cesena FC",
+   "fdDiv": null,
+   "sportKey": null,
+   "key": "PM_7313141_0",
+   "kind": "moneyline",
+   "side": null,
+   "line": null,
+   "unverified": false,
+   "label": "Cesena FC kazanır",
+   "minPlay": 1.56,
+   "odds": 1.56,
+   "estOdds": null,
+   "b365": null,
+   "alt": null,
+   "slug": null,
+   "p0": 0.66,
+   "est": null,
+   "val": null,
+   "book": null,
+   "v": null,
+   "recordedAt": "2026-11-28T17:14:08.498Z",
+   "safe": true,
+   "status": "lost",
+   "liveScore": "0-1",
+   "livePeriod": "HT",
+   "won": false,
+   "score": "",
+   "profit": -1
+  },
+  {
+   "id": "fd-EC-2026-11-28-Hartlepool-Southend#ftall",
+   "rule": "ftall",
+   "pmId": null,
+   "pmIdx": null,
+   "sport": "football",
+   "league": "National League",
+   "kickoff": "2026-11-28T17:30:00.000Z",
+   "date": "2026-11-28",
+   "home": "Hartlepool",
+   "away": "Southend",
+   "fdDiv": "EC",
+   "sportKey": null,
+   "key": "MS2",
+   "kind": null,
+   "side": null,
+   "line": null,
+   "unverified": false,
+   "label": "Southend kazanır (MS 2)",
+   "minPlay": 1.93,
+   "odds": null,
+   "estOdds": null,
+   "b365": null,
+   "alt": null,
+   "slug": "enl-har-sou-2026-11-28",
+   "p0": 0.534,
+   "est": 1.83,
+   "val": -0.022,
+   "book": "bet365",
+   "v": 2,
+   "recordedAt": "2026-11-28T17:14:08.498Z",
+   "safe": true,
+   "status": "won",
+   "won": true,
+   "score": "1-2",
+   "profit": 0.93
+  },
   {
    "id": "pm-live-90112450#canli",
    "rule": "canli",
@@ -18831,515 +18157,9 @@
    "won": true,
    "score": "",
    "profit": 0.86
-  },
-  {
-   "id": "pm-live-90119940#canli",
-   "rule": "canli",
-   "pmId": "7229298",
-   "pmIdx": 0,
-   "sport": "football",
-   "league": "National League",
-   "kickoff": "2026-11-28T15:00:00.000Z",
-   "date": "2026-11-28",
-   "home": "Eastleigh FC",
-   "away": "FC Halifax Town",
-   "fdDiv": null,
-   "sportKey": null,
-   "key": "PM_7229298_0",
-   "kind": "moneyline",
-   "side": null,
-   "line": null,
-   "unverified": false,
-   "label": "FC Halifax Town kazanır",
-   "minPlay": 1.81,
-   "odds": 1.81,
-   "estOdds": null,
-   "b365": null,
-   "alt": null,
-   "slug": null,
-   "p0": 0.57,
-   "est": null,
-   "val": null,
-   "book": null,
-   "v": null,
-   "recordedAt": "2026-11-28T15:14:01.911Z",
-   "safe": true,
-   "status": "lost",
-   "liveScore": "0-0",
-   "livePeriod": "1H",
-   "won": false,
-   "score": "",
-   "profit": -1
-  },
-  {
-   "id": "pm-live-90119941#canli",
-   "rule": "canli",
-   "pmId": "7229306",
-   "pmIdx": 0,
-   "sport": "football",
-   "league": "National League",
-   "kickoff": "2026-11-28T15:00:00.000Z",
-   "date": "2026-11-28",
-   "home": "Forest Green Rovers FC",
-   "away": "Tamworth FC",
-   "fdDiv": null,
-   "sportKey": null,
-   "key": "PM_7229306_0",
-   "kind": "moneyline",
-   "side": null,
-   "line": null,
-   "unverified": false,
-   "label": "Forest Green Rovers FC kazanır",
-   "minPlay": 1.79,
-   "odds": 1.79,
-   "estOdds": null,
-   "b365": null,
-   "alt": null,
-   "slug": null,
-   "p0": 0.575,
-   "est": null,
-   "val": null,
-   "book": null,
-   "v": null,
-   "recordedAt": "2026-11-28T15:14:01.911Z",
-   "safe": true,
-   "status": "won",
-   "liveScore": "0-0",
-   "livePeriod": "1H",
-   "won": true,
-   "score": "",
-   "profit": 0.79
-  },
-  {
-   "id": "pm-live-90123697#canli",
-   "rule": "canli",
-   "pmId": "7089543",
-   "pmIdx": 0,
-   "sport": "football",
-   "league": "Scottish Cup",
-   "kickoff": "2026-11-28T15:00:00.000Z",
-   "date": "2026-11-28",
-   "home": "Queen of the South FC",
-   "away": "Dunfermline Athletic FC",
-   "fdDiv": null,
-   "sportKey": null,
-   "key": "PM_7089543_0",
-   "kind": "totals",
-   "side": null,
-   "line": null,
-   "unverified": false,
-   "label": "Toplam gol 2,5 Üst",
-   "minPlay": 1.78,
-   "odds": 1.78,
-   "estOdds": null,
-   "b365": null,
-   "alt": null,
-   "slug": null,
-   "p0": 0.58,
-   "est": null,
-   "val": null,
-   "book": null,
-   "v": null,
-   "recordedAt": "2026-11-28T15:14:01.911Z",
-   "safe": true,
-   "status": "won",
-   "liveScore": "0-0",
-   "livePeriod": "1H",
-   "won": true,
-   "score": "",
-   "profit": 0.78
   }
  ],
  "allMatches": [
-  {
-   "id": "fd-I1-2026-11-28-Inter-Genoa",
-   "sport": "football",
-   "league": "Serie A",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Inter",
-   "away": "Genoa",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.764,
-    "odds": 1.3
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-F1-2026-11-28-Le_Havre-Strasbourg",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Le Havre",
-   "away": "Strasbourg",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 2",
-    "probability": 0.435,
-    "odds": 2.2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-F1-2026-11-28-Le_Mans-Lille",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Le Mans",
-   "away": "Lille",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 2",
-    "probability": 0.477,
-    "odds": 2.05
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-F1-2026-11-28-Nice-Troyes",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Nice",
-   "away": "Troyes",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.582,
-    "odds": 1.67
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-F1-2026-11-28-Paris_SG-Lorient",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Paris SG",
-   "away": "Lorient",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-B1-2026-11-28-Charleroi-Beveren",
-   "sport": "football",
-   "league": "Belçika Pro League",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Charleroi",
-   "away": "Beveren",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.646,
-    "odds": 1.5
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-B1-2026-11-28-Lommel_SK-Waregem",
-   "sport": "football",
-   "league": "Belçika Pro League",
-   "kickoff": "2026-11-28T19:45:00.000Z",
-   "home": "Lommel SK",
-   "away": "Waregem",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 2",
-    "probability": 0.404,
-    "odds": 2.4
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-fl1-psg-lor-2026-11-28",
-   "sport": "football",
-   "league": "Ligue 1",
-   "kickoff": "2026-11-28T19:45:00Z",
-   "home": "Paris Saint-Germain FC",
-   "away": "FC Lorient",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-SP1-2026-11-28-Real_Madrid-Alaves",
-   "sport": "football",
-   "league": "La Liga",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Real Madrid",
-   "away": "Alaves",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-SP2-2026-11-28-Valladolid-Sociedad_B",
-   "sport": "football",
-   "league": "La Liga 2",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Valladolid",
-   "away": "Sociedad B",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.55,
-    "odds": 1.69
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "fd-N1-2026-11-28-Cambuur-Sparta_Rotterdam",
-   "sport": "football",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-28T20:00:00.000Z",
-   "home": "Cambuur",
-   "away": "Sparta Rotterdam",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.442,
-    "odds": 2.15
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-brown-airf-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Brown Bears",
-   "away": "Air Force Falcons",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "Air Force Falcons",
-    "probability": 0.58,
-    "odds": 1.72
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-semst-umkc-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Southeast Missouri State Redhawks",
-   "away": "Kansas City Roos",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "Kansas City Roos",
-    "probability": 0.545,
-    "odds": 1.83
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-nill-eill-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Northern Illinois Huskies",
-   "away": "Eastern Illinois Panthers",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-utrgv-unlv-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Texas-Rio Grande Valley Vaqueros",
-   "away": "UNLV Runnin' Rebels",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-den-nmxst-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Denver Pioneers",
-   "away": "New Mexico State Aggies",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "New Mexico State Aggies",
-    "probability": 0.61,
-    "odds": 1.64
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-librty-ncw-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Liberty Flames",
-   "away": "UNCW Seahawks",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "UNCW Seahawks",
-    "probability": 0.655,
-    "odds": 1.53
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-kych-tmrt-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Kentucky Christian Knights",
-   "away": "UT Martin Skyhawks",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "Kentucky Christian Knights",
-    "probability": 0.5,
-    "odds": 2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-will-coast-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Western Illinois Leathernecks",
-   "away": "Coastal Carolina Chanticleers",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-toledo-valp-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Toledo Rockets",
-   "away": "Valparaiso Beacons",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "Valparaiso Beacons",
-    "probability": 0.645,
-    "odds": 1.55
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-stmn-cabap-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "St. Thomas (MN) Tommies",
-   "away": "California Baptist Lancers (W)",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "California Baptist Lancers (W)",
-    "probability": 0.75,
-    "odds": 1.33
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-evans-ausp-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Evansville Purple Aces",
-   "away": "Austin Peay Governors (W)",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-nkent-murst-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Northern Kentucky Norse",
-   "away": "Murray State Racers (W)",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-det-drake-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "Detroit Titans",
-   "away": "Drake Bulldogs (W)",
-   "dayKey": "2026-11-28",
-   "top": {
-    "selection": "Drake Bulldogs (W)",
-    "probability": 0.715,
-    "odds": 1.4
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-uscb-portst-2026-11-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-28T20:00:00Z",
-   "home": "UC Santa Barbara Gauchos",
-   "away": "Portland State Vikings (W)",
-   "dayKey": "2026-11-28",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
   {
    "id": "fd-P1-2026-11-28-Guimaraes-Estrela",
    "sport": "football",
@@ -19460,9 +18280,9 @@
    "away": "Charlotte 49ers (W)",
    "dayKey": "2026-11-28",
    "top": {
-    "selection": "Charlotte 49ers (W)",
-    "probability": 0.575,
-    "odds": 1.74
+    "selection": "Texas A&M Aggies",
+    "probability": 0.715,
+    "odds": 1.4
    },
    "lowOdds": false,
    "pick": null,
@@ -19478,8 +18298,8 @@
    "dayKey": "2026-11-28",
    "top": {
     "selection": "MS 1",
-    "probability": 0.495,
-    "odds": 2.02
+    "probability": 0.483,
+    "odds": 2.07
    },
    "lowOdds": false,
    "pick": null,
@@ -19495,8 +18315,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Furman Paladins",
-    "probability": 0.735,
-    "odds": 1.36
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -19559,8 +18379,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Stony Brook Seawolves",
-    "probability": 0.695,
-    "odds": 1.44
+    "probability": 0.71,
+    "odds": 1.41
    },
    "lowOdds": false,
    "pick": null,
@@ -19623,8 +18443,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Tennessee Tech Golden Eagles",
-    "probability": 0.685,
-    "odds": 1.46
+    "probability": 0.69,
+    "odds": 1.45
    },
    "lowOdds": false,
    "pick": null,
@@ -19653,8 +18473,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Southern Utah Thunderbirds (W)",
-    "probability": 0.535,
-    "odds": 1.87
+    "probability": 0.53,
+    "odds": 1.89
    },
    "lowOdds": false,
    "pick": null,
@@ -19871,8 +18691,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Wyoming Cowboys (W)",
-    "probability": 0.525,
-    "odds": 1.9
+    "probability": 0.535,
+    "odds": 1.87
    },
    "lowOdds": false,
    "pick": null,
@@ -19935,8 +18755,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Rutgers Scarlet Knights",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.635,
+    "odds": 1.57
    },
    "lowOdds": false,
    "pick": null,
@@ -20029,8 +18849,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Saint Louis Billikens",
-    "probability": 0.735,
-    "odds": 1.36
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -20046,8 +18866,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Purdue Fort Wayne Mastodons",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.61,
+    "odds": 1.64
    },
    "lowOdds": false,
    "pick": null,
@@ -20183,8 +19003,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Villanova Wildcats",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.57,
+    "odds": 1.75
    },
    "lowOdds": false,
    "pick": null,
@@ -20200,8 +19020,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Connecticut Huskies (W)",
-    "probability": 0.72,
-    "odds": 1.39
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -20217,8 +19037,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Saint Mary's Gaels (W)",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
    "pick": null,
@@ -20280,9 +19100,9 @@
    "away": "Stanford Cardinal (W)",
    "dayKey": "2026-11-29",
    "top": {
-    "selection": "San Diego State Aztecs",
-    "probability": 0.61,
-    "odds": 1.64
+    "selection": "Stanford Cardinal (W)",
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -20499,8 +19319,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.658,
-    "odds": 1.52
+    "probability": 0.655,
+    "odds": 1.53
    },
    "lowOdds": false,
    "pick": null,
@@ -20686,8 +19506,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.436,
-    "odds": 2.3
+    "probability": 0.433,
+    "odds": 2.31
    },
    "lowOdds": false,
    "pick": null,
@@ -20737,8 +19557,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.498,
-    "odds": 2.01
+    "probability": 0.502,
+    "odds": 1.99
    },
    "lowOdds": false,
    "pick": null,
@@ -20873,8 +19693,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.396,
-    "odds": 2.53
+    "probability": 0.387,
+    "odds": 2.58
    },
    "lowOdds": false,
    "pick": null,
@@ -21026,8 +19846,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.371,
-    "odds": 2.69
+    "probability": 0.369,
+    "odds": 2.71
    },
    "lowOdds": false,
    "pick": null,
@@ -21230,8 +20050,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.616,
-    "odds": 1.62
+    "probability": 0.614,
+    "odds": 1.63
    },
    "lowOdds": false,
    "pick": null,
@@ -21247,7 +20067,7 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.447,
+    "probability": 0.446,
     "odds": 2.1
    },
    "lowOdds": false,
@@ -21298,8 +20118,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.722,
-    "odds": 1.39
+    "probability": 0.701,
+    "odds": 1.43
    },
    "lowOdds": false,
    "pick": null,
@@ -21332,8 +20152,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.76,
-    "odds": 1.32
+    "probability": 0.764,
+    "odds": 1.31
    },
    "lowOdds": false,
    "pick": null,
@@ -21451,8 +20271,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.472,
-    "odds": 2.12
+    "probability": 0.47,
+    "odds": 2.13
    },
    "lowOdds": false,
    "pick": null,
@@ -21637,9 +20457,9 @@
    "away": "Hauts Lyonnais",
    "dayKey": "2026-11-29",
    "top": {
-    "selection": "MS 1",
-    "probability": 0.381,
-    "odds": 2.62
+    "selection": "MS 2",
+    "probability": 0.425,
+    "odds": 2.35
    },
    "lowOdds": false,
    "pick": null,
@@ -21689,8 +20509,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.458,
-    "odds": 2.18
+    "probability": 0.463,
+    "odds": 2.16
    },
    "lowOdds": false,
    "pick": null,
@@ -21706,8 +20526,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.547,
-    "odds": 1.83
+    "probability": 0.551,
+    "odds": 1.81
    },
    "lowOdds": false,
    "pick": null,
@@ -21723,7 +20543,7 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.615,
+    "probability": 0.612,
     "odds": 1.63
    },
    "lowOdds": false,
@@ -21804,8 +20624,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.609,
-    "odds": 1.64
+    "probability": 0.607,
+    "odds": 1.65
    },
    "lowOdds": false,
    "pick": null,
@@ -21821,8 +20641,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.705,
-    "odds": 1.42
+    "probability": 0.709,
+    "odds": 1.41
    },
    "lowOdds": false,
    "pick": null,
@@ -21855,8 +20675,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.52,
-    "odds": 1.92
+    "probability": 0.515,
+    "odds": 1.94
    },
    "lowOdds": false,
    "pick": null,
@@ -22025,8 +20845,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.751,
-    "odds": 1.33
+    "probability": 0.761,
+    "odds": 1.31
    },
    "lowOdds": false,
    "pick": null,
@@ -22042,8 +20862,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.483,
-    "odds": 2.07
+    "probability": 0.48,
+    "odds": 2.08
    },
    "lowOdds": false,
    "pick": null,
@@ -22153,8 +20973,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.57,
-    "odds": 1.75
+    "probability": 0.565,
+    "odds": 1.77
    },
    "lowOdds": false,
    "pick": null,
@@ -22170,8 +20990,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.389,
-    "odds": 2.57
+    "probability": 0.391,
+    "odds": 2.56
    },
    "lowOdds": false,
    "pick": null,
@@ -22332,8 +21152,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.419,
-    "odds": 2.39
+    "probability": 0.429,
+    "odds": 2.33
    },
    "lowOdds": false,
    "pick": null,
@@ -22400,8 +21220,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.371,
-    "odds": 2.69
+    "probability": 0.374,
+    "odds": 2.67
    },
    "lowOdds": false,
    "pick": null,
@@ -22417,8 +21237,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.487,
-    "odds": 2.05
+    "probability": 0.485,
+    "odds": 2.06
    },
    "lowOdds": false,
    "pick": null,
@@ -22434,8 +21254,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.45,
-    "odds": 2.22
+    "probability": 0.443,
+    "odds": 2.26
    },
    "lowOdds": false,
    "pick": null,
@@ -22451,8 +21271,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 2",
-    "probability": 0.378,
-    "odds": 2.64
+    "probability": 0.376,
+    "odds": 2.66
    },
    "lowOdds": false,
    "pick": null,
@@ -22519,19 +21339,6 @@
     "odds": 1.76
    },
    "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-etnst-lou-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T17:00:00Z",
-   "home": "East Tennessee State Buccaneers",
-   "away": "Louisville Cardinals (W)",
-   "dayKey": "2026-11-29",
-   "top": null,
-   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -22605,8 +21412,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Colgate Raiders",
-    "probability": 0.555,
-    "odds": 1.8
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -22621,11 +21428,24 @@
    "away": "Maine Black Bears",
    "dayKey": "2026-11-29",
    "top": {
-    "selection": "Niagara Purple Eagles",
-    "probability": 0.525,
-    "odds": 1.9
+    "selection": "Maine Black Bears",
+    "probability": 0.575,
+    "odds": 1.74
    },
    "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-etnst-lou-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T17:00:00Z",
+   "home": "East Tennessee State Buccaneers",
+   "away": "Louisville Cardinals (W)",
+   "dayKey": "2026-11-29",
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -22637,12 +21457,8 @@
    "home": "HNK Hajduk Split",
    "away": "NK Rudeš",
    "dayKey": "2026-11-29",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.769,
-    "odds": 1.3
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -22715,57 +21531,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-loych-umass-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T18:00:00Z",
-   "home": "Loyola Chicago Ramblers",
-   "away": "Massachusetts Minutemen",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Loyola Chicago Ramblers",
-    "probability": 0.5,
-    "odds": 2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-mitch-nhvn-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T18:00:00Z",
-   "home": "Mitchell College Mariners",
-   "away": "New Haven Chargers",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Mitchell College Mariners",
-    "probability": 0.5,
-    "odds": 2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-stbon-cans-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T18:00:00Z",
-   "home": "St. Bonaventure Bonnies",
-   "away": "Canisius Golden Griffins (W)",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "St. Bonaventure Bonnies",
-    "probability": 0.585,
-    "odds": 1.71
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cwbb-nhamp-cencon-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -22786,12 +21551,8 @@
    "home": "Boston Terriers",
    "away": "Bryant Bulldogs (W)",
    "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Boston Terriers",
-    "probability": 0.525,
-    "odds": 1.9
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -22818,8 +21579,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Youngstown State Penguins",
-    "probability": 0.59,
-    "odds": 1.69
+    "probability": 0.595,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -22899,8 +21660,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Furman Paladins (W)",
-    "probability": 0.55,
-    "odds": 1.82
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -22916,8 +21677,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Memphis Tigers",
-    "probability": 0.7,
-    "odds": 1.43
+    "probability": 0.705,
+    "odds": 1.42
    },
    "lowOdds": false,
    "pick": null,
@@ -22946,8 +21707,59 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Massachusetts-Lowell River Hawks",
+    "probability": 0.535,
+    "odds": 1.87
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-loych-umass-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "home": "Loyola Chicago Ramblers",
+   "away": "Massachusetts Minutemen",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Loyola Chicago Ramblers",
     "probability": 0.505,
     "odds": 1.98
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-mitch-nhvn-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "home": "Mitchell College Mariners",
+   "away": "New Haven Chargers",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Mitchell College Mariners",
+    "probability": 0.5,
+    "odds": 2
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-stbon-cans-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "home": "St. Bonaventure Bonnies",
+   "away": "Canisius Golden Griffins (W)",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "St. Bonaventure Bonnies",
+    "probability": 0.595,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -23074,8 +21886,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "UC Davis Aggies (W)",
-    "probability": 0.66,
-    "odds": 1.52
+    "probability": 0.71,
+    "odds": 1.41
    },
    "lowOdds": false,
    "pick": null,
@@ -23140,66 +21952,6 @@
     "selection": "MS 1",
     "probability": 0.555,
     "odds": 1.71
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-ndak-gb-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "North Dakota Fighting Hawks",
-   "away": "Green Bay Phoenix",
-   "dayKey": "2026-11-29",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-howrd-char-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Howard Bison",
-   "away": "Charleston Cougars",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Charleston Cougars",
-    "probability": 0.705,
-    "odds": 1.42
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-norfst-radf-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Norfolk State Spartans",
-   "away": "Radford Highlanders (W)",
-   "dayKey": "2026-11-29",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-valp-loych-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:00:00Z",
-   "home": "Valparaiso Beacons",
-   "away": "Loyola Chicago Ramblers (W)",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Loyola Chicago Ramblers (W)",
-    "probability": 0.665,
-    "odds": 1.5
    },
    "lowOdds": false,
    "pick": null,
@@ -23424,8 +22176,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Coastal Carolina Chanticleers",
-    "probability": 0.6,
-    "odds": 1.67
+    "probability": 0.69,
+    "odds": 1.45
    },
    "lowOdds": false,
    "pick": null,
@@ -23439,12 +22191,8 @@
    "home": "Bethune-Cookman Wildcats",
    "away": "New Orleans Privateers (W)",
    "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Bethune-Cookman Wildcats",
-    "probability": 0.63,
-    "odds": 1.59
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -23458,8 +22206,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Samford Bulldogs",
-    "probability": 0.525,
-    "odds": 1.9
+    "probability": 0.51,
+    "odds": 1.96
    },
    "lowOdds": false,
    "pick": null,
@@ -23505,8 +22253,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "New Hampshire Wildcats",
-    "probability": 0.595,
-    "odds": 1.68
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
    "pick": null,
@@ -23522,8 +22270,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Arkansas State Red Wolves",
-    "probability": 0.7,
-    "odds": 1.43
+    "probability": 0.69,
+    "odds": 1.45
    },
    "lowOdds": false,
    "pick": null,
@@ -23573,8 +22321,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Utah State Aggies",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.59,
+    "odds": 1.69
    },
    "lowOdds": false,
    "pick": null,
@@ -23590,8 +22338,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Fairfield Stags",
-    "probability": 0.74,
-    "odds": 1.35
+    "probability": 0.745,
+    "odds": 1.34
    },
    "lowOdds": false,
    "pick": null,
@@ -23637,6 +22385,66 @@
    "isPick": false
   },
   {
+   "id": "pm-cbb-ndak-gb-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "North Dakota Fighting Hawks",
+   "away": "Green Bay Phoenix",
+   "dayKey": "2026-11-29",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-howrd-char-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Howard Bison",
+   "away": "Charleston Cougars",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Charleston Cougars",
+    "probability": 0.71,
+    "odds": 1.41
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-norfst-radf-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Norfolk State Spartans",
+   "away": "Radford Highlanders (W)",
+   "dayKey": "2026-11-29",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-valp-loych-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "home": "Valparaiso Beacons",
+   "away": "Loyola Chicago Ramblers (W)",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Loyola Chicago Ramblers (W)",
+    "probability": 0.75,
+    "odds": 1.33
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-gre1-aek-paok-2026-11-29",
    "sport": "football",
    "league": "Greece Super League",
@@ -23646,8 +22454,25 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "MS 1",
-    "probability": 0.572,
-    "odds": 1.75
+    "probability": 0.569,
+    "odds": 1.76
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-verm-hofst-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T19:30:00Z",
+   "home": "Vermont Catamounts",
+   "away": "Hofstra Pride",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Hofstra Pride",
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -23663,23 +22488,6 @@
    "dayKey": "2026-11-29",
    "top": null,
    "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-verm-hofst-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T19:30:00Z",
-   "home": "Vermont Catamounts",
-   "away": "Hofstra Pride",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Hofstra Pride",
-    "probability": 0.58,
-    "odds": 1.72
-   },
-   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -23746,40 +22554,6 @@
     "selection": "MS 1",
     "probability": 0.574,
     "odds": 1.62
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-malone-kentst-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Malone Pioneers",
-   "away": "Kent State Golden Flashes",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Malone Pioneers",
-    "probability": 0.5,
-    "odds": 2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-hofst-fordm-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T20:00:00Z",
-   "home": "Hofstra Pride",
-   "away": "Fordham Rams (W)",
-   "dayKey": "2026-11-29",
-   "top": {
-    "selection": "Fordham Rams (W)",
-    "probability": 0.54,
-    "odds": 1.85
    },
    "lowOdds": false,
    "pick": null,
@@ -23868,8 +22642,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Arkansas Razorbacks (W)",
-    "probability": 0.7,
-    "odds": 1.43
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -23954,6 +22728,40 @@
    "isPick": false
   },
   {
+   "id": "pm-cbb-malone-kentst-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T20:00:00Z",
+   "home": "Malone Pioneers",
+   "away": "Kent State Golden Flashes",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Malone Pioneers",
+    "probability": 0.5,
+    "odds": 2
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-hofst-fordm-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T20:00:00Z",
+   "home": "Hofstra Pride",
+   "away": "Fordham Rams (W)",
+   "dayKey": "2026-11-29",
+   "top": {
+    "selection": "Fordham Rams (W)",
+    "probability": 0.565,
+    "odds": 1.77
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "fd-P1-2026-11-29-Porto-Sp_Lisbon",
    "sport": "football",
    "league": "Portekiz Primeira Liga",
@@ -23980,8 +22788,8 @@
    "dayKey": "2026-11-29",
    "top": {
     "selection": "Saint Louis Billikens",
-    "probability": 0.65,
-    "odds": 1.54
+    "probability": 0.645,
+    "odds": 1.55
    },
    "lowOdds": false,
    "pick": null,
@@ -24001,49 +22809,6 @@
     "odds": 2.01
    },
    "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-grmbst-soumis-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T21:00:00Z",
-   "home": "Grambling State Tigers",
-   "away": "Southern Miss Golden Eagles",
-   "dayKey": "2026-11-30",
-   "top": {
-    "selection": "Southern Miss Golden Eagles",
-    "probability": 0.735,
-    "odds": 1.36
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-boise-ndkst-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T21:00:00Z",
-   "home": "Boise State Broncos",
-   "away": "North Dakota State Bison",
-   "dayKey": "2026-11-30",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-brown-ncar-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T21:00:00Z",
-   "home": "Brown Bears",
-   "away": "North Carolina Tar Heels (W)",
-   "dayKey": "2026-11-30",
-   "top": null,
-   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -24121,8 +22886,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "Troy Trojans",
-    "probability": 0.585,
-    "odds": 1.71
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
    "pick": null,
@@ -24138,8 +22903,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "Marquette Golden Eagles",
-    "probability": 0.575,
-    "odds": 1.74
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -24189,8 +22954,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "James Madison Dukes",
-    "probability": 0.73,
-    "odds": 1.37
+    "probability": 0.705,
+    "odds": 1.42
    },
    "lowOdds": false,
    "pick": null,
@@ -24300,19 +23065,45 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-drake-ntx-2026-11-29",
+   "id": "pm-cbb-grmbst-soumis-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
-   "kickoff": "2026-11-29T21:30:00Z",
-   "home": "Drake Bulldogs",
-   "away": "North Texas Mean Green",
+   "kickoff": "2026-11-29T21:00:00Z",
+   "home": "Grambling State Tigers",
+   "away": "Southern Miss Golden Eagles",
    "dayKey": "2026-11-30",
    "top": {
-    "selection": "North Texas Mean Green",
-    "probability": 0.535,
-    "odds": 1.87
+    "selection": "Southern Miss Golden Eagles",
+    "probability": 0.715,
+    "odds": 1.4
    },
    "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-boise-ndkst-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T21:00:00Z",
+   "home": "Boise State Broncos",
+   "away": "North Dakota State Bison",
+   "dayKey": "2026-11-30",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-brown-ncar-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T21:00:00Z",
+   "home": "Brown Bears",
+   "away": "North Carolina Tar Heels (W)",
+   "dayKey": "2026-11-30",
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -24328,6 +23119,23 @@
     "selection": "Arkansas State Red Wolves (W)",
     "probability": 0.63,
     "odds": 1.59
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-drake-ntx-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T21:30:00Z",
+   "home": "Drake Bulldogs",
+   "away": "North Texas Mean Green",
+   "dayKey": "2026-11-30",
+   "top": {
+    "selection": "North Texas Mean Green",
+    "probability": 0.53,
+    "odds": 1.89
    },
    "lowOdds": false,
    "pick": null,
@@ -24424,8 +23232,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "Florida Gulf Coast Eagles",
-    "probability": 0.565,
-    "odds": 1.77
+    "probability": 0.555,
+    "odds": 1.8
    },
    "lowOdds": false,
    "pick": null,
@@ -24553,23 +23361,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-sdkst-frest-2026-11-29",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-11-29T23:00:00Z",
-   "home": "South Dakota State Jackrabbits",
-   "away": "Fresno State Bulldogs",
-   "dayKey": "2026-11-30",
-   "top": {
-    "selection": "Fresno State Bulldogs",
-    "probability": 0.54,
-    "odds": 1.85
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cwbb-vir-smu-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -24664,6 +23455,23 @@
    "isPick": false
   },
   {
+   "id": "pm-cbb-sdkst-frest-2026-11-29",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2026-11-29T23:00:00Z",
+   "home": "South Dakota State Jackrabbits",
+   "away": "Fresno State Bulldogs",
+   "dayKey": "2026-11-30",
+   "top": {
+    "selection": "Fresno State Bulldogs",
+    "probability": 0.56,
+    "odds": 1.79
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-cwbb-sdst-colmb-2026-11-29",
    "sport": "basketball",
    "league": "NCAA",
@@ -24742,8 +23550,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "MS 2",
-    "probability": 0.73,
-    "odds": 1.37
+    "probability": 0.724,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -24793,8 +23601,8 @@
    "dayKey": "2026-11-30",
    "top": {
     "selection": "MS 1",
-    "probability": 0.744,
-    "odds": 1.34
+    "probability": 0.751,
+    "odds": 1.33
    },
    "lowOdds": false,
    "pick": null,
@@ -24852,6 +23660,23 @@
    "isPick": false
   },
   {
+   "id": "pm-isr-mne-hbs-2026-11-30",
+   "sport": "football",
+   "league": "Israel Premier League",
+   "kickoff": "2026-11-30T18:00:00Z",
+   "home": "Maccabi Netanya FC",
+   "away": "Hapoel Be`er Sheva FC",
+   "dayKey": "2026-11-30",
+   "top": {
+    "selection": "MS 2",
+    "probability": 0.422,
+    "odds": 2.37
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "fd-I2-2026-11-30-Catanzaro-Avellino",
    "sport": "football",
    "league": "Serie B",
@@ -24886,6 +23711,23 @@
    "isPick": false
   },
   {
+   "id": "pm-serc-lat-gro-2026-11-30",
+   "sport": "football",
+   "league": "Serie C",
+   "kickoff": "2026-11-30T19:30:00Z",
+   "home": "Latina Calcio",
+   "away": "US Grosseto",
+   "dayKey": "2026-11-30",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.531,
+    "odds": 1.88
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "fd-I1-2026-11-30-Cagliari-Milan",
    "sport": "football",
    "league": "Serie A",
@@ -24897,6 +23739,23 @@
     "selection": "MS 2",
     "probability": 0.579,
     "odds": 1.7
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-serc-reg-ost-2026-11-30",
+   "sport": "football",
+   "league": "Serie C",
+   "kickoff": "2026-11-30T19:45:00Z",
+   "home": "Reggiana 1919",
+   "away": "AS Ostiamare",
+   "dayKey": "2026-11-30",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.596,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -24969,14 +23828,14 @@
  ],
  "unmatched": 0,
  "stats": {
-  "evaluated": 375,
-  "withOdds": 375,
-  "modelled": 175,
+  "evaluated": 353,
+  "withOdds": 353,
+  "modelled": 167,
   "filtered": 0,
   "thin": 0,
   "byEvaluated": {
-   "football": 175,
-   "basketball": 200
+   "football": 167,
+   "basketball": 186
   },
   "knownToday": {
    "football": 3,
@@ -24986,7 +23845,7 @@
  "sources": {
   "The Odds API": {
    "ok": true,
-   "info": "50 aktif lig, bugün-yarın maçı olan 36, bu çalışmada 0 yenilendi, önbellekte 0, kalan kredi 0"
+   "info": "50 aktif lig, bugün-yarın maçı olan 35, bu çalışmada 0 yenilendi, önbellekte 0, kalan kredi 0"
   },
   "football-data ek ligler": {
    "ok": true,
@@ -24994,7 +23853,7 @@
   },
   "football-data oranlar (Pinnacle)": {
    "ok": true,
-   "info": "175 maç (2026-11-26 – 2026-11-30), 71 tanesi önümüzdeki 5 günde"
+   "info": "175 maç (2026-11-26 – 2026-11-30), 61 tanesi önümüzdeki 5 günde"
   },
   "football-data sonuçlar": {
    "ok": true,
@@ -25006,7 +23865,7 @@
   },
   "Polymarket": {
    "ok": true,
-   "info": "679 maç, 37 tanesi eşleşti, 304 tanesi yeni eklendi"
+   "info": "660 maç, 30 tanesi eşleşti, 292 tanesi yeni eklendi"
   },
   "TheSportsDB (maç sayımı)": {
    "ok": true,
@@ -25022,11 +23881,11 @@
   },
   "ESPN (DraftKings oranları)": {
    "ok": true,
-   "info": "131 maç (oranlı 128), robotun maçlarıyla eşleşen 98"
+   "info": "129 maç (oranlı 129), robotun maçlarıyla eşleşen 87"
   },
   "NBA sonuçları (Polymarket kapanmış maçlar)": {
    "ok": true,
-   "info": "345 biten maç (6 sorgu), 0 alt/üst seçimi; DraftKings NBA 5 maç; {\"aday\":15,\"takim\":0,\"dkYok\":10,\"az\":0,\"oran\":5}; magic-wizards 218.5 beklenen 220.3 q0.51 | nets-hornets 212.5 beklenen 219.1 q0.54 | pacers-bulls 231.5 beklenen 234.4 q0.52 | thunder-bucks 226.5 beklenen 223.7 q0.52 | 76ers-rockets 219.5 beklenen 227.9 q0.56"
+   "info": "345 biten maç (6 sorgu), 0 alt/üst seçimi; DraftKings NBA 5 maç; {\"aday\":15,\"takim\":0,\"dkYok\":10,\"az\":0,\"oran\":5}; magic-wizards 218.5 beklenen 220.3 q0.51 | nets-hornets 212.5 beklenen 219.1 q0.54 | pacers-bulls 231.5 beklenen 234.4 q0.52 | thunder-bucks 224.5 beklenen 223.7 q0.51 | 76ers-rockets 219.5 beklenen 227.9 q0.56"
   },
   "Voleybol (Polymarket)": {
    "ok": true,
@@ -25034,7 +23893,7 @@
   },
   "Canlı maçlar (Polymarket)": {
    "ok": true,
-   "info": "100 canlı etkinlik, 9 tahmin"
+   "info": "100 canlı etkinlik, 12 tahmin"
   },
   "API-Football (sakat/cezalı)": {
    "ok": false,
@@ -25042,7 +23901,7 @@
   }
  },
  "everyMatch": {
-  "pending": 2409,
+  "pending": 2399,
   "done": 1128,
   "motor": 0.536,
   "piyasa": 0.5376,
