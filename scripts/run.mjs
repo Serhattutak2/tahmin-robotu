@@ -270,10 +270,10 @@ const matches = candidates.filter(c => inWindow(Date.parse(c.kickoff)) && Date.p
       for (const x of opts) if (x.kind === "side" && x.p >= 0.62 && x.p <= 0.77) cands.push({ key: x.key, pmId: x.pmId, pmIdx: x.pmIdx, kind: "side", label: x.label, p: x.p });
       const tl = (c.pmGame.lines || []).find(l => l.type === "totals" && Number.isFinite(l.line) && !(l.sp > 0.04));
       if (tl) { const oi = tl.names.findIndex(n => /over/i.test(n)), pO = tl.prices[oi >= 0 ? oi : 0]; if (pO > 0.2 && pO < 0.8) { const M = tl.line + sd * zOf(pO), up = pO >= 0.5;
-        const off = 0.53 * sd, L = up ? Math.floor(M - off - 0.5) + 0.5 : Math.ceil(M + off + 0.5) - 0.5, p = up ? Phi((M - L) / sd) : Phi((L - M) / sd);
+        const off = 0.41 * sd, L = up ? Math.floor(M - off - 0.5) + 0.5 : Math.ceil(M + off + 0.5) - 0.5, p = up ? Phi((M - L) / sd) : Phi((L - M) / sd);
         cands.push({ key: `ALT_T_${up ? "O" : "U"}_${L}`, pmId: null, pmIdx: null, kind: "total", line: L, alt: { type: "total", line: L, dir: up ? "over" : "under" }, slug, label: `Toplam sayı ${String(L).replace(".", ",")} ${up ? "Üst" : "Alt"}`, p }); } }
       const best = cands.sort((a, b) => b.p - a.p)[0]; if (!best) return null;
-      if (0.95 / best.p < 1.3) { const ok2 = cands.filter(x => 0.95 / x.p >= 1.3)[0]; if (!ok2) return null; Object.assign(best, ok2); }
+      if (0.95 / best.p < 1.4) { const ok2 = cands.filter(x => 0.95 / x.p >= 1.4)[0]; if (!ok2) return null; Object.assign(best, ok2); }
       return { ...base, bet: { ...best, est: +(0.95 / best.p).toFixed(2), minPlay: +Math.max(1.3, 1.03 / best.p).toFixed(2), odds: +(1 / best.p).toFixed(2), unverified: true, rule: "test" }, alts: [] };
     }
     const b = opts[0], need = x => +Math.max(1.2, 1.03 / x.p).toFixed(2);
@@ -365,7 +365,7 @@ const priceMatches = matches.filter(m => m.price);
 // Ayni mac farkli kaynaktan iki kez gelirse tam motorlu olan kalir.
 for (let i = matches.length - 1; i >= 0; i--) { const m = matches[i], j = matches.findIndex((x, k) => k !== i && x.sport === m.sport && Math.abs(Date.parse(x.kickoff) - Date.parse(m.kickoff)) < 3 * 3600e3 && sameName(x.home, m.home) && sameName(x.away, m.away)); if (j >= 0 && (!m.fdDiv || matches[j].fdDiv)) matches.splice(i, 1); }
 // Oran kontrolu oncesi kaydedilmis, baslamamis tahminler (site orani bilinmiyor, 1,30 alti olabilir) yenisiyle degistirilir.
-for (let i = tips.length - 1; i >= 0; i--) { const t = tips[i]; if (!t.shown && t.status === "pending" && Date.parse(t.kickoff) > now && ((t.est == null && ["ftall", "test", "voley2"].includes(t.rule)) || (t.rule === "ftall" && t.v !== 3))) tips.splice(i, 1); }
+for (let i = tips.length - 1; i >= 0; i--) { const t = tips[i]; if (!t.shown && t.status === "pending" && Date.parse(t.kickoff) > now && ((t.rule === "test" && !(t.est >= 1.4)) || (t.est == null && ["ftall", "test", "voley2"].includes(t.rule)) || (t.rule === "ftall" && t.v !== 3))) tips.splice(i, 1); }
 for (const m of matches) { const list = []; if (m.bet.rule === "test") list.push([m.bet, "test"]); else if (m.bet.rule === "basket") list.push([m.bet, "basket"]); else { if (m.bet.safe) list.push([m.bet, "kar"]); if (m.bet.second) list.push([m.bet.second, "isabet"]); } if (m.price) list.push([m.price, "fiyat"]); if (m.ah) list.push([m.ah, "ah"]); if (m.ftall) list.push([m.ftall, "ftall"]); for (const [bet, rule] of list) if (!tips.some(t => t.id === `${m.id}#${rule}`)) tips.push(tipFrom(m, bet, rule)); }
 // Kaydedilen tahmin, oran sonradan değişse de maç başlayana kadar listede kalsın (dün görünüp bugün görünmeme sorunu)
 for (const m of matches) { if (m.sport !== "football") continue; for (const rule of ["fiyat", "ah", "ftall"]) { const F = rule === "fiyat" ? "price" : rule; if (m[F]) continue; const t = tips.find(x => x.id === `${m.id}#${rule}` && x.status === "pending"); if (!t) continue; m[F] = { rule, key: t.key, pmId: t.pmId, pmIdx: t.pmIdx, label: t.label, minPlay: t.minPlay, odds: t.odds, b365: t.b365, side: t.side, line: t.line, kayit: true }; } }
@@ -437,11 +437,11 @@ const voley = [], vbNow = new Map(), vbWhy = {}; const vbW = k => { vbWhy[k] = (
       const base = { id: `pm-${e.slug}`, sport: "volleyball", league: (e.tags || []).map(t => t.label).find(l => l && !/sports|games|volleyball/i.test(l)) || "Voleybol", kickoff: new Date(t0).toISOString(), date: new Date(t0).toISOString().slice(0, 10), dayKey: ist(t0) };
       const [a, b] = String(e.title || "").split(/\s+vs\.?\s+/i); base.home = (a || names[0]).trim(); base.away = (b || names[1]).trim();
       let pick = null;
-      if (fp >= 0.70 && fp <= 0.79) pick = { key: `PM_${ml.id}_${fi}`, pmId: ml.id, pmIdx: fi, kind: "side", label: `${names[fi]} kazanır`, p: fp }; // guclu favori: gecmiste fiyatin ima ettiginden sik kazandi (%85)
-      else if (fp < 0.70) { const tm = (e.markets || []).find(m => m.sportsMarketType === "totals" && !m.closed && Number(m.line) === 3.5); // denk mac: 3-0 bitme ihtimali dusuk, mac 4-5 set surer (gecmiste %70)
+      if (fp >= 0.62 && fp <= 0.79) pick = { key: `PM_${ml.id}_${fi}`, pmId: ml.id, pmIdx: fi, kind: "side", label: `${names[fi]} kazanır`, p: fp }; // guclu favori: gecmiste fiyatin ima ettiginden sik kazandi (%85)
+      else if (fp < 0.62) { const tm = (e.markets || []).find(m => m.sportsMarketType === "totals" && !m.closed && Number(m.line) === 3.5); // denk mac: 3-0 bitme ihtimali dusuk, mac 4-5 set surer (gecmiste %70)
         if (tm) pick = { key: `PM_${tm.id}_0`, pmId: tm.id, pmIdx: 0, kind: "total", label: "Toplam set 3,5 üst (maç en az 4 set sürer)", p: fp < 0.62 ? 0.70 : 0.65 }; }
       if (!pick) { vbW(fp > 0.79 ? "cokdusukoran" : "toplampazariyok"); continue; }
-      if (0.94 / pick.p < 1.3) { vbW("oran130alti"); continue; }
+      if (0.94 / pick.p < 1.4) { vbW("oran140alti"); continue; }
       voley.push({ ...base, key: pick.key, pmId: pick.pmId, pmIdx: pick.pmIdx, kind: pick.kind, label: pick.label, est: +(0.94 / pick.p).toFixed(2), odds: +(1 / pick.p).toFixed(2), minPlay: +Math.max(1.3, 1.03 / pick.p).toFixed(2) }); }
     for (const x of voley) if (!tips.some(t => t.id === `${x.id}#voley2`)) tips.push(tipFrom({ ...x, fdDiv: null }, { key: x.key, pmId: x.pmId, pmIdx: x.pmIdx, kind: x.kind, label: x.label, minPlay: x.minPlay, odds: x.odds, est: x.est }, "voley2"));
     note(nm, true, `${evs.length} açık etkinlik, ${voley.length} seçim ${JSON.stringify(vbWhy)}`);
@@ -571,7 +571,7 @@ const trusted = k => k === "ah" || (siteKar[k]?.n >= 30 && siteKar[k].kar / site
 const MIN_ODDS = 1.4, PER_DAY = 10;
 // Orta risk: kanitlanmis kural degil ama gercek site oraniyla degeri -%2'den iyi (gecmiste gunun en iyi adaylari: rastgeleden cok daha az zarar, ~-%2).
 const valOf = t => t.val ?? (t.p0 != null ? t.p0 * estOf(t) - 1 : null);
-const tier2 = t => (t.rule === "ftall" && t.v === 3 && (t.p0 ?? 0) >= 0.6) || (["fiyat", "bkou"].includes(t.rule) && valOf(t) != null && valOf(t) >= 0); // ders (22-24 Kasim): degeri eksi olan "orta risk" bahisler uzun vadede zarar ettirir; artik verilmez
+const tier2 = t => (t.rule === "ftall" && t.v === 3 && (t.p0 ?? 0) >= 0.6) || (["test", "voley2"].includes(t.rule) && (t.p0 ?? 1.03 / t.minPlay) >= 0.6) || (["fiyat", "bkou"].includes(t.rule) && valOf(t) != null && valOf(t) >= 0); // ders (22-24 Kasim): degeri eksi olan "orta risk" bahisler uzun vadede zarar ettirir; artik verilmez
 for (const t of [...tips].sort((a, b) => (b.rule === "bkou") - (a.rule === "bkou") || String(a.recordedAt).localeCompare(String(b.recordedAt)))) { const dk = ist(Date.parse(t.kickoff)), mid = t.id.split("#")[0]; if (!boardDays.has(dk) || boardSeen.has(mid)) continue; const legacy = !t.shown && t.status !== "pending" && Date.parse(t.kickoff) < Date.parse("2026-11-25T10:00:00Z") && shownTip(t) && (trusted(ruleKey(t)) || (["ftall", "fiyat", "bkou"].includes(t.rule) && valOf(t) != null && valOf(t) >= -0.02)) && estOf(t) >= MIN_ODDS; if (legacy) t.shown = "eski"; if (!t.shown && (t.status !== "pending" || !shownTip(t) || !(trusted(ruleKey(t)) || tier2(t)) || !(estOf(t) >= MIN_ODDS))) continue; boardSeen.add(mid); // sitede bir kez gosterilen tahmin (t.shown) hep kalir; sonradan gosterilmeyen tahmin gecmise eklenmez
   board.push({ id: t.id, shown: !!t.shown, v2old: t.rule === "ftall" && t.v !== 3, rk: ruleKey(t), sport: t.sport, dayKey: dk, league: t.league, kickoff: t.kickoff, home: t.home, away: t.away, tier: trusted(ruleKey(t)) ? "saglam" : "orta", book: t.book || (t.rule === "ah" || t.rule === "fiyat" ? "bet365" : null), val: valOf(t) == null ? null : +valOf(t).toFixed(3), label: t.label, minPlay: t.minPlay, est: +Number(estOf(t)).toFixed(2), odds: t.odds, p: +(t.p0 ?? (t.rule === "bkou" ? (bkou.find(x => `${x.id}#bkou` === t.id)?.conf ?? 0.70) : null) ?? Math.min(0.85, 1.03 / t.minPlay)).toFixed(3), status: t.status, score: t.score || "", profit: t.profit ?? null }); }
 // Ayni mac farkli kaynaklardan iki kez kaydedildiyse ("Cardiff - Preston" / "Cardiff City FC - Preston North End FC") bir kez gosterilir.
