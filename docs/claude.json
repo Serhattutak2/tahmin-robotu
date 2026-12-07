@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:08:44.625Z",
+  "updatedAt": "2026-12-07T08:06:57.167Z",
   "nextUpdate": "4 saatte bir",
   "note": "Bu sayfa robottan bağımsızdır. Claude her 4 saatte bir maçları web'de araştırır: başka sitelerin tahminleri (LiveScore, SI, Sports Mole, BettingPros vb.), oranlar, form, sakat/cezalılar. Birden çok kaynağın aynı yönü gösterdiği en sağlam tahminleri buraya yazar ve biten maçların sonucunu işler. Futbol, basketbol ve voleybol (uygun maç varsa). Oran en az 1,40. Kazanç garantisi yoktur; küçük birimle oyna. Verilen tahminler hiçbir zaman silinmez; sonuçlananlar Geçmiş sonuçlar bölümünde kalır.",
   "picks": [
@@ -204,6 +204,34 @@
       "status": "pending"
     },
     {
+      "id": "2026-12-08-villarreal-sabah",
+      "sport": "football",
+      "league": "UEFA Şampiyonlar Ligi",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "home": "Villarreal",
+      "away": "Sabah",
+      "pick": "Villarreal -1,5 handikap (2+ farkla kazanır)",
+      "odds": 1.7,
+      "minOdds": 1.55,
+      "confidence": 6,
+      "reason": "KickOff modeli Villarreal'e %80 galibiyet ve ~3,2-0,9 gol beklentisi veriyor (en olası skorlar 3-0, 2-0, 3-1); robot modeli de 'Villarreal 2+ farkla kazanır' diyor. MS 1 oranı 1,20 çok düşük olduğu için handikap seçildi; oran tahminidir, Melbet'te en az 1,55 ise oyna.",
+      "sources": [
+        {
+          "name": "KickOff",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/villarreal-vs-sabah/"
+        },
+        {
+          "name": "22Bet News (form)",
+          "url": "https://news.22bet.com/predictions/villarreal-vs-sabah-fa-prediction-booking-code-08-12-2026/"
+        },
+        {
+          "name": "Robot (docs/data.json)",
+          "url": "https://serhattutak2.github.io/tahmin-robotu/data.json"
+        }
+      ],
+      "status": "pending"
+    },
+    {
       "id": "2026-12-08-aek-galatasaray",
       "sport": "football",
       "league": "Şampiyonlar Ligi",
@@ -247,6 +275,34 @@
         {
           "name": "22Bet form verisi",
           "url": "https://news.22bet.com/predictions/napoli-vs-club-brugge-kv-prediction-booking-code-08-12-2026/"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-08-roma-sporting",
+      "sport": "football",
+      "league": "UEFA Şampiyonlar Ligi",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": "Roma",
+      "away": "Sporting",
+      "pick": "Roma kazanır (MS 1)",
+      "odds": 1.6,
+      "minOdds": 1.45,
+      "confidence": 5,
+      "reason": "KickOff modeli Roma'ya %59 galibiyet veriyor (bet365 1,62), robot modeli de MS 1 (%66) diyor; Roma son 5 iç saha maçının hepsini kazandı (22Bet form). Sporting deplasmanda formda olduğu için güven orta.",
+      "sources": [
+        {
+          "name": "KickOff",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/roma-vs-sporting-lisbon/"
+        },
+        {
+          "name": "22Bet News (form)",
+          "url": "https://news.22bet.com/predictions/as-roma-vs-sporting-cp-prediction-booking-code-08-12-2026/"
+        },
+        {
+          "name": "Robot (docs/data.json)",
+          "url": "https://serhattutak2.github.io/tahmin-robotu/data.json"
         }
       ],
       "status": "pending"
