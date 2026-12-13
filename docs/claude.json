@@ -1,28 +1,56 @@
 {
-  "updatedAt": "2026-12-13T00:07:46.391Z",
+  "updatedAt": "2026-12-13T04:08:02.405Z",
   "nextUpdate": "4 saatte bir",
   "note": "Bu sayfa robottan bağımsızdır. Claude her 4 saatte bir maçları web'de araştırır: başka sitelerin tahminleri (LiveScore, SI, Sports Mole, BettingPros vb.), oranlar, form, sakat/cezalılar. Birden çok kaynağın aynı yönü gösterdiği en sağlam tahminleri buraya yazar ve biten maçların sonucunu işler. Futbol, basketbol ve voleybol (uygun maç varsa). Oran en az 1,40. Kazanç garantisi yoktur; küçük birimle oyna. Verilen tahminler hiçbir zaman silinmez; sonuçlananlar Geçmiş sonuçlar bölümünde kalır.",
   "picks": [
     {
-      "id": "2026-12-13-fenerbahce-trabzonspor",
-      "sport": "football",
-      "league": "Süper Lig",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "home": "Fenerbahçe",
-      "away": "Trabzonspor",
-      "pick": "2,5 Üst",
-      "odds": 1.44,
+      "id": "2026-12-13-utah-jazz-denver-nuggets",
+      "sport": "basketball",
+      "league": "NBA",
+      "kickoff": "2026-12-13T02:30:00Z",
+      "home": "Utah Jazz",
+      "away": "Denver Nuggets",
+      "pick": "Nuggets kazanır (MS 2)",
+      "odds": 1.47,
       "minOdds": 1.4,
       "confidence": 6,
-      "reason": "KickOff algoritması %69 ile 2,5 Üst'ü en iyi tahmin gösteriyor; robot modeli de %67 (bet365 ~1,44). Trabzonspor son 5 maçı kazandı, Fenerbahçe'de Greenwood (9) ve Muriqi (7) golcü formda.",
+      "reason": "Sports Mole Nuggets -5,5 öneriyor, Betseeker günün kombinesinde Nuggets var; Jazz 7-18 ve Jackson Jr. ile Green yok. Bahis sitelerinde Nuggets oranı yaklaşık 1,45-1,49.",
       "sources": [
         {
-          "name": "KickOff",
-          "url": "https://www.kickoff.co.uk/turkish-super-lig-predictions-stats-odds/fenerbahce-vs-trabzonspor/"
+          "name": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"
         },
         {
-          "name": "Sportiko",
-          "url": "https://sportiko.ai/matches/109397-fenerbahce-vs-trabzonspor"
+          "name": "Betseeker",
+          "url": "https://www.betseeker.com.au/nba/nba-tips/nba-tips-sunday-december-13-nba-picks-multi/"
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://bleacherreport.com/game/denver-nuggets-vs-utah-jazz-2026-12-12-19-30"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-13-atletico-madrid-valencia",
+      "sport": "football",
+      "league": "İspanya La Liga",
+      "kickoff": "2026-12-13T13:00:00Z",
+      "home": "Atlético Madrid",
+      "away": "Valencia",
+      "pick": "2,5 Alt",
+      "odds": 2.1,
+      "minOdds": 1.85,
+      "confidence": 5,
+      "reason": "Stats Insider en iyi bahis olarak 2,5 Alt (2,10) veriyor; SoccerNews Valencia’nın 5 maçtır yenilmediğini ve son 465 dakikada tek gol yediğini, Atlético’nun Sørloth’suz ve formsuz olduğunu yazıyor. Robot modeli de 3,5 Alt yönünde. Riskli oran, düşük güven.",
+      "sources": [
+        {
+          "name": "Stats Insider",
+          "url": "https://www.statsinsider.com.au/news/atletico-madrid-vs-valencia-prediction-and-tips-14-december-2026"
+        },
+        {
+          "name": "SoccerNews",
+          "url": "https://www.soccernews.com/prediction-atletico-madrid-vs-valencia/409818/"
         }
       ],
       "status": "pending"
@@ -47,6 +75,54 @@
         {
           "name": "Football Whispers",
           "url": "https://footballwhispers.com/blog/arsenal-vs-bournemouth-prediction-13-12-2026/"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-13-inter-torino",
+      "sport": "football",
+      "league": "İtalya Serie A",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "home": "Inter",
+      "away": "Torino",
+      "pick": "Inter -1,5 handikap (en az 2 farkla kazanır)",
+      "odds": 1.75,
+      "minOdds": 1.6,
+      "confidence": 6,
+      "reason": "Squawka 3-0 Inter bekliyor (Inter MS oranı ~1,25, 2,5 Üst ~1,40); robotun modeli 2,8-0,7 gol beklentisi veriyor. Inter evde 7/7 galip (23 gol), Torino son 5 ligde galibiyetsiz. Bastoni ve Çalhanoğlu yok; oran yaklaşık, oynamadan önce kontrol et.",
+      "sources": [
+        {
+          "name": "Squawka",
+          "url": "https://www.squawka.com/en/news/previews/inter-vs-torino-predictions-betting-tips-13-12-26/"
+        },
+        {
+          "name": "Robot modeli (docs/data.json)",
+          "url": "https://serhattutak2.github.io/tahmin-robotu/data.json"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "2026-12-13-fenerbahce-trabzonspor",
+      "sport": "football",
+      "league": "Süper Lig",
+      "kickoff": "2026-12-13T16:00:00Z",
+      "home": "Fenerbahçe",
+      "away": "Trabzonspor",
+      "pick": "2,5 Üst",
+      "odds": 1.44,
+      "minOdds": 1.4,
+      "confidence": 6,
+      "reason": "KickOff algoritması %69 ile 2,5 Üst'ü en iyi tahmin gösteriyor; robot modeli de %67 (bet365 ~1,44). Trabzonspor son 5 maçı kazandı, Fenerbahçe'de Greenwood (9) ve Muriqi (7) golcü formda.",
+      "sources": [
+        {
+          "name": "KickOff",
+          "url": "https://www.kickoff.co.uk/turkish-super-lig-predictions-stats-odds/fenerbahce-vs-trabzonspor/"
+        },
+        {
+          "name": "Sportiko",
+          "url": "https://sportiko.ai/matches/109397-fenerbahce-vs-trabzonspor"
         }
       ],
       "status": "pending"
@@ -159,34 +235,6 @@
         {
           "name": "The Football Faithful",
           "url": "https://thefootballfaithful.com/real-madrid-vs-osasuna-prediction-odds-13-12-2026/"
-        }
-      ],
-      "status": "pending"
-    },
-    {
-      "id": "2026-12-13-utah-jazz-denver-nuggets",
-      "sport": "basketball",
-      "league": "NBA",
-      "kickoff": "2026-12-13T02:30:00Z",
-      "home": "Utah Jazz",
-      "away": "Denver Nuggets",
-      "pick": "Nuggets kazanır (MS 2)",
-      "odds": 1.47,
-      "minOdds": 1.4,
-      "confidence": 6,
-      "reason": "Sports Mole Nuggets -5,5 öneriyor, Betseeker günün kombinesinde Nuggets var; Jazz 7-18 ve Jackson Jr. ile Green yok. Bahis sitelerinde Nuggets oranı yaklaşık 1,45-1,49.",
-      "sources": [
-        {
-          "name": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"
-        },
-        {
-          "name": "Betseeker",
-          "url": "https://www.betseeker.com.au/nba/nba-tips/nba-tips-sunday-december-13-nba-picks-multi/"
-        },
-        {
-          "name": "Bleacher Report",
-          "url": "https://bleacherreport.com/game/denver-nuggets-vs-utah-jazz-2026-12-12-19-30"
         }
       ],
       "status": "pending"
