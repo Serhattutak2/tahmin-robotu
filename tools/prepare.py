@@ -21,6 +21,13 @@ for p in glob.glob(os.path.join(root, '**', 'Info.plist'), recursive=True):
         d['ITSAppUsesNonExemptEncryption'] = False
         d['LSApplicationCategoryType'] = 'public.app-category.sports'
     plistlib.dump(d, open(p, 'wb')); print('plist:', p, '(eklenti)' if ext else '(uygulama)')
+# paket kimliklerini sabitle (eklenti, uygulama kimliğiyle başlamalı)
+for pb in glob.glob(os.path.join(root, '**', 'project.pbxproj'), recursive=True):
+    t = open(pb, encoding='utf-8').read()
+    print('önceki kimlikler:', sorted(set(re.findall(r'PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);', t))))
+    t = re.sub(r'PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);', lambda m: 'PRODUCT_BUNDLE_IDENTIFIER = ' + ('com.serhattutak.canlitahmin.Extension' if 'xtension' in m.group(1) else 'com.serhattutak.canlitahmin') + ';', t)
+    open(pb, 'w', encoding='utf-8').write(t)
+    print('yeni kimlikler:', sorted(set(re.findall(r'PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);', t))))
 TR = """<p>Canlı Tahmin Asistanı bir Safari eklentisidir.</p>
 <p><b>Açmak için:</b> Ayarlar › Uygulamalar › Safari › Uzantılar › <b>Canlı Tahmin Asistanı</b> → Aç. "Tüm Web Siteleri" için <b>İzin Ver</b> seç.</p>
 <p>Sonra Safari'de <b>sofascore.com/tr</b> adresinde bir maç aç: tahmin kutusu sağ altta çıkar.</p>"""
