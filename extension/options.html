@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Canlı Tahmin Asistanı — Ayarlar</title>
+<link rel="stylesheet" href="ui.css"></head>
+<body>
+<header><h1>Ayarlar</h1><a href="history.html">Geçmiş, kalibrasyon ve özet →</a></header>
+<main>
+<section>
+  <h2>Kasa ve değer</h2>
+  <div id="g1"></div>
+</section>
+<section>
+  <h2>Disiplin</h2>
+  <p class="hint">Bu sınırlar dolunca eklenti "Oynadım" düğmesini gizler ve uyarı gösterir.</p>
+  <div id="g2"></div>
+</section>
+<section>
+  <h2>Davranış</h2>
+  <div id="g3"></div>
+</section>
+<section>
+  <h2>Futbol lig ortalamaları (maç başına)</h2>
+  <p class="hint">"Eşleşme metni" maç sayfasının üstündeki yol satırında aranır (ör. <i>Futbol &gt; Türkiye &gt; Süper Lig</i>). Maçın "Puan durumu" sekmesini bir kez açarsan gol gücü oradan otomatik hesaplanır; korner ve kart için bu tablo kullanılır.</p>
+  <table id="lg"><thead><tr><th>Eşleşme metni</th><th>Gol</th><th>Korner</th><th>Kart</th><th></th></tr></thead><tbody></tbody>
+  <tfoot><tr><td><b>Varsayılan (diğer ligler)</b></td><td><input type="number" step="0.05" id="dg"></td><td><input type="number" step="0.1" id="dc"></td><td><input type="number" step="0.1" id="dk"></td><td></td></tr></tfoot></table>
+  <button id="addF" class="sec">+ Lig ekle</button>
+</section>
+<section>
+  <h2>Basketbol lig ortalamaları (maç başı toplam sayı)</h2>
+  <p class="hint">2025-26 değerleri. Maçın "Puan durumu" sekmesini açarsan iki takımın kendi ortalamaları da hesaba katılır. NBA işaretli liglerde çeyrek 12 dakika sayılır.</p>
+  <table id="bl"><thead><tr><th>Eşleşme metni</th><th>Toplam</th><th>NBA (12 dk)</th><th></th></tr></thead><tbody></tbody>
+  <tfoot><tr><td><b>Varsayılan (diğer ligler)</b></td><td><input type="number" step="0.5" id="bd"></td><td></td><td></td></tr></tfoot></table>
+  <button id="addB" class="sec">+ Lig ekle</button>
+</section>
+<div class="actions"><button id="save">Kaydet</button><button id="reset" class="sec">Varsayılanlara dön</button><span id="msg"></span></div>
+<p class="small" style="margin-top:18px">Kumar alışkanlığın kontrolden çıkıyorsa Yeşilay Danışmanlık Merkezi (YEDAM) ücretsiz destek verir: <b>115</b>.</p>
+</main>
+<script src="core.js"></script>
+<script src="options.js"></script>
+</body></html>

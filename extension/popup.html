@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><link rel="stylesheet" href="ui.css">
+<style>body{width:310px}header{padding:10px 14px}header h1{font-size:15px}main{padding:10px 14px}table{font-size:12.5px}.actions{margin-top:10px}button{flex:1}</style></head>
+<body>
+<header><h1>Canlı Tahmin Asistanı</h1></header>
+<main>
+  <p class="small">Flashscore veya SofaScore'da maç sayfası aç; kutu sağ altta çıkar. <b>SofaScore</b>'da İddaa oranları otomatik okunur. Futbolda <b>İstatistik</b>, maç öncesi güç için bir kez <b>Puan durumu</b> sekmesini aç.</p>
+  <table><thead><tr><th>Market</th><th>İsabet</th><th>Kâr</th></tr></thead><tbody id="s"></tbody></table>
+  <p class="small" id="t"></p>
+  <div class="actions"><button id="h">Geçmiş ve kalibrasyon</button><button id="o" class="sec">Ayarlar</button></div>
+</main>
+<script src="summary.js"></script>
+<script src="popup.js"></script>
+</body></html>

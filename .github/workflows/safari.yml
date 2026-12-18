@@ -1,0 +1,94 @@
+# Canlı Tahmin Asistanı — iPhone Safari eklentisi
+# - Her push'ta: Chrome eklentisinden Xcode projesi üretir, imzasız derler (hata kontrolü).
+# - App Store Connect anahtarları varsa paket kimliklerini kaydeder, uygulama kaydını kontrol eder.
+# - SADECE commit mesajında [testflight] varsa imzalayıp TestFlight'a yükler.
+# Gerekli gizli anahtarlar: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, IOS_TEAM_ID
+name: Safari eklentisi (iOS)
+on:
+  push:
+    branches: [safari-eklenti]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    env:
+      HAS_KEYS: ${{ secrets.ASC_KEY_P8 != '' && secrets.IOS_TEAM_ID != '' && secrets.ASC_KEY_ID != '' && secrets.ASC_ISSUER_ID != '' }}
+      DO_TF: ${{ contains(github.event.head_commit.message, '[testflight]') }}
+      KID: ${{ secrets.ASC_KEY_ID }}
+      ISS: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Günlük dosyası
+        run: echo "Safari eklentisi derlemesi — $(date -u)" > $RUNNER_TEMP/log.txt
+      - name: Gizli anahtar kontrolü
+        run: |
+          echo "ANAHTARLAR: ${HAS_KEYS} (ASC_KEY_P8=$([ -n "$P8" ] && echo var || echo yok), ASC_KEY_ID=$([ -n "$KID" ] && echo var || echo yok), ASC_ISSUER_ID=$([ -n "$ISS" ] && echo var || echo yok), IOS_TEAM_ID=${{ secrets.IOS_TEAM_ID != '' && 'var' || 'yok' }})" | tee -a $RUNNER_TEMP/log.txt
+          echo "TESTFLIGHT_ISTENDI: ${DO_TF}" | tee -a $RUNNER_TEMP/log.txt
+      - name: Xcode seç
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -v -i beta | sort -V | tail -1); [ -n "$X" ] || X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$X"; xcodebuild -version | tee -a $RUNNER_TEMP/log.txt
+      - name: Xcode projesi üret
+        run: |
+          set -o pipefail
+          xcrun safari-web-extension-converter extension --project-location gen --app-name CanliTahmin \
+            --bundle-identifier com.serhattutak.canlitahmin --swift --ios-only --copy-resources --no-open --no-prompt --force 2>&1 | tee -a $RUNNER_TEMP/log.txt
+          python3 tools/prepare.py gen assets/icon-1024.png 2>&1 | tee -a $RUNNER_TEMP/log.txt
+          PROJ=$(find gen -name "*.xcodeproj" -maxdepth 3 | head -1); echo "PROJ=$PROJ" >> $GITHUB_ENV
+          xcodebuild -list -json -project "$PROJ" > $RUNNER_TEMP/list.json; cat $RUNNER_TEMP/list.json | tee -a $RUNNER_TEMP/log.txt
+          SCHEME=$(python3 -c "import json;d=json.load(open('$RUNNER_TEMP/list.json'))['project'];s=[x for x in d['schemes'] if 'xtension' not in x];print((s or d['schemes'])[0])")
+          echo "SCHEME=$SCHEME" >> $GITHUB_ENV; echo "Şema: $SCHEME" | tee -a $RUNNER_TEMP/log.txt
+      - name: İmzasız derleme (kontrol)
+        run: |
+          set -o pipefail
+          xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" TARGETED_DEVICE_FAMILY=1 IPHONEOS_DEPLOYMENT_TARGET=16.4 \
+            MARKETING_VERSION=1.0 CURRENT_PROJECT_VERSION=${{ github.run_number }} build > $RUNNER_TEMP/build.log 2>&1 \
+            && echo "IMZASIZ_DERLEME: BASARILI" | tee -a $RUNNER_TEMP/log.txt \
+            || { echo "IMZASIZ_DERLEME: HATA" | tee -a $RUNNER_TEMP/log.txt; grep -E 'error' $RUNNER_TEMP/build.log | head -40 | tee -a $RUNNER_TEMP/log.txt; exit 1; }
+      - name: App Store Connect hazırlık
+        if: env.HAS_KEYS == 'true'
+        run: |
+          pip3 install --quiet --break-system-packages pyjwt cryptography 2>/dev/null || pip3 install --quiet pyjwt cryptography
+          python3 tools/asc.py hazirlik 2>&1 | tee -a $RUNNER_TEMP/log.txt
+      - name: TestFlight'a yükle
+        if: env.HAS_KEYS == 'true' && env.DO_TF == 'true'
+        env:
+          TEAM: ${{ secrets.IOS_TEAM_ID }}
+        run: |
+          set -o pipefail
+          TEAM=$(printf '%s' "$TEAM" | LC_ALL=C tr -cd 'A-Za-z0-9'); KIDc=$(printf '%s' "$KID" | LC_ALL=C tr -cd 'A-Za-z0-9'); ISSc=$(printf '%s' "$ISS" | LC_ALL=C tr -cd 'A-Za-z0-9-')
+          P8c=$(printf '%s\n' "$P8" | tr -d '\r' | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' | grep -v '^$')
+          mkdir -p ~/.appstoreconnect/private_keys; KP=~/.appstoreconnect/private_keys/AuthKey_$KIDc.p8; printf '%s\n' "$P8c" > $KP
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $KP -authenticationKeyID $KIDc -authenticationKeyIssuerID $ISSc"
+          xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build -archivePath build/CT.xcarchive archive $AUTH DEVELOPMENT_TEAM=$TEAM CODE_SIGN_STYLE=Automatic \
+            TARGETED_DEVICE_FAMILY=1 IPHONEOS_DEPLOYMENT_TARGET=16.4 MARKETING_VERSION=1.0 CURRENT_PROJECT_VERSION=${{ github.run_number }} > $RUNNER_TEMP/arch.log 2>&1 \
+            || { echo "ARSIV: HATA" | tee -a $RUNNER_TEMP/log.txt; grep -E 'error|Error' $RUNNER_TEMP/arch.log | tail -40 | tee -a $RUNNER_TEMP/log.txt; exit 1; }
+          echo "ARSIV: BASARILI" | tee -a $RUNNER_TEMP/log.txt
+          cat > ex.plist <<PL
+          <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>teamID</key><string>$TEAM</string>
+          <key>signingStyle</key><string>automatic</string><key>uploadSymbols</key><true/></dict></plist>
+          PL
+          xcodebuild -exportArchive -archivePath build/CT.xcarchive -exportOptionsPlist ex.plist -exportPath out $AUTH > $RUNNER_TEMP/exp.log 2>&1 \
+            || { echo "DISA_AKTARIM: HATA" | tee -a $RUNNER_TEMP/log.txt; tail -30 $RUNNER_TEMP/exp.log | tee -a $RUNNER_TEMP/log.txt; exit 1; }
+          xcrun altool --upload-app -f out/*.ipa -t ios --apiKey "$KIDc" --apiIssuer "$ISSc" > $RUNNER_TEMP/up.log 2>&1 \
+            && echo "TESTFLIGHT_YUKLEME: BASARILI (build ${{ github.run_number }})" | tee -a $RUNNER_TEMP/log.txt \
+            || { echo "TESTFLIGHT_YUKLEME: HATA" | tee -a $RUNNER_TEMP/log.txt; tail -30 $RUNNER_TEMP/up.log | tee -a $RUNNER_TEMP/log.txt; exit 1; }
+          python3 tools/asc.py tfgrup 2>&1 | tee -a $RUNNER_TEMP/log.txt || true
+      - name: Günlüğü yayınla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=$RUNNER_TEMP/log.txt; [ -f "$f" ] || exit 0
+          [ -n "$ISS" ] && sed -i '' -e "s/$(printf '%s' "$ISS" | LC_ALL=C tr -cd 'A-Za-z0-9-')/[ISSUER]/g" "$f" || true
+          [ -n "$KID" ] && sed -i '' -e "s/$(printf '%s' "$KID" | LC_ALL=C tr -cd 'A-Za-z0-9')/[KEYID]/g" "$f" || true
+          sed -i '' -e '/PRIVATE KEY/d' "$f" || true
+          cp "$f" safari-log.txt
+          gh release view safari-ci >/dev/null 2>&1 || gh release create safari-ci --target safari-eklenti --prerelease --title "Safari eklentisi CI günlüğü" --notes "Derleme günlükleri"
+          gh release upload safari-ci safari-log.txt --clobber

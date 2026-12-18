@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Canlı Tahmin Asistanı — Geçmiş ve kalibrasyon</title>
+<link rel="stylesheet" href="ui.css"></head>
+<body>
+<header><h1>Geçmiş, kalibrasyon ve özet</h1><a href="options.html">Ayarlar →</a></header>
+<main>
+<section>
+  <h2>Bugünkü durum</h2>
+  <div id="disc"></div>
+</section>
+<section>
+  <h2>Oynadığın bahisler: hangi market kazandırıyor?</h2>
+  <p class="hint">Sonuçlar maç sayfası açıkken otomatik işaretlenir (korner/kart için istatistik sekmesi gerekir). Kâr kasanın yüzdesi olarak; ROI = kâr / yatırılan. Küçük örneklemde (100'ün altı) sonuçlar şans eseri olabilir.</p>
+  <table id="sum"><thead><tr><th>Market</th><th>Bahis</th><th>Tuttu</th><th>Kayıp</th><th>İade</th><th>Bekleyen</th><th>İsabet</th><th>Kâr (% kasa)</th><th>ROI</th></tr></thead><tbody></tbody></table>
+</section>
+<section>
+  <h2>Model kalibrasyonu (tüm gösterilen tahminlerin kâğıt üstü takibi)</h2>
+  <p class="hint">Eklenti gösterdiği her tahmini kaydeder ve sonucu işaretler. "Model %" ile "Gerçekleşen %" birbirine yakınsa model dürüst demektir. Oran girdiğin kayıtlarda model ile piyasa karşılaştırılır (log-loss: düşük olan daha iyi tahmin eder).</p>
+  <table id="cal"><thead><tr><th>Market</th><th>Sonuçlanan</th><th>Model %</th><th>Gerçekleşen %</th><th>Brier</th><th>Model / Piyasa log-loss</th><th>Durum</th></tr></thead><tbody></tbody></table>
+  <div class="actions" style="margin-top:10px"><label class="cb" style="margin:0">Güvenilirlik tablosu: <select id="relCat"></select></label></div>
+  <table id="rel"><thead><tr><th>Model aralığı</th><th>Kayıt</th><th>Model ort.</th><th>Gerçekleşen</th><th></th></tr></thead><tbody></tbody></table>
+</section>
+<section>
+  <h2>Oynanan bahisler</h2>
+  <div class="actions" style="margin-bottom:8px">
+    <label class="cb" style="margin:0"><input type="checkbox" id="onlyPending"> Sadece bekleyenler</label>
+    <button id="csvH" class="sec sm">CSV indir</button>
+    <button id="clearH" class="sec sm">Bahis geçmişini sil</button>
+  </div>
+  <table id="hist"><thead><tr><th>Tarih</th><th>Maç</th><th>Anı</th><th>Market</th><th>Model</th><th>Oran</th><th>Stake</th><th>Sonuç</th></tr></thead><tbody></tbody></table>
+  <p class="small" id="empty"></p>
+</section>
+<section>
+  <h2>Takip kayıtları</h2>
+  <p class="small" id="trackInfo"></p>
+  <div class="actions"><button id="csvT" class="sec sm">Takip CSV indir</button><button id="clearT" class="sec sm">Takip kayıtlarını sil</button></div>
+</section>
+<p class="small">Kumar alışkanlığın kontrolden çıkıyorsa Yeşilay Danışmanlık Merkezi (YEDAM) ücretsiz destek verir: <b>115</b>.</p>
+</main>
+<script src="core.js"></script>
+<script src="summary.js"></script>
+<script src="history.js"></script>
+</body></html>
