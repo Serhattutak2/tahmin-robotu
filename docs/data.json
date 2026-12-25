@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:29:37.720Z",
+ "generatedAt": "2026-12-25T21:41:39.510Z",
  "strategy": {
   "minEdge": 0.04,
   "maxOdds": 10,
@@ -94,26 +94,7 @@
  },
  "x1": [],
  "bkou": [],
- "voley": [
-  {
-   "id": "pm-vbefeler-geb-hal-2026-12-26",
-   "sport": "volleyball",
-   "league": "Efeler Ligi",
-   "kickoff": "2026-12-26T10:00:00.000Z",
-   "date": "2026-12-26",
-   "dayKey": "2026-12-26",
-   "home": "Gebze Genclik",
-   "away": "Halkbank Ankara",
-   "key": "PM_8039224_1",
-   "pmId": "8039224",
-   "pmIdx": 1,
-   "kind": "side",
-   "label": "Halkbank Ankara kazanır",
-   "est": 1.49,
-   "odds": 1.59,
-   "minPlay": 1.63
-  }
- ],
+ "voley": [],
  "canli": [],
  "board": [
   {
@@ -14669,20 +14650,20 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7291,
-    "lowOdds": true,
-    "key": "12",
-    "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.4,
-    "odds": 1.29,
+    "p": 0.7236,
+    "lowOdds": false,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.41,
+    "odds": 1.32,
     "estOdds": null,
     "value": false,
     "book": "bet365"
    },
    "alts": [
     {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.42
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.41
     },
     {
      "label": "Deplasman kaybetmez (X2)",
@@ -14706,7 +14687,16 @@
      1.52,
      1.19
     ]
-   }
+   },
+   "legs": [
+    {
+     "key": "1X",
+     "label": "Ev sahibi kaybetmez (1X)",
+     "mp": 0.7236,
+     "odds": 1.32,
+     "minPlay": 1.41
+    }
+   ]
   },
   {
    "id": "fd-E1-2026-12-26-Bolton-Burnley",
@@ -14936,7 +14926,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8867,
+    "p": 0.8945,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -14953,20 +14943,20 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.41
+     "minPlay": 1.38
     }
    ],
    "price": {
-    "ev": 0.021903448275861992,
-    "p": 0.7241,
+    "ev": 0.04244422110552759,
+    "p": 0.7387,
     "key": "MS1",
     "label": "MS 1",
     "odds": 1.44,
-    "minPlay": 1.41,
+    "minPlay": 1.38,
     "b365": 1.38,
     "book": "en yüksek oran",
     "rule": "fiyat",
-    "b365ok": false,
+    "b365ok": true,
     "strong": false,
     "first": 1.44,
     "move": "sabit"
@@ -14984,6 +14974,42 @@
     "line": null,
     "kayit": true
    }
+  },
+  {
+   "id": "pm-nls-mai-bil-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T13:00:00Z",
+   "home": "Maidstone United FC",
+   "away": "Billericay Town",
+   "dayKey": "2026-12-26",
+   "date": "2026-12-26",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.76,
+    "lowOdds": false,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.34,
+    "odds": 1.32,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.36
+    },
+    {
+     "label": "MS 1",
+     "minPlay": 2
+    }
+   ]
   },
   {
    "id": "pm-nls-ebb-dag-2026-12-26",
@@ -15036,11 +15062,11 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.77,
+    "p": 0.7711,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.33,
+    "minPlay": 1.32,
     "odds": 1.3,
     "estOdds": null,
     "value": false,
@@ -15053,43 +15079,7 @@
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.69
-    }
-   ]
-  },
-  {
-   "id": "pm-nls-mai-bil-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T13:00:00Z",
-   "home": "Maidstone United FC",
-   "away": "Billericay Town",
-   "dayKey": "2026-12-26",
-   "date": "2026-12-26",
-   "fdDiv": null,
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.76,
-    "lowOdds": false,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.34,
-    "odds": 1.32,
-    "estOdds": null,
-    "value": false,
-    "book": "Polymarket"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.36
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 2
+     "minPlay": 1.7
     }
    ]
   },
@@ -15757,7 +15747,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.796,
+    "p": 0.804,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -15770,7 +15760,7 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.33
+     "minPlay": 1.32
     },
     {
      "label": "2,5 Üst",
@@ -16027,7 +16017,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9045,
+    "p": 0.9055,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -16044,26 +16034,34 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.38
+     "minPlay": 1.36
     }
    ],
+   "price": {
+    "ev": 0.0159820895522389,
+    "p": 0.7512,
+    "key": "MS1",
+    "label": "MS 1",
+    "odds": 1.38,
+    "minPlay": 1.36,
+    "b365": 1.33,
+    "book": "en yüksek oran",
+    "rule": "fiyat",
+    "b365ok": false,
+    "strong": false
+   },
    "ftall": {
     "rule": "ftall",
-    "v": 3,
     "key": "MS1U15",
+    "pmId": null,
+    "pmIdx": null,
     "label": "MS 1 ve 1,5 Üst",
-    "p": 0.651,
-    "est": 1.43,
-    "estReal": false,
-    "book": null,
-    "val": -0.07,
-    "odds": null,
     "minPlay": 1.58,
-    "slug": "el1-hud-bla-2026-12-26",
-    "goals": [
-     2.44,
-     0.79
-    ]
+    "odds": null,
+    "b365": null,
+    "side": null,
+    "line": null,
+    "kayit": true
    }
   },
   {
@@ -16081,7 +16079,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9055,
+    "p": 0.9146,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -16098,7 +16096,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.36
+     "minPlay": 1.33
     }
    ],
    "ftall": {
@@ -16243,7 +16241,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7882,
+    "p": 0.796,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -16256,30 +16254,38 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.36
+     "minPlay": 1.33
     },
     {
-     "label": "2,5 Üst",
-     "minPlay": 1.84
+     "label": "MS 1",
+     "minPlay": 1.82
     }
    ],
+   "price": {
+    "ev": 0.04679601990049753,
+    "p": 0.5622,
+    "key": "MS1",
+    "label": "MS 1",
+    "odds": 1.9,
+    "minPlay": 1.82,
+    "b365": 1.8,
+    "book": "en yüksek oran",
+    "rule": "fiyat",
+    "b365ok": false,
+    "strong": false
+   },
    "ftall": {
     "rule": "ftall",
-    "v": 3,
     "key": "1XU15",
+    "pmId": null,
+    "pmIdx": null,
     "label": "1X ve 1,5 Üst",
-    "p": 0.629,
-    "est": 1.48,
-    "estReal": false,
-    "book": null,
-    "val": -0.07,
-    "odds": null,
     "minPlay": 1.64,
-    "slug": "el1-mkd-ley-2026-12-26",
-    "goals": [
-     1.8,
-     1.11
-    ]
+    "odds": null,
+    "b365": null,
+    "side": null,
+    "line": null,
+    "kayit": true
    }
   },
   {
@@ -16964,7 +16970,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7437,
+    "p": 0.745,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -16980,8 +16986,8 @@
      "minPlay": 1.4
     },
     {
-     "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.93
+     "label": "2,5 Üst",
+     "minPlay": 1.94
     }
    ],
    "ftall": {
@@ -18313,6 +18319,42 @@
    }
   },
   {
+   "id": "pm-nls-wal-ham-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Walton and Hersham FC",
+   "away": "Hampton & Richmond Borough",
+   "dayKey": "2026-12-26",
+   "date": "2026-12-26",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.75,
+    "lowOdds": false,
+    "key": "12",
+    "label": "Beraberlik olmaz (12)",
+    "minPlay": 1.36,
+    "odds": 1.33,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Ev sahibi kaybetmez (1X)",
+     "minPlay": 1.61
+    },
+    {
+     "label": "Deplasman kaybetmez (X2)",
+     "minPlay": 1.66
+    }
+   ]
+  },
+  {
    "id": "pm-nirl1-cru-cli-2026-12-26",
    "sport": "football",
    "league": "NIFL Premiership",
@@ -18457,12 +18499,12 @@
    ]
   },
   {
-   "id": "pm-nls-wal-ham-2026-12-26",
+   "id": "pm-nls-sal-wsm-2026-12-26",
    "sport": "football",
    "league": "National League South",
    "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Walton and Hersham FC",
-   "away": "Hampton & Richmond Borough",
+   "home": "Salisbury FC",
+   "away": "Weston-super-Mare",
    "dayKey": "2026-12-26",
    "date": "2026-12-26",
    "fdDiv": null,
@@ -18471,24 +18513,60 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.75,
+    "p": 0.77,
     "lowOdds": false,
-    "key": "12",
-    "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.36,
-    "odds": 1.33,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.33,
+    "odds": 1.3,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
    },
    "alts": [
     {
-     "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.61
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.34
     },
     {
-     "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.66
+     "label": "MS 1",
+     "minPlay": 1.93
+    }
+   ]
+  },
+  {
+   "id": "pm-nls-ton-tot-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "AFC Totton",
+   "dayKey": "2026-12-26",
+   "date": "2026-12-26",
+   "fdDiv": null,
+   "sportKey": null,
+   "ah": null,
+   "bet": {
+    "rule": "piyasa",
+    "safe": false,
+    "p": 0.7688,
+    "lowOdds": false,
+    "key": "1X",
+    "label": "Ev sahibi kaybetmez (1X)",
+    "minPlay": 1.33,
+    "odds": 1.3,
+    "estOdds": null,
+    "value": false,
+    "book": "Polymarket"
+   },
+   "alts": [
+    {
+     "label": "Beraberlik olmaz (12)",
+     "minPlay": 1.34
+    },
+    {
+     "label": "MS 1",
+     "minPlay": 1.92
     }
    ]
   },
@@ -18597,78 +18675,6 @@
     {
      "label": "MS 2",
      "minPlay": 1.98
-    }
-   ]
-  },
-  {
-   "id": "pm-nls-sal-wsm-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Salisbury FC",
-   "away": "Weston-super-Mare",
-   "dayKey": "2026-12-26",
-   "date": "2026-12-26",
-   "fdDiv": null,
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.77,
-    "lowOdds": false,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.33,
-    "odds": 1.3,
-    "estOdds": null,
-    "value": false,
-    "book": "Polymarket"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.34
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 1.93
-    }
-   ]
-  },
-  {
-   "id": "pm-nls-ton-tot-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Tonbridge Angels",
-   "away": "AFC Totton",
-   "dayKey": "2026-12-26",
-   "date": "2026-12-26",
-   "fdDiv": null,
-   "sportKey": null,
-   "ah": null,
-   "bet": {
-    "rule": "piyasa",
-    "safe": false,
-    "p": 0.7688,
-    "lowOdds": false,
-    "key": "1X",
-    "label": "Ev sahibi kaybetmez (1X)",
-    "minPlay": 1.33,
-    "odds": 1.3,
-    "estOdds": null,
-    "value": false,
-    "book": "Polymarket"
-   },
-   "alts": [
-    {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.34
-    },
-    {
-     "label": "MS 1",
-     "minPlay": 1.92
     }
    ]
   },
@@ -18935,6 +18941,32 @@
    }
   },
   {
+   "id": "pm-nba-por-was-2026-12-26",
+   "sport": "basketball",
+   "league": "NBA",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "home": "Trail Blazers",
+   "away": "Wizards",
+   "dayKey": "2026-12-26",
+   "date": "2026-12-26",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7761735_0",
+    "pmId": "7761735",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Trail Blazers kazanır",
+    "p": 0.66,
+    "est": 1.44,
+    "minPlay": 1.56,
+    "odds": 1.52,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-mar1-mat-asf-2026-12-26",
    "sport": "football",
    "league": "Morocco Botola Pro",
@@ -18969,32 +19001,6 @@
      "minPlay": 1.53
     }
    ]
-  },
-  {
-   "id": "pm-nba-por-was-2026-12-26",
-   "sport": "basketball",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "home": "Trail Blazers",
-   "away": "Wizards",
-   "dayKey": "2026-12-26",
-   "date": "2026-12-26",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7761735_0",
-    "pmId": "7761735",
-    "pmIdx": 0,
-    "kind": "side",
-    "label": "Trail Blazers kazanır",
-    "p": 0.66,
-    "est": 1.44,
-    "minPlay": 1.56,
-    "odds": 1.52,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
   },
   {
    "id": "fd-B1-2026-12-26-RAAL_La_Louviere-Beveren",
@@ -19173,12 +19179,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7662,
+    "p": 0.7638,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
-    "minPlay": 1.33,
-    "odds": 1.3,
+    "minPlay": 1.34,
+    "odds": 1.31,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -19189,7 +19195,7 @@
      "minPlay": 1.39
     },
     {
-     "label": "MS 2",
+     "label": "Ev sahibi kaybetmez (1X)",
      "minPlay": 2.03
     }
    ],
@@ -19286,14 +19292,14 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "ev": 0.1167996994688707,
+    "ev": 0.12468332490410239,
     "key": "PM_7761764_1",
     "pmId": "7761764",
     "pmIdx": 1,
     "kind": "side",
     "label": "Clippers kazanır",
-    "minPlay": 3.51,
-    "odds": 3.51,
+    "minPlay": 3.64,
+    "odds": 3.64,
     "unverified": true,
     "rule": "basket"
    },
@@ -20305,7 +20311,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.815,
+    "p": 0.8308,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -20318,30 +20324,38 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.34
+     "minPlay": 1.32
     },
     {
      "label": "MS 1",
-     "minPlay": 1.77
+     "minPlay": 1.7
     }
    ],
+   "price": {
+    "ev": 0.02061393034825887,
+    "p": 0.602,
+    "key": "MS1",
+    "label": "MS 1",
+    "odds": 1.73,
+    "minPlay": 1.7,
+    "b365": 1.67,
+    "book": "en yüksek oran",
+    "rule": "fiyat",
+    "b365ok": false,
+    "strong": false
+   },
    "ftall": {
     "rule": "ftall",
-    "v": 3,
     "key": "1XU15",
+    "pmId": null,
+    "pmIdx": null,
     "label": "1X ve 1,5 Üst",
-    "p": 0.65,
-    "est": 1.43,
-    "estReal": false,
-    "book": null,
-    "val": -0.07,
-    "odds": null,
     "minPlay": 1.58,
-    "slug": "bel1-kaa-rafc-2026-12-27",
-    "goals": [
-     1.84,
-     0.95
-    ]
+    "odds": null,
+    "b365": null,
+    "side": null,
+    "line": null,
+    "kayit": true
    }
   },
   {
@@ -20767,7 +20781,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Heat kazanır",
-    "minPlay": 1.67,
+    "minPlay": 1.78,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21270,7 +21284,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Old Dominion Monarchs (W) kazanır",
-    "minPlay": 1.4,
+    "minPlay": 1.39,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21355,27 +21369,6 @@
     "key": "AWAY",
     "label": "Kentucky Wildcats (W) kazanır",
     "minPlay": 1.37,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-snok-south-2026-12-28",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2026-12-28T20:00:00Z",
-   "home": "Southern-New Orleans Knights",
-   "away": "Southern Jaguars",
-   "dayKey": "2026-12-28",
-   "date": "2026-12-28",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Southern Jaguars kazanır",
-    "minPlay": 1.38,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21497,7 +21490,7 @@
   "test": {
    "done": 2629,
    "won": 1777,
-   "pending": 194,
+   "pending": 193,
    "profit": 43.6
   },
   "basket": {
@@ -21509,7 +21502,7 @@
   "fiyat": {
    "done": 322,
    "won": 153,
-   "pending": 7,
+   "pending": 10,
    "profit": -1.2
   }
  },
@@ -21532,10 +21525,10 @@
    "id": "2026-12-26#deger1",
    "type": "deger",
    "dayKey": "2026-12-26",
-   "createdAt": "2026-12-25T21:29:37.720Z",
+   "createdAt": "2026-12-25T21:41:39.510Z",
    "status": "pending",
    "odds": 4.32,
-   "conf": 0.263,
+   "conf": 0.2683,
    "legs": [
     {
      "matchId": "fd-B1-2026-12-26-Club_Brugge-Charleroi",
@@ -21548,7 +21541,7 @@
      "key": "MS1",
      "label": "MS 1",
      "odds": 1.44,
-     "minPlay": 1.41
+     "minPlay": 1.38
     },
     {
      "matchId": "fd-EC-2026-12-26-Eastleigh-Worthing",
@@ -21569,7 +21562,44 @@
    "id": "2026-12-26#deger2",
    "type": "deger",
    "dayKey": "2026-12-26",
-   "createdAt": "2026-12-25T21:29:37.720Z",
+   "createdAt": "2026-12-25T21:41:39.510Z",
+   "status": "pending",
+   "odds": 2.62,
+   "conf": 0.4223,
+   "legs": [
+    {
+     "matchId": "fd-E2-2026-12-26-Huddersfield-Blackpool",
+     "home": "Huddersfield",
+     "away": "Blackpool",
+     "league": "League One",
+     "kickoff": "2026-12-26T15:00:00.000Z",
+     "date": "2026-12-26",
+     "fdDiv": "E2",
+     "key": "MS1",
+     "label": "MS 1",
+     "odds": 1.38,
+     "minPlay": 1.36
+    },
+    {
+     "matchId": "fd-E2-2026-12-26-Milton_Keynes_Dons-Leyton_Orient",
+     "home": "Milton Keynes Dons",
+     "away": "Leyton Orient",
+     "league": "League One",
+     "kickoff": "2026-12-26T15:00:00.000Z",
+     "date": "2026-12-26",
+     "fdDiv": "E2",
+     "key": "MS1",
+     "label": "MS 1",
+     "odds": 1.9,
+     "minPlay": 1.82
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26#deger3",
+   "type": "deger",
+   "dayKey": "2026-12-26",
+   "createdAt": "2026-12-25T21:41:39.510Z",
    "status": "pending",
    "odds": 2.46,
    "conf": 0.4334,
@@ -21603,34 +21633,10 @@
    ]
   },
   {
-   "id": "2026-12-26#deger3",
-   "type": "deger",
-   "dayKey": "2026-12-26",
-   "createdAt": "2026-12-25T21:29:37.720Z",
-   "status": "pending",
-   "odds": 3,
-   "conf": 0.3433,
-   "legs": [
-    {
-     "matchId": "fd-E1-2026-12-26-Preston-Derby",
-     "home": "Preston",
-     "away": "Derby",
-     "league": "Championship",
-     "kickoff": "2026-12-26T15:00:00.000Z",
-     "date": "2026-12-26",
-     "fdDiv": "E1",
-     "key": "MS2",
-     "label": "MS 2",
-     "odds": 3,
-     "minPlay": 2.97
-    }
-   ]
-  },
-  {
    "id": "2026-12-27#deger1",
    "type": "deger",
    "dayKey": "2026-12-27",
-   "createdAt": "2026-12-25T21:29:37.720Z",
+   "createdAt": "2026-12-25T21:41:39.510Z",
    "status": "pending",
    "odds": 3.1,
    "conf": 0.335,
@@ -21663,10 +21669,10 @@
     "id": "2026-12-26#deger1",
     "type": "deger",
     "dayKey": "2026-12-26",
-    "createdAt": "2026-12-25T21:29:37.720Z",
+    "createdAt": "2026-12-25T21:41:39.510Z",
     "status": "pending",
     "odds": 4.32,
-    "conf": 0.263,
+    "conf": 0.2683,
     "legs": [
      {
       "matchId": "fd-B1-2026-12-26-Club_Brugge-Charleroi",
@@ -21679,7 +21685,7 @@
       "key": "MS1",
       "label": "MS 1",
       "odds": 1.44,
-      "minPlay": 1.41
+      "minPlay": 1.38
      },
      {
       "matchId": "fd-EC-2026-12-26-Eastleigh-Worthing",
@@ -21700,7 +21706,44 @@
     "id": "2026-12-26#deger2",
     "type": "deger",
     "dayKey": "2026-12-26",
-    "createdAt": "2026-12-25T21:29:37.720Z",
+    "createdAt": "2026-12-25T21:41:39.510Z",
+    "status": "pending",
+    "odds": 2.62,
+    "conf": 0.4223,
+    "legs": [
+     {
+      "matchId": "fd-E2-2026-12-26-Huddersfield-Blackpool",
+      "home": "Huddersfield",
+      "away": "Blackpool",
+      "league": "League One",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "date": "2026-12-26",
+      "fdDiv": "E2",
+      "key": "MS1",
+      "label": "MS 1",
+      "odds": 1.38,
+      "minPlay": 1.36
+     },
+     {
+      "matchId": "fd-E2-2026-12-26-Milton_Keynes_Dons-Leyton_Orient",
+      "home": "Milton Keynes Dons",
+      "away": "Leyton Orient",
+      "league": "League One",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "date": "2026-12-26",
+      "fdDiv": "E2",
+      "key": "MS1",
+      "label": "MS 1",
+      "odds": 1.9,
+      "minPlay": 1.82
+     }
+    ]
+   },
+   {
+    "id": "2026-12-26#deger3",
+    "type": "deger",
+    "dayKey": "2026-12-26",
+    "createdAt": "2026-12-25T21:41:39.510Z",
     "status": "pending",
     "odds": 2.46,
     "conf": 0.4334,
@@ -21730,30 +21773,6 @@
       "label": "MS 2",
       "odds": 1.57,
       "minPlay": 1.55
-     }
-    ]
-   },
-   {
-    "id": "2026-12-26#deger3",
-    "type": "deger",
-    "dayKey": "2026-12-26",
-    "createdAt": "2026-12-25T21:29:37.720Z",
-    "status": "pending",
-    "odds": 3,
-    "conf": 0.3433,
-    "legs": [
-     {
-      "matchId": "fd-E1-2026-12-26-Preston-Derby",
-      "home": "Preston",
-      "away": "Derby",
-      "league": "Championship",
-      "kickoff": "2026-12-26T15:00:00.000Z",
-      "date": "2026-12-26",
-      "fdDiv": "E1",
-      "key": "MS2",
-      "label": "MS 2",
-      "odds": 3,
-      "minPlay": 2.97
      }
     ]
    }
@@ -22605,6 +22624,23 @@
    "isPick": false
   },
   {
+   "id": "pm-nls-mai-bil-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T13:00:00Z",
+   "home": "Maidstone United FC",
+   "away": "Billericay Town",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.51,
+    "odds": 1.96
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-nls-ebb-dag-2026-12-26",
    "sport": "football",
    "league": "National League South",
@@ -22631,25 +22667,8 @@
    "dayKey": "2026-12-26",
    "top": {
     "selection": "MS 1",
-    "probability": 0.395,
-    "odds": 2.53
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-nls-mai-bil-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T13:00:00Z",
-   "home": "Maidstone United FC",
-   "away": "Billericay Town",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.51,
-    "odds": 1.96
+    "probability": 0.398,
+    "odds": 2.51
    },
    "lowOdds": false,
    "pick": null,
@@ -23741,6 +23760,23 @@
    "isPick": false
   },
   {
+   "id": "pm-nls-wal-ham-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Walton and Hersham FC",
+   "away": "Hampton & Richmond Borough",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.385,
+    "odds": 2.6
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-nirl1-ban-lim-2026-12-26",
    "sport": "football",
    "league": "NIFL Premiership",
@@ -23843,17 +23879,85 @@
    "isPick": false
   },
   {
-   "id": "pm-nls-wal-ham-2026-12-26",
+   "id": "pm-nls-sal-wsm-2026-12-26",
    "sport": "football",
    "league": "National League South",
    "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Walton and Hersham FC",
-   "away": "Hampton & Richmond Borough",
+   "home": "Salisbury FC",
+   "away": "Weston-super-Mare",
    "dayKey": "2026-12-26",
    "top": {
     "selection": "MS 1",
-    "probability": 0.385,
-    "odds": 2.6
+    "probability": 0.53,
+    "odds": 1.89
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-nls-ton-tot-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "AFC Totton",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.533,
+    "odds": 1.88
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-nls-tru-tor-2026-12-26",
+   "sport": "football",
+   "league": "National League South",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Truro City",
+   "away": "Torquay United",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.553,
+    "odds": 1.81
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-elc-wol-swa-2026-12-26",
+   "sport": "football",
+   "league": "EFL Championship",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Swansea City AFC",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.642,
+    "odds": 1.56
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-elc-qpr-bri-2026-12-26",
+   "sport": "football",
+   "league": "EFL Championship",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Bristol City FC",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 1",
+    "probability": 0.589,
+    "odds": 1.7
    },
    "lowOdds": false,
    "pick": null,
@@ -23922,91 +24026,6 @@
     "selection": "MS 2",
     "probability": 0.417,
     "odds": 2.4
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-nls-sal-wsm-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Salisbury FC",
-   "away": "Weston-super-Mare",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.53,
-    "odds": 1.89
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-nls-ton-tot-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Tonbridge Angels",
-   "away": "AFC Totton",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.533,
-    "odds": 1.88
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-nls-tru-tor-2026-12-26",
-   "sport": "football",
-   "league": "National League South",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Truro City",
-   "away": "Torquay United",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.553,
-    "odds": 1.81
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-elc-wol-swa-2026-12-26",
-   "sport": "football",
-   "league": "EFL Championship",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Wolverhampton Wanderers FC",
-   "away": "Swansea City AFC",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.652,
-    "odds": 1.53
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-elc-qpr-bri-2026-12-26",
-   "sport": "football",
-   "league": "EFL Championship",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "Queens Park Rangers FC",
-   "away": "Bristol City FC",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 1",
-    "probability": 0.582,
-    "odds": 1.72
    },
    "lowOdds": false,
    "pick": null,
@@ -24101,23 +24120,6 @@
    "isPick": false
   },
   {
-   "id": "pm-mar1-mat-asf-2026-12-26",
-   "sport": "football",
-   "league": "Morocco Botola Pro",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "home": "Moghreb Athletic Tétouan",
-   "away": "AS FAR",
-   "dayKey": "2026-12-26",
-   "top": {
-    "selection": "MS 2",
-    "probability": 0.668,
-    "odds": 1.5
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-nba-por-was-2026-12-26",
    "sport": "basketball",
    "league": "NBA",
@@ -24129,6 +24131,23 @@
     "selection": "Trail Blazers",
     "probability": 0.66,
     "odds": 1.52
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-mar1-mat-asf-2026-12-26",
+   "sport": "football",
+   "league": "Morocco Botola Pro",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "home": "Moghreb Athletic Tétouan",
+   "away": "AS FAR",
+   "dayKey": "2026-12-26",
+   "top": {
+    "selection": "MS 2",
+    "probability": 0.668,
+    "odds": 1.5
    },
    "lowOdds": false,
    "pick": null,
@@ -24212,8 +24231,8 @@
    "dayKey": "2026-12-26",
    "top": {
     "selection": "MS 2",
-    "probability": 0.502,
-    "odds": 1.99
+    "probability": 0.497,
+    "odds": 2.01
    },
    "lowOdds": false,
    "pick": null,
@@ -24280,8 +24299,8 @@
    "dayKey": "2026-12-27",
    "top": {
     "selection": "Nets",
-    "probability": 0.565,
-    "odds": 1.77
+    "probability": 0.575,
+    "odds": 1.74
    },
    "lowOdds": false,
    "pick": null,
@@ -24348,8 +24367,8 @@
    "dayKey": "2026-12-27",
    "top": {
     "selection": "Grizzlies",
-    "probability": 0.715,
-    "odds": 1.4
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -24969,8 +24988,8 @@
    "dayKey": "2026-12-28",
    "top": {
     "selection": "Heat",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.58,
+    "odds": 1.72
    },
    "lowOdds": false,
    "pick": null,
@@ -25054,8 +25073,8 @@
    "dayKey": "2026-12-28",
    "top": {
     "selection": "Spurs",
-    "probability": 0.72,
-    "odds": 1.39
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -25450,8 +25469,8 @@
    "dayKey": "2026-12-28",
    "top": {
     "selection": "Old Dominion Monarchs (W)",
-    "probability": 0.735,
-    "odds": 1.36
+    "probability": 0.74,
+    "odds": 1.35
    },
    "lowOdds": false,
    "pick": null,
@@ -25598,12 +25617,8 @@
    "home": "Southern-New Orleans Knights",
    "away": "Southern Jaguars",
    "dayKey": "2026-12-28",
-   "top": {
-    "selection": "Southern Jaguars",
-    "probability": 0.745,
-    "odds": 1.34
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -25714,11 +25729,11 @@
   },
   "Voleybol (Polymarket)": {
    "ok": true,
-   "info": "12 açık etkinlik, 1 seçim {\"fiyatyok\":2,\"toplampazariyok\":4,\"oran140alti\":3,\"cokdusukoran\":2}"
+   "info": "12 açık etkinlik, 0 seçim {\"fiyatyok\":3,\"toplampazariyok\":3,\"oran140alti\":4,\"cokdusukoran\":2}"
   },
   "Canlı maçlar (Polymarket)": {
    "ok": true,
-   "info": "4 canlı etkinlik, 1 tahmin"
+   "info": "6 canlı etkinlik, 1 tahmin"
   },
   "API-Football (sakat/cezalı)": {
    "ok": false,
