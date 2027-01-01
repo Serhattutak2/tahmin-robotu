@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T18:49:46.876Z",
+ "generatedAt": "2027-01-01T19:19:47.357Z",
  "strategy": {
   "minEdge": 0.04,
   "maxOdds": 10,
@@ -12,7 +12,7 @@
    "sportKey": "basketball_nba",
    "engine": "piyasa",
    "bookCount": 25,
-   "oddsAgeHours": 0,
+   "oddsAgeHours": 1,
    "medianOdds": 4,
    "agreement": null,
    "id": "toa-4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -40,7 +40,7 @@
    "sportKey": "basketball_nba",
    "engine": "piyasa",
    "bookCount": 25,
-   "oddsAgeHours": 0,
+   "oddsAgeHours": 1,
    "medianOdds": 3.89,
    "agreement": null,
    "id": "toa-1ab2241c43e97bc22420e000a1521e9e",
@@ -11392,7 +11392,7 @@
    "est": 1.41,
    "odds": null,
    "p": 0.66,
-   "status": "pending",
+   "status": "void",
    "score": "",
    "profit": null
   },
@@ -14520,9 +14520,9 @@
    "est": 1.43,
    "odds": null,
    "p": 0.65,
-   "status": "pending",
-   "score": "",
-   "profit": null
+   "status": "lost",
+   "score": "0-1",
+   "profit": -1
   },
   {
    "id": "pm-epl-lee-eve-2027-01-01#ftall",
@@ -15210,9 +15210,9 @@
    "kar": 0.14
   },
   "2027-01-01": {
-   "n": 8,
+   "n": 9,
    "tutan": 6,
-   "kar": 0.68
+   "kar": -0.32
   }
  },
  "kârEğrisi": [
@@ -15631,10 +15631,10 @@
   },
   {
    "d": "2027-01-01",
-   "football": -0.82,
+   "football": -1.82,
    "basketball": -0.64,
    "volleyball": 0,
-   "n": 28
+   "n": 29
   }
  ],
  "pastDays": [
@@ -15711,9 +15711,9 @@
    "kar": -263.9
   },
   "futbol-tum": {
-   "n": 2046,
+   "n": 2047,
    "tutan": 1287,
-   "kar": -169.1
+   "kar": -170.1
   },
   "voley": {
    "n": 158,
@@ -15777,7 +15777,7 @@
    "tutan": 659,
    "kar": 75.1,
    "clvN": 100,
-   "clv100": 6.4,
+   "clv100": 6.5,
    "açık": true,
    "neden": "kapanış oranına göre değer var ya da belirsiz"
   },
@@ -15827,9 +15827,9 @@
    "neden": "kapanış oranına göre değer var ya da belirsiz"
   },
   "futbol-tum": {
-   "n": 1414,
+   "n": 1415,
    "tutan": 892,
-   "kar": 24.6,
+   "kar": 23.6,
    "clvN": 0,
    "clv100": null,
    "açık": true,
@@ -15986,260 +15986,6 @@
  ],
  "matches": [
   {
-   "id": "pm-cbb-cans-marist-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Canisius Golden Griffins",
-   "away": "Marist Red Foxes",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8162839_0",
-    "pmId": "8162839",
-    "pmIdx": 0,
-    "kind": "spread",
-    "line": -3.5,
-    "label": "Marist Red Foxes -3,5 handikap",
-    "minPlay": 1.24,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 145,5 Alt",
-     "minPlay": 1.32
-    },
-    {
-     "label": "Canisius Golden Griffins +21,5 handikap",
-     "minPlay": 1.33
-    },
-    {
-     "label": "Marist Red Foxes -7,5 handikap",
-     "minPlay": 1.43
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-ncashe-scup-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "UNC Asheville Bulldogs",
-   "away": "USC Upstate Spartans",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8167412_1",
-    "pmId": "8167412",
-    "pmIdx": 1,
-    "kind": "total",
-    "line": 157.5,
-    "label": "Toplam sayı 157,5 Alt",
-    "minPlay": 1.29,
-    "odds": 1.25,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 133,5 Üst",
-     "minPlay": 1.38
-    },
-    {
-     "label": "UNC Asheville Bulldogs +5,5 handikap",
-     "minPlay": 1.51
-    },
-    {
-     "label": "Toplam sayı 137,5 Üst",
-     "minPlay": 1.56
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-gardwb-winth-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Gardner-Webb Runnin' Bulldogs",
-   "away": "Winthrop Eagles",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8167215_1",
-    "pmId": "8167215",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 15.5,
-    "label": "Gardner-Webb Runnin' Bulldogs +15,5 handikap",
-    "minPlay": 1.23,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Winthrop Eagles +4,5 handikap",
-     "minPlay": 1.29
-    },
-    {
-     "label": "Toplam sayı 170,5 Alt",
-     "minPlay": 1.31
-    },
-    {
-     "label": "Gardner-Webb Runnin' Bulldogs +11,5 handikap",
-     "minPlay": 1.42
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-stpete-quin-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Saint Peter's Peacocks",
-   "away": "Quinnipiac Bobcats",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8162795_0",
-    "pmId": "8162795",
-    "pmIdx": 0,
-    "kind": "total",
-    "line": 117.5,
-    "label": "Toplam sayı 117,5 Üst",
-    "minPlay": 1.24,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 145,5 Alt",
-     "minPlay": 1.25
-    },
-    {
-     "label": "Saint Peter's Peacocks +10,5 handikap",
-     "minPlay": 1.37
-    },
-    {
-     "label": "Toplam sayı 121,5 Üst",
-     "minPlay": 1.39
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-niagra-sacred-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Niagara Purple Eagles",
-   "away": "Sacred Heart Pioneers",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8162671_1",
-    "pmId": "8162671",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 5.5,
-    "label": "Sacred Heart Pioneers +5,5 handikap",
-    "minPlay": 1.23,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 169,5 Alt",
-     "minPlay": 1.26
-    },
-    {
-     "label": "Sacred Heart Pioneers +3,5 handikap",
-     "minPlay": 1.31
-    },
-    {
-     "label": "Niagara Purple Eagles +14,5 handikap",
-     "minPlay": 1.31
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-merri-manh-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Merrimack College Warriors",
-   "away": "Manhattan Jaspers",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_8162131_1",
-    "pmId": "8162131",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 6.5,
-    "label": "Merrimack College Warriors +6,5 handikap",
-    "minPlay": 1.23,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Toplam sayı 119,5 Üst",
-     "minPlay": 1.26
-    },
-    {
-     "label": "Toplam sayı 147,5 Alt",
-     "minPlay": 1.26
-    },
-    {
-     "label": "Manhattan Jaspers +13,5 handikap",
-     "minPlay": 1.27
-    }
-   ]
-  },
-  {
-   "id": "pm-cwbb-tows-stbr-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Towson Tigers",
-   "away": "Stony Brook Seawolves (W)",
-   "dayKey": "2027-01-01",
-   "date": "2027-01-01",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7895838_1",
-    "pmId": "7895838",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Stony Brook Seawolves kazanır",
-    "p": 0.665,
-    "est": 1.43,
-    "minPlay": 1.55,
-    "odds": 1.5,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "fd-E0-2027-01-01-Leeds-Everton",
    "sport": "football",
    "league": "Premier League",
@@ -16254,7 +16000,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.796,
+    "p": 0.804,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -16267,7 +16013,7 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.4
+     "minPlay": 1.41
     },
     {
      "label": "2,5 Alt",
@@ -16318,16 +16064,16 @@
    },
    "alts": [
     {
-     "label": "Toplam sayı 181,5 Alt",
-     "minPlay": 1.23
+     "label": "Toplam sayı 178,5 Alt",
+     "minPlay": 1.31
     },
     {
-     "label": "Iona Gaels +18,5 handikap",
-     "minPlay": 1.25
+     "label": "Iona Gaels +16,5 handikap",
+     "minPlay": 1.32
     },
     {
-     "label": "Toplam sayı 150,5 Üst",
-     "minPlay": 1.26
+     "label": "Siena Saints kazanır",
+     "minPlay": 1.36
     }
    ]
   },
@@ -16343,12 +16089,12 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_8167317_1",
-    "pmId": "8167317",
+    "key": "PM_8167296_1",
+    "pmId": "8167296",
     "pmIdx": 1,
     "kind": "spread",
-    "line": 9.5,
-    "label": "Radford Highlanders +9,5 handikap",
+    "line": 10.5,
+    "label": "Presbyterian Blue Hose +10,5 handikap",
     "minPlay": 1.26,
     "odds": 1.23,
     "unverified": true,
@@ -16356,15 +16102,53 @@
    },
    "alts": [
     {
-     "label": "Presbyterian Blue Hose +10,5 handikap",
-     "minPlay": 1.27
-    },
-    {
-     "label": "Toplam sayı 153,5 Alt",
-     "minPlay": 1.31
+     "label": "Radford Highlanders +9,5 handikap",
+     "minPlay": 1.26
     },
     {
      "label": "Radford Highlanders +7,5 handikap",
+     "minPlay": 1.35
+    },
+    {
+     "label": "Presbyterian Blue Hose +6,5 handikap",
+     "minPlay": 1.49
+    }
+   ]
+  },
+  {
+   "id": "pm-cbb-illchi-belm-2027-01-01",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-01T22:00:00Z",
+   "home": "UIC Flames",
+   "away": "Belmont Bruins",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-01",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_8162970_1",
+    "pmId": "8162970",
+    "pmIdx": 1,
+    "kind": "total",
+    "line": 150.5,
+    "label": "Toplam sayı 150,5 Alt",
+    "minPlay": 1.26,
+    "odds": 1.23,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": [
+    {
+     "label": "Toplam sayı 122,5 Üst",
+     "minPlay": 1.26
+    },
+    {
+     "label": "Toplam sayı 148,5 Alt",
+     "minPlay": 1.31
+    },
+    {
+     "label": "Belmont Bruins +9,5 handikap",
      "minPlay": 1.35
     }
    ]
@@ -16381,28 +16165,28 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_8167316_1",
-    "pmId": "8167316",
+    "key": "PM_8167416_1",
+    "pmId": "8167416",
     "pmIdx": 1,
-    "kind": "spread",
-    "line": 6.5,
-    "label": "Longwood Lancers +6,5 handikap",
-    "minPlay": 1.26,
-    "odds": 1.23,
+    "kind": "total",
+    "line": 179.5,
+    "label": "Toplam sayı 179,5 Alt",
+    "minPlay": 1.23,
+    "odds": 1.2,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
+    {
+     "label": "Longwood Lancers +6,5 handikap",
+     "minPlay": 1.26
+    },
     {
      "label": "Toplam sayı 177,5 Alt",
      "minPlay": 1.26
     },
     {
      "label": "Charleston Southern Buccaneers +13,5 handikap",
-     "minPlay": 1.3
-    },
-    {
-     "label": "Toplam sayı 149,5 Üst",
      "minPlay": 1.3
     }
    ]
@@ -16454,7 +16238,7 @@
    "bet": {
     "key": "HOME",
     "label": "Monmouth Hawks kazanır",
-    "minPlay": 1.4,
+    "minPlay": 1.42,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -16478,10 +16262,10 @@
     "pmIdx": 0,
     "kind": "side",
     "label": "Quinnipiac Bobcats kazanır",
-    "p": 0.66,
-    "est": 1.44,
-    "minPlay": 1.56,
-    "odds": 1.52,
+    "p": 0.675,
+    "est": 1.41,
+    "minPlay": 1.53,
+    "odds": 1.48,
     "unverified": true,
     "rule": "test"
    },
@@ -16512,15 +16296,15 @@
    },
    "alts": [
     {
-     "label": "Toplam sayı 124,5 Üst",
-     "minPlay": 1.25
-    },
-    {
      "label": "Fairfield Stags kazanır",
      "minPlay": 1.26
     },
     {
      "label": "Toplam sayı 152,5 Alt",
+     "minPlay": 1.26
+    },
+    {
+     "label": "Toplam sayı 124,5 Üst",
      "minPlay": 1.26
     }
    ]
@@ -16595,16 +16379,24 @@
    "fdDiv": null,
    "sportKey": "basketball_nba",
    "bet": {
-    "ev": 0.10298530649762694,
-    "key": "PM_7908847_1",
-    "pmId": "7908847",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Bucks kazanır",
-    "minPlay": 6.9,
-    "odds": 6.9,
+    "key": "ALT_T_O_221.5",
+    "pmId": null,
+    "pmIdx": null,
+    "kind": "total",
+    "line": 221.5,
+    "alt": {
+     "type": "total",
+     "line": 221.5,
+     "dir": "over"
+    },
+    "slug": "nba-phi-mil-2027-01-01",
+    "label": "Toplam sayı 221,5 Üst",
+    "p": 0.678191750210366,
+    "est": 1.4,
+    "minPlay": 1.52,
+    "odds": 1.47,
     "unverified": true,
-    "rule": "basket"
+    "rule": "test"
    },
    "alts": []
   },
@@ -16653,22 +16445,22 @@
    "fdDiv": null,
    "sportKey": "basketball_nba",
    "bet": {
-    "key": "ALT_T_U_233.5",
+    "key": "ALT_T_U_232.5",
     "pmId": null,
     "pmIdx": null,
     "kind": "total",
-    "line": 233.5,
+    "label": "Toplam sayı 232,5 Alt",
+    "p": 0.6651270635479922,
+    "line": 232.5,
     "alt": {
      "type": "total",
-     "line": 233.5,
+     "line": 232.5,
      "dir": "under"
     },
     "slug": "nba-bos-uta-2027-01-01",
-    "label": "Toplam sayı 233,5 Alt",
-    "p": 0.6761564459108607,
-    "est": 1.41,
-    "minPlay": 1.52,
-    "odds": 1.48,
+    "est": 1.43,
+    "minPlay": 1.55,
+    "odds": 1.5,
     "unverified": true,
     "rule": "test"
    },
@@ -16729,51 +16521,6 @@
    }
   },
   {
-   "id": "pm-cbb-south-txs-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T05:00:00Z",
-   "home": "Southern Jaguars",
-   "away": "Texas Southern Tigers",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917489_1",
-    "pmId": "7917489",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Texas Southern Tigers kazanır",
-    "minPlay": 1.87,
-    "odds": 1.82,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-hawaii-sjst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T05:00:00Z",
-   "home": "Hawaii Rainbow Warriors",
-   "away": "San Jose State Spartans",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "San Jose State Spartans kazanır",
-    "minPlay": 1.79,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cbb-grmbst-pvam-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -16832,8 +16579,56 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Morgan State Bears kazanır",
-    "minPlay": 1.43,
-    "odds": 1.39,
+    "minPlay": 1.41,
+    "odds": 1.37,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-south-txs-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T05:00:00Z",
+   "home": "Southern Jaguars",
+   "away": "Texas Southern Tigers",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917489_1",
+    "pmId": "7917489",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Texas Southern Tigers kazanır",
+    "minPlay": 1.87,
+    "odds": 1.82,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-hawaii-sjst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T05:00:00Z",
+   "home": "Hawaii Rainbow Warriors",
+   "away": "San Jose State Spartans",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917207_1",
+    "pmId": "7917207",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "San Jose State Spartans kazanır",
+    "minPlay": 1.81,
+    "odds": 1.75,
     "unverified": true,
     "rule": "test"
    },
@@ -17197,7 +16992,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8593,
+    "p": 0.8643,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -17214,7 +17009,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.55
+     "minPlay": 1.53
     }
    ]
   },
@@ -17909,7 +17704,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.745,
+    "p": 0.7426,
     "lowOdds": true,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -17922,7 +17717,7 @@
    "alts": [
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.44
+     "minPlay": 1.43
     },
     {
      "label": "2,5 Üst",
@@ -18071,7 +17866,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7295,
+    "p": 0.7311,
     "lowOdds": true,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -18084,11 +17879,11 @@
    "alts": [
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.55
+     "minPlay": 1.57
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.66
+     "minPlay": 1.65
     }
    ],
    "ftall": {
@@ -18125,7 +17920,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7437,
+    "p": 0.745,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -18141,22 +17936,24 @@
      "minPlay": 1.37
     },
     {
-     "label": "Ev sahibi kaybetmez (1X)",
+     "label": "2,5 Üst",
      "minPlay": 1.99
     }
    ],
    "price": {
-    "ev": 0.0031457286432161613,
-    "p": 0.4874,
+    "ev": 0.008419999999999872,
+    "p": 0.49,
     "key": "MS2",
     "label": "MS 2",
     "odds": 2.1,
-    "minPlay": 2.09,
+    "minPlay": 2.08,
     "b365": 2.1,
     "book": "en yüksek oran",
     "rule": "fiyat",
     "b365ok": true,
-    "strong": false
+    "strong": false,
+    "first": 2.1,
+    "move": "sabit"
    },
    "ftall": {
     "rule": "ftall",
@@ -18187,7 +17984,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7861,
+    "p": 0.7839,
     "lowOdds": true,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -20022,12 +19819,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8141,
+    "p": 0.8182,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.23,
+    "odds": 1.22,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -20039,7 +19836,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.9
+     "minPlay": 1.89
     }
    ]
   },
@@ -20368,10 +20165,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7917288_1",
+    "pmId": "7917288",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "Xavier Musketeers kazanır",
-    "minPlay": 1.38,
-    "odds": null,
+    "minPlay": 1.41,
+    "odds": 1.37,
     "unverified": true,
     "rule": "test"
    },
@@ -20394,8 +20194,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Purdue Boilermakers kazanır",
-    "minPlay": 1.35,
-    "odds": 1.31,
+    "minPlay": 1.34,
+    "odds": 1.3,
     "unverified": true,
     "rule": "test"
    },
@@ -20437,20 +20237,19 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_8175475_1",
-    "pmId": "8175475",
+    "key": "PM_7917365_1",
+    "pmId": "7917365",
     "pmIdx": 1,
-    "kind": "spread",
-    "line": 1.5,
-    "label": "Texas Tech Red Raiders +1,5 handikap",
-    "minPlay": 1.96,
-    "odds": 1.9,
+    "kind": "side",
+    "label": "Cincinnati Bearcats kazanır",
+    "minPlay": 1.98,
+    "odds": 1.92,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
     {
-     "label": "Cincinnati Bearcats kazanır",
+     "label": "Texas Tech Red Raiders +1,5 handikap",
      "minPlay": 1.98
     }
    ]
@@ -20469,7 +20268,7 @@
    "bet": {
     "key": "HOME",
     "label": "New Mexico State Aggies kazanır",
-    "minPlay": 1.73,
+    "minPlay": 1.76,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -20488,13 +20287,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917152_1",
-    "pmId": "7917152",
-    "pmIdx": 1,
-    "kind": "side",
+    "key": "AWAY",
     "label": "Massachusetts-Lowell River Hawks kazanır",
-    "minPlay": 1.44,
-    "odds": 1.4,
+    "minPlay": 1.4,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -21081,8 +20877,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Bryant Bulldogs kazanır",
-    "minPlay": 1.36,
-    "odds": 1.32,
+    "minPlay": 1.34,
+    "odds": 1.3,
     "unverified": true,
     "rule": "test"
    },
@@ -21102,7 +20898,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Furman Paladins (W) kazanır",
-    "minPlay": 1.21,
+    "minPlay": 1.22,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21126,8 +20922,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Chicago State Cougars kazanır",
-    "minPlay": 1.91,
-    "odds": 1.85,
+    "minPlay": 1.94,
+    "odds": 1.89,
     "unverified": true,
     "rule": "test"
    },
@@ -21147,7 +20943,7 @@
    "bet": {
     "key": "HOME",
     "label": "Mercyhurst Lakers kazanır",
-    "minPlay": 1.55,
+    "minPlay": 1.56,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21168,7 +20964,7 @@
    "bet": {
     "key": "HOME",
     "label": "Bethune-Cookman Wildcats kazanır",
-    "minPlay": 1.3,
+    "minPlay": 1.31,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21197,12 +20993,7 @@
     "unverified": true,
     "rule": "test"
    },
-   "alts": [
-    {
-     "label": "Ole Miss Rebels -8,5 handikap",
-     "minPlay": 1.98
-    }
-   ]
+   "alts": []
   },
   {
    "id": "pm-cbb-mrcy-nhvn-2027-01-02",
@@ -21216,13 +21007,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917255_0",
-    "pmId": "7917255",
-    "pmIdx": 0,
-    "kind": "side",
+    "key": "HOME",
     "label": "Mercyhurst Lakers kazanır",
     "minPlay": 1.69,
-    "odds": 1.64,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -21240,15 +21028,31 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917445_1",
-    "pmId": "7917445",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Western Michigan Broncos kazanır",
-    "p": 0.665,
-    "est": 1.43,
-    "minPlay": 1.55,
-    "odds": 1.5,
+    "key": "AWAY",
+    "label": "Western Michigan Broncos (W) kazanır",
+    "minPlay": 1.62,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-bowlgr-ohio-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T18:00:00Z",
+   "home": "Bowling Green Falcons",
+   "away": "Ohio Bobcats (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Ohio Bobcats (W) kazanır",
+    "minPlay": 1.63,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -21271,8 +21075,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "North Carolina State Wolfpack kazanır",
-    "minPlay": 1.36,
-    "odds": 1.32,
+    "minPlay": 1.35,
+    "odds": 1.31,
     "unverified": true,
     "rule": "test"
    },
@@ -21290,13 +21094,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917132_0",
-    "pmId": "7917132",
-    "pmIdx": 0,
-    "kind": "side",
+    "key": "HOME",
     "label": "Austin Peay Governors kazanır",
-    "minPlay": 1.61,
-    "odds": 1.56,
+    "minPlay": 1.66,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -21319,8 +21120,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "UMBC Retrievers kazanır",
-    "minPlay": 1.65,
-    "odds": 1.6,
+    "minPlay": 1.66,
+    "odds": 1.61,
     "unverified": true,
     "rule": "test"
    },
@@ -21425,7 +21226,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.685,
+    "p": 0.6866,
     "lowOdds": false,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -21442,7 +21243,7 @@
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.58
+     "minPlay": 1.59
     }
    ]
   },
@@ -21471,57 +21272,9 @@
    "alts": [
     {
      "label": "West Virginia Mountaineers +8,5 handikap",
-     "minPlay": 1.98
+     "minPlay": 1.96
     }
    ]
-  },
-  {
-   "id": "pm-cbb-utsa-templ-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "UTSA Roadrunners",
-   "away": "Temple Owls",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917482_1",
-    "pmId": "7917482",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Temple Owls kazanır",
-    "minPlay": 1.24,
-    "odds": 1.2,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-gast-loulaf-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Georgia State Panthers",
-   "away": "Louisiana-Lafayette Ragin' Cajuns (W)",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917158_1",
-    "pmId": "7917158",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Georgia State Panthers kazanır",
-    "minPlay": 1.46,
-    "odds": 1.42,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
   },
   {
    "id": "pm-cwbb-applst-sala-2027-01-02",
@@ -21537,7 +21290,7 @@
    "bet": {
     "key": "HOME",
     "label": "Appalachian State Mountaineers kazanır",
-    "minPlay": 1.34,
+    "minPlay": 1.33,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21556,10 +21309,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
-    "label": "Vermont Catamounts (W) kazanır",
-    "minPlay": 1.78,
-    "odds": null,
+    "key": "PM_7917153_0",
+    "pmId": "7917153",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Vermont Catamounts kazanır",
+    "minPlay": 1.43,
+    "odds": 1.39,
     "unverified": true,
     "rule": "test"
    },
@@ -21579,7 +21335,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Samford Bulldogs (W) kazanır",
-    "minPlay": 1.39,
+    "minPlay": 1.38,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21624,8 +21380,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Navy Midshipmen kazanır",
-    "minPlay": 1.89,
-    "odds": 1.83,
+    "minPlay": 1.91,
+    "odds": 1.85,
     "unverified": true,
     "rule": "test"
    },
@@ -21669,32 +21425,8 @@
    "bet": {
     "key": "HOME",
     "label": "Illinois Fighting Illini kazanır",
-    "minPlay": 1.22,
+    "minPlay": 1.21,
     "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-bella-uwg-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Bellarmine Knights",
-   "away": "West Georgia Wolves (W)",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917133_1",
-    "pmId": "7917133",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Bellarmine Knights kazanır",
-    "minPlay": 1.76,
-    "odds": 1.71,
     "unverified": true,
     "rule": "test"
    },
@@ -21714,7 +21446,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Duquesne Dukes (W) kazanır",
-    "minPlay": 1.76,
+    "minPlay": 1.79,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21735,7 +21467,7 @@
    "bet": {
     "key": "HOME",
     "label": "Saint Louis Billikens kazanır",
-    "minPlay": 1.65,
+    "minPlay": 1.66,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21764,6 +21496,27 @@
    "alts": []
   },
   {
+   "id": "pm-cwbb-vill-stjohn-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Villanova Wildcats",
+   "away": "St. John's Red Storm (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "St. John's Red Storm (W) kazanır",
+    "minPlay": 1.47,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cwbb-creigh-george-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -21777,7 +21530,7 @@
    "bet": {
     "key": "HOME",
     "label": "Creighton Bluejays kazanır",
-    "minPlay": 1.84,
+    "minPlay": 1.86,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -21801,8 +21554,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Houston Christian Huskies kazanır",
-    "minPlay": 1.31,
-    "odds": 1.27,
+    "minPlay": 1.29,
+    "odds": 1.25,
     "unverified": true,
     "rule": "test"
    },
@@ -21865,13 +21618,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917268_1",
-    "pmId": "7917268",
-    "pmIdx": 1,
-    "kind": "side",
+    "key": "HOME",
     "label": "Stonehill Skyhawks kazanır",
-    "minPlay": 1.75,
-    "odds": 1.69,
+    "minPlay": 1.2,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -21934,10 +21684,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "HOME",
-    "label": "Lafayette Leopards kazanır",
-    "minPlay": 1.7,
-    "odds": null,
+    "key": "PM_7917287_0",
+    "pmId": "7917287",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Colgate Raiders kazanır",
+    "minPlay": 1.56,
+    "odds": 1.52,
     "unverified": true,
     "rule": "test"
    },
@@ -22005,7 +21758,7 @@
    "bet": {
     "key": "HOME",
     "label": "Oakland Golden Grizzlies kazanır",
-    "minPlay": 1.66,
+    "minPlay": 1.63,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -22026,103 +21779,8 @@
    "bet": {
     "key": "HOME",
     "label": "Abilene Christian Wildcats kazanır",
-    "minPlay": 1.33,
+    "minPlay": 1.34,
     "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-ohio-bowlgr-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Ohio Bobcats",
-   "away": "Bowling Green Falcons",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917454_1",
-    "pmId": "7917454",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Ohio Bobcats kazanır",
-    "p": 0.63,
-    "est": 1.51,
-    "minPlay": 1.63,
-    "odds": 1.59,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-wmich-akron-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Western Michigan Broncos",
-   "away": "Akron Zips",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917219_1",
-    "pmId": "7917219",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Akron Zips kazanır",
-    "minPlay": 1.35,
-    "odds": 1.31,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-emich-miaoh-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Eastern Michigan Eagles",
-   "away": "Miami (OH) RedHawks",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "Miami (OH) RedHawks kazanır",
-    "minPlay": 1.32,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-buf-kentst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Buffalo Bulls",
-   "away": "Kent State Golden Flashes",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917221_1",
-    "pmId": "7917221",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Kent State Golden Flashes kazanır",
-    "minPlay": 1.44,
-    "odds": 1.4,
     "unverified": true,
     "rule": "test"
    },
@@ -22193,8 +21851,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "William & Mary Tribe kazanır",
-    "minPlay": 1.35,
-    "odds": 1.31,
+    "minPlay": 1.36,
+    "odds": 1.32,
     "unverified": true,
     "rule": "test"
    },
@@ -22241,8 +21899,8 @@
     "pmIdx": 0,
     "kind": "side",
     "label": "Vanderbilt Commodores kazanır",
-    "minPlay": 1.76,
-    "odds": 1.71,
+    "minPlay": 1.75,
+    "odds": 1.69,
     "unverified": true,
     "rule": "test"
    },
@@ -22265,8 +21923,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "LIU Sharks kazanır",
-    "minPlay": 1.76,
-    "odds": 1.71,
+    "minPlay": 1.78,
+    "odds": 1.72,
     "unverified": true,
     "rule": "test"
    },
@@ -22345,6 +22003,30 @@
    "alts": []
   },
   {
+   "id": "pm-cbb-txa-stetsn-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "UT Arlington Mavericks",
+   "away": "Stetson Hatters",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917336_1",
+    "pmId": "7917336",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Stetson Hatters kazanır",
+    "minPlay": 2.02,
+    "odds": 1.96,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cbb-evans-niowa-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -22356,13 +22038,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917351_1",
-    "pmId": "7917351",
-    "pmIdx": 1,
-    "kind": "side",
+    "key": "AWAY",
     "label": "Northern Iowa Panthers kazanır",
-    "minPlay": 1.46,
-    "odds": 1.42,
+    "minPlay": 1.48,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -22403,8 +22082,56 @@
    "bet": {
     "key": "HOME",
     "label": "Liberty Flames kazanır",
-    "minPlay": 1.49,
+    "minPlay": 1.48,
     "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-utsa-templ-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "UTSA Roadrunners",
+   "away": "Temple Owls",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917482_1",
+    "pmId": "7917482",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Temple Owls kazanır",
+    "minPlay": 1.23,
+    "odds": 1.2,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-gast-loulaf-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Georgia State Panthers",
+   "away": "Louisiana-Lafayette Ragin' Cajuns (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917158_1",
+    "pmId": "7917158",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Georgia State Panthers kazanır",
+    "minPlay": 1.46,
+    "odds": 1.42,
     "unverified": true,
     "rule": "test"
    },
@@ -22427,8 +22154,56 @@
     "pmIdx": 0,
     "kind": "side",
     "label": "Miami Hurricanes kazanır",
-    "minPlay": 1.51,
-    "odds": 1.47,
+    "minPlay": 1.5,
+    "odds": 1.46,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-wmich-akron-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Western Michigan Broncos",
+   "away": "Akron Zips",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917219_1",
+    "pmId": "7917219",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Akron Zips kazanır",
+    "minPlay": 1.35,
+    "odds": 1.31,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-buf-kentst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Buffalo Bulls",
+   "away": "Kent State Golden Flashes",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917221_1",
+    "pmId": "7917221",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Kent State Golden Flashes kazanır",
+    "minPlay": 1.47,
+    "odds": 1.43,
     "unverified": true,
     "rule": "test"
    },
@@ -22847,6 +22622,30 @@
    }
   },
   {
+   "id": "pm-cwbb-ewash-dxst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "Eastern Washington Eagles",
+   "away": "Utah Tech Trailblazers (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917150_1",
+    "pmId": "7917150",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "Eastern Washington Eagles kazanır",
+    "minPlay": 1.63,
+    "odds": 1.59,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cwbb-sjst-nmx-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -22860,7 +22659,7 @@
    "bet": {
     "key": "AWAY",
     "label": "New Mexico Lobos (W) kazanır",
-    "minPlay": 1.22,
+    "minPlay": 1.23,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -22881,7 +22680,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Alabama A&M Bulldogs (W) kazanır",
-    "minPlay": 1.7,
+    "minPlay": 1.72,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -22900,13 +22699,34 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917463_0",
-    "pmId": "7917463",
+    "key": "HOME",
+    "label": "Rhode Island Rams kazanır",
+    "minPlay": 1.66,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-lasal-fordm-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "La Salle Explorers",
+   "away": "Fordham Rams (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917465_0",
+    "pmId": "7917465",
     "pmIdx": 0,
     "kind": "side",
-    "label": "George Mason Patriots kazanır",
-    "minPlay": 1.66,
-    "odds": 1.61,
+    "label": "Fordham Rams kazanır",
+    "minPlay": 1.63,
+    "odds": 1.59,
     "unverified": true,
     "rule": "test"
    },
@@ -22926,7 +22746,7 @@
    "bet": {
     "key": "HOME",
     "label": "Grand Canyon Antelopes kazanır",
-    "minPlay": 1.58,
+    "minPlay": 1.6,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -22947,7 +22767,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Wichita State Shockers (W) kazanır",
-    "minPlay": 1.82,
+    "minPlay": 1.84,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -22996,7 +22816,7 @@
     "kind": "side",
     "label": "Stephen F. Austin Lumberjacks kazanır",
     "minPlay": 1.26,
-    "odds": 1.23,
+    "odds": 1.22,
     "unverified": true,
     "rule": "test"
    },
@@ -23014,34 +22834,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
-    "label": "North Alabama Lions (W) kazanır",
-    "minPlay": 1.61,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-toledo-cmich-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T20:00:00Z",
-   "home": "Toledo Rockets",
-   "away": "Central Michigan Chippewas",
-   "dayKey": "2027-01-02",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917217_0",
-    "pmId": "7917217",
-    "pmIdx": 0,
+    "key": "PM_7917291_1",
+    "pmId": "7917291",
+    "pmIdx": 1,
     "kind": "side",
-    "label": "Toledo Rockets kazanır",
-    "minPlay": 1.75,
-    "odds": 1.69,
+    "label": "Lipscomb Bisons kazanır",
+    "minPlay": 1.54,
+    "odds": 1.49,
     "unverified": true,
     "rule": "test"
    },
@@ -23080,10 +22879,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7917345_1",
+    "pmId": "7917345",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "Valparaiso Beacons kazanır",
-    "minPlay": 1.65,
-    "odds": null,
+    "minPlay": 1.63,
+    "odds": 1.59,
     "unverified": true,
     "rule": "test"
    },
@@ -23104,6 +22906,27 @@
     "key": "AWAY",
     "label": "Western Kentucky Hilltoppers (W) kazanır",
     "minPlay": 1.2,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-toledo-cmich-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "Toledo Rockets",
+   "away": "Central Michigan Chippewas",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "HOME",
+    "label": "Toledo Rockets kazanır",
+    "minPlay": 1.76,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -23179,7 +23002,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.695,
+    "p": 0.6965,
     "lowOdds": false,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -23191,11 +23014,11 @@
    },
    "alts": [
     {
-     "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.56
+     "label": "Deplasman kaybetmez (X2)",
+     "minPlay": 1.57
     },
     {
-     "label": "Deplasman kaybetmez (X2)",
+     "label": "Beraberlik olmaz (12)",
      "minPlay": 1.57
     }
    ]
@@ -23255,6 +23078,30 @@
    }
   },
   {
+   "id": "pm-cwbb-nichls-txamc-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:30:00Z",
+   "home": "Nicholls Colonels",
+   "away": "East Texas A&M Lions (W)",
+   "dayKey": "2027-01-02",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917279_1",
+    "pmId": "7917279",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "East Texas A&M Lions kazanır",
+    "minPlay": 1.47,
+    "odds": 1.43,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cbb-flint-smho-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -23295,8 +23142,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Wake Forest Demon Deacons kazanır",
-    "minPlay": 1.82,
-    "odds": 1.77,
+    "minPlay": 1.81,
+    "odds": 1.75,
     "unverified": true,
     "rule": "test"
    },
@@ -23314,58 +23161,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7917312_1",
+    "pmId": "7917312",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "Nebraska Cornhuskers kazanır",
-    "minPlay": 1.75,
-    "odds": null,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cwbb-old-loutch-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Old Dominion Monarchs",
-   "away": "Louisiana Tech Bulldogs (W)",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917155_1",
-    "pmId": "7917155",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "Old Dominion Monarchs kazanır",
-    "minPlay": 1.69,
-    "odds": 1.64,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
-   "id": "pm-cbb-ecar-uab-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "East Carolina Pirates",
-   "away": "UAB Blazers",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917484_1",
-    "pmId": "7917484",
-    "pmIdx": 1,
-    "kind": "side",
-    "label": "UAB Blazers kazanır",
-    "minPlay": 1.46,
-    "odds": 1.42,
+    "minPlay": 1.73,
+    "odds": 1.68,
     "unverified": true,
     "rule": "test"
    },
@@ -23428,15 +23230,10 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917567_0",
-    "pmId": "7917567",
-    "pmIdx": 0,
-    "kind": "side",
+    "key": "HOME",
     "label": "Tulane Green Wave kazanır",
-    "p": 0.675,
-    "est": 1.41,
-    "minPlay": 1.53,
-    "odds": 1.48,
+    "minPlay": 1.55,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -23480,8 +23277,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Arkansas Razorbacks kazanır",
-    "minPlay": 1.39,
-    "odds": 1.35,
+    "minPlay": 1.41,
+    "odds": 1.37,
     "unverified": true,
     "rule": "test"
    },
@@ -23529,7 +23326,7 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Saint Louis Billikens kazanır",
-    "minPlay": 1.3,
+    "minPlay": 1.31,
     "odds": 1.27,
     "unverified": true,
     "rule": "test"
@@ -23553,8 +23350,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "George Washington Revolutionaries kazanır",
-    "minPlay": 1.36,
-    "odds": 1.32,
+    "minPlay": 1.34,
+    "odds": 1.3,
     "unverified": true,
     "rule": "test"
    },
@@ -23582,24 +23379,69 @@
    "alts": []
   },
   {
-   "id": "pm-cbb-ncar-boscol-2027-01-02",
+   "id": "pm-cwbb-old-loutch-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
    "kickoff": "2027-01-02T21:00:00Z",
-   "home": "North Carolina Tar Heels",
-   "away": "Boston College Eagles",
+   "home": "Old Dominion Monarchs",
+   "away": "Louisiana Tech Bulldogs (W)",
    "dayKey": "2027-01-03",
    "date": "2027-01-02",
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_7917123_1",
-    "pmId": "7917123",
+    "key": "PM_7917155_1",
+    "pmId": "7917155",
     "pmIdx": 1,
     "kind": "side",
-    "label": "Boston College Eagles kazanır",
-    "minPlay": 2.04,
-    "odds": 1.98,
+    "label": "Old Dominion Monarchs kazanır",
+    "minPlay": 1.7,
+    "odds": 1.65,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-ecar-uab-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "East Carolina Pirates",
+   "away": "UAB Blazers",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "UAB Blazers kazanır",
+    "minPlay": 1.48,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-tentch-furman-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Tennessee Tech Golden Eagles",
+   "away": "Furman Paladins",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917178_0",
+    "pmId": "7917178",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Tennessee Tech Golden Eagles kazanır",
+    "minPlay": 1.98,
+    "odds": 1.92,
     "unverified": true,
     "rule": "test"
    },
@@ -23623,7 +23465,7 @@
     "kind": "side",
     "label": "James Madison Dukes kazanır",
     "minPlay": 1.26,
-    "odds": 1.23,
+    "odds": 1.22,
     "unverified": true,
     "rule": "test"
    },
@@ -23699,6 +23541,27 @@
    "alts": []
   },
   {
+   "id": "pm-cwbb-rice-templ-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T22:00:00Z",
+   "home": "Rice Owls",
+   "away": "Temple Owls (W)",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "HOME",
+    "label": "Rice Owls kazanır",
+    "minPlay": 1.87,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cwbb-grmbst-pvam-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -23712,7 +23575,7 @@
    "bet": {
     "key": "HOME",
     "label": "Grambling State Tigers kazanır",
-    "minPlay": 1.37,
+    "minPlay": 1.38,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -23733,7 +23596,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Pepperdine Waves (W) kazanır",
-    "minPlay": 1.38,
+    "minPlay": 1.39,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -23828,8 +23691,32 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Tarleton State Texans kazanır",
-    "minPlay": 1.57,
-    "odds": 1.53,
+    "minPlay": 1.56,
+    "odds": 1.52,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-ucrvs-uscb-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T22:00:00Z",
+   "home": "UC Riverside Highlanders",
+   "away": "UC Santa Barbara Gauchos (W)",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917142_0",
+    "pmId": "7917142",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "UC Santa Barbara Gauchos kazanır",
+    "minPlay": 1.39,
+    "odds": 1.35,
     "unverified": true,
     "rule": "test"
    },
@@ -23860,6 +23747,30 @@
    "alts": []
   },
   {
+   "id": "pm-cwbb-csufl-ucirv-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T22:00:00Z",
+   "home": "Cal State Fullerton Titans",
+   "away": "UC Irvine Anteaters (W)",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917143_0",
+    "pmId": "7917143",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "UC Irvine Anteaters kazanır",
+    "minPlay": 1.63,
+    "odds": 1.59,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cwbb-sacst-csu-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -23881,30 +23792,6 @@
    "alts": []
   },
   {
-   "id": "pm-cwbb-cabap-calpol-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T22:00:00Z",
-   "home": "California Baptist Lancers",
-   "away": "Cal Poly Mustangs (W)",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917144_0",
-    "pmId": "7917144",
-    "pmIdx": 0,
-    "kind": "side",
-    "label": "Cal Poly Mustangs kazanır",
-    "minPlay": 1.78,
-    "odds": 1.72,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-hawaii-ucdv-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -23918,7 +23805,7 @@
    "bet": {
     "key": "AWAY",
     "label": "UC Davis Aggies (W) kazanır",
-    "minPlay": 1.79,
+    "minPlay": 1.81,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -24016,12 +23903,7 @@
     "unverified": true,
     "rule": "test"
    },
-   "alts": [
-    {
-     "label": "Florida Gators +2,5 handikap",
-     "minPlay": 1.98
-    }
-   ]
+   "alts": []
   },
   {
    "id": "pm-cbb-ala-mspst-2027-01-02",
@@ -24035,40 +23917,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_8176414_1",
-    "pmId": "8176414",
-    "pmIdx": 1,
-    "kind": "spread",
-    "line": 1.5,
-    "label": "Mississippi State Bulldogs +1,5 handikap",
-    "minPlay": 1.94,
-    "odds": 1.89,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": [
-    {
-     "label": "Alabama Crimson Tide kazanır",
-     "minPlay": 2.02
-    }
-   ]
-  },
-  {
-   "id": "pm-cbb-nichls-txamc-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T23:00:00Z",
-   "home": "Nicholls Colonels",
-   "away": "East Texas A&M Lions",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-02",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "AWAY",
-    "label": "East Texas A&M Lions kazanır",
-    "minPlay": 1.49,
-    "odds": null,
+    "key": "PM_7917239_0",
+    "pmId": "7917239",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Alabama Crimson Tide kazanır",
+    "minPlay": 2.02,
+    "odds": 1.96,
     "unverified": true,
     "rule": "test"
    },
@@ -24086,10 +23941,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "HOME",
+    "key": "PM_7917321_0",
+    "pmId": "7917321",
+    "pmIdx": 0,
+    "kind": "side",
     "label": "UCLA Bruins kazanır",
-    "minPlay": 1.55,
-    "odds": null,
+    "minPlay": 1.54,
+    "odds": 1.49,
     "unverified": true,
     "rule": "test"
    },
@@ -24114,6 +23972,27 @@
     "label": "Richmond Spiders kazanır",
     "minPlay": 1.93,
     "odds": 1.87,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-ind-minnst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T23:00:00Z",
+   "home": "Indiana Hoosiers",
+   "away": "Minnesota Golden Gophers (W)",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-02",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Minnesota Golden Gophers (W) kazanır",
+    "minPlay": 1.35,
+    "odds": null,
     "unverified": true,
     "rule": "test"
    },
@@ -24154,7 +24033,28 @@
    "bet": {
     "key": "HOME",
     "label": "Kansas Jayhawks kazanır",
-    "minPlay": 1.7,
+    "minPlay": 1.72,
+    "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cwbb-kanst-utah-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T00:00:00Z",
+   "home": "Kansas State Wildcats",
+   "away": "Utah Utes (W)",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-03",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "AWAY",
+    "label": "Utah Utes (W) kazanır",
+    "minPlay": 1.72,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -24202,8 +24102,8 @@
     "pmIdx": 0,
     "kind": "side",
     "label": "California-San Diego Tritons kazanır",
-    "minPlay": 1.86,
-    "odds": 1.8,
+    "minPlay": 1.87,
+    "odds": 1.82,
     "unverified": true,
     "rule": "test"
    },
@@ -24245,10 +24145,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "AWAY",
+    "key": "PM_7917134_1",
+    "pmId": "7917134",
+    "pmIdx": 1,
+    "kind": "side",
     "label": "San Francisco Dons kazanır",
-    "minPlay": 1.38,
-    "odds": null,
+    "minPlay": 1.39,
+    "odds": 1.35,
     "unverified": true,
     "rule": "test"
    },
@@ -24266,10 +24169,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "HOME",
+    "key": "PM_7917137_0",
+    "pmId": "7917137",
+    "pmIdx": 0,
+    "kind": "side",
     "label": "Santa Clara Broncos kazanır",
-    "minPlay": 1.5,
-    "odds": null,
+    "minPlay": 1.47,
+    "odds": 1.43,
     "unverified": true,
     "rule": "test"
    },
@@ -24323,30 +24229,6 @@
    "alts": []
   },
   {
-   "id": "pm-cbb-nmx-utep-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-03T01:00:00Z",
-   "home": "New Mexico Lobos",
-   "away": "UTEP Miners",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-03",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7917196_0",
-    "pmId": "7917196",
-    "pmIdx": 0,
-    "kind": "side",
-    "label": "New Mexico Lobos kazanır",
-    "minPlay": 1.27,
-    "odds": 1.23,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cbb-flgc-arlr-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -24382,22 +24264,17 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "PM_8174683_1",
-    "pmId": "8174683",
+    "key": "PM_7917381_1",
+    "pmId": "7917381",
     "pmIdx": 1,
-    "kind": "spread",
-    "line": 2.5,
-    "label": "Iowa State Cyclones +2,5 handikap",
-    "minPlay": 1.7,
-    "odds": 1.65,
+    "kind": "side",
+    "label": "Iowa State Cyclones kazanır",
+    "minPlay": 1.87,
+    "odds": 1.82,
     "unverified": true,
     "rule": "test"
    },
    "alts": [
-    {
-     "label": "Iowa State Cyclones kazanır",
-     "minPlay": 1.87
-    },
     {
      "label": "Iowa State Cyclones -1,5 handikap",
      "minPlay": 1.94
@@ -24474,6 +24351,30 @@
    "alts": []
   },
   {
+   "id": "pm-cbb-nmx-utep-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T01:00:00Z",
+   "home": "New Mexico Lobos",
+   "away": "UTEP Miners",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-03",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917196_0",
+    "pmId": "7917196",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "New Mexico Lobos kazanır",
+    "minPlay": 1.27,
+    "odds": 1.23,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cbb-aubrn-txam-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -24509,16 +24410,40 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "ev": 0.08411717779868555,
+    "ev": 0.08953238891041182,
     "key": "PM_7917914_0",
     "pmId": "7917914",
     "pmIdx": 0,
     "kind": "side",
     "label": "Kings kazanır",
-    "minPlay": 5.71,
-    "odds": 5.71,
+    "minPlay": 5.88,
+    "odds": 5.88,
     "unverified": true,
     "rule": "basket"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-byu-arzst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T03:00:00Z",
+   "home": "BYU Cougars",
+   "away": "Arizona State Sun Devils",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-03",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7917380_0",
+    "pmId": "7917380",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "BYU Cougars kazanır",
+    "minPlay": 1.94,
+    "odds": 1.89,
+    "unverified": true,
+    "rule": "test"
    },
    "alts": []
   },
@@ -24539,8 +24464,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Saint Mary's Gaels kazanır",
-    "minPlay": 1.26,
-    "odds": 1.22,
+    "minPlay": 1.25,
+    "odds": 1.21,
     "unverified": true,
     "rule": "test"
    },
@@ -24563,8 +24488,8 @@
     "pmIdx": 1,
     "kind": "side",
     "label": "Sacramento State Hornets kazanır",
-    "minPlay": 2.02,
-    "odds": 1.96,
+    "minPlay": 2,
+    "odds": 1.94,
     "unverified": true,
     "rule": "test"
    },
@@ -24819,7 +24744,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7136,
+    "p": 0.7129,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -25017,12 +24942,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.685,
+    "p": 0.6834,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
     "minPlay": 1.49,
-    "odds": 1.46,
+    "odds": 1.47,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -25034,7 +24959,7 @@
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.56
+     "minPlay": 1.55
     }
    ]
   },
@@ -25066,11 +24991,11 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.41
+     "minPlay": 1.42
     },
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 2.03
+     "minPlay": 2.01
     }
    ]
   },
@@ -25125,7 +25050,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.71,
+    "p": 0.7085,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -25138,11 +25063,11 @@
    "alts": [
     {
      "label": "Deplasman kaybetmez (X2)",
-     "minPlay": 1.51
+     "minPlay": 1.52
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.66
+     "minPlay": 1.65
     }
    ]
   },
@@ -25161,7 +25086,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8426,
+    "p": 0.8442,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -25178,7 +25103,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.65
+     "minPlay": 1.64
     }
    ]
   },
@@ -25197,7 +25122,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7071,
+    "p": 0.7107,
     "lowOdds": false,
     "key": "12",
     "label": "Beraberlik olmaz (12)",
@@ -25214,7 +25139,7 @@
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
-     "minPlay": 1.68
+     "minPlay": 1.69
     }
    ]
   },
@@ -25449,7 +25374,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.809,
+    "p": 0.8069,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
@@ -25462,11 +25387,11 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.33
+     "minPlay": 1.34
     },
     {
      "label": "MS 1",
-     "minPlay": 1.77
+     "minPlay": 1.79
     }
    ]
   },
@@ -25746,12 +25671,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7828,
+    "p": 0.7959,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.28,
+    "odds": 1.26,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -25759,7 +25684,7 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.43
+     "minPlay": 1.46
     },
     {
      "label": "Deplasman kaybetmez (X2)",
@@ -25979,7 +25904,7 @@
    "bet": {
     "key": "HOME",
     "label": "Davidson Wildcats kazanır",
-    "minPlay": 1.62,
+    "minPlay": 1.63,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26037,12 +25962,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8223,
+    "p": 0.82,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
     "minPlay": 1.3,
-    "odds": 1.21,
+    "odds": 1.22,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -26054,7 +25979,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.86
+     "minPlay": 1.87
     }
    ]
   },
@@ -26145,7 +26070,7 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.8376,
+    "p": 0.835,
     "lowOdds": true,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
@@ -26162,7 +26087,7 @@
     },
     {
      "label": "MS 2",
-     "minPlay": 1.69
+     "minPlay": 1.7
     }
    ]
   },
@@ -26257,6 +26182,30 @@
    }
   },
   {
+   "id": "pm-cbb-vill-george-2027-01-03",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T17:00:00Z",
+   "home": "Villanova Wildcats",
+   "away": "Georgetown Hoyas",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-03",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7935655_0",
+    "pmId": "7935655",
+    "pmIdx": 0,
+    "kind": "side",
+    "label": "Villanova Wildcats kazanır",
+    "minPlay": 1.98,
+    "odds": 1.92,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
    "id": "pm-cwbb-gtech-vir-2027-01-03",
    "sport": "basketball",
    "league": "NCAA",
@@ -26270,7 +26219,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Virginia Cavaliers (W) kazanır",
-    "minPlay": 1.35,
+    "minPlay": 1.36,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26568,10 +26517,13 @@
    "fdDiv": null,
    "sportKey": null,
    "bet": {
-    "key": "HOME",
+    "key": "PM_7935653_0",
+    "pmId": "7935653",
+    "pmIdx": 0,
+    "kind": "side",
     "label": "Green Bay Phoenix kazanır",
-    "minPlay": 1.53,
-    "odds": null,
+    "minPlay": 1.54,
+    "odds": 1.49,
     "unverified": true,
     "rule": "test"
    },
@@ -26591,7 +26543,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Iona Gaels kazanır",
-    "minPlay": 1.75,
+    "minPlay": 1.7,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26612,8 +26564,32 @@
    "bet": {
     "key": "AWAY",
     "label": "Merrimack College Warriors kazanır",
-    "minPlay": 1.45,
+    "minPlay": 1.43,
     "odds": null,
+    "unverified": true,
+    "rule": "test"
+   },
+   "alts": []
+  },
+  {
+   "id": "pm-cbb-mphs-sfl-2027-01-03",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "home": "Memphis Tigers",
+   "away": "South Florida Bulls",
+   "dayKey": "2027-01-03",
+   "date": "2027-01-03",
+   "fdDiv": null,
+   "sportKey": null,
+   "bet": {
+    "key": "PM_7935670_1",
+    "pmId": "7935670",
+    "pmIdx": 1,
+    "kind": "side",
+    "label": "South Florida Bulls kazanır",
+    "minPlay": 1.96,
+    "odds": 1.9,
     "unverified": true,
     "rule": "test"
    },
@@ -26654,7 +26630,7 @@
    "bet": {
     "key": "HOME",
     "label": "Drexel Dragons kazanır",
-    "minPlay": 1.29,
+    "minPlay": 1.31,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26696,7 +26672,7 @@
    "bet": {
     "key": "HOME",
     "label": "Monmouth Hawks kazanır",
-    "minPlay": 1.67,
+    "minPlay": 1.69,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26717,7 +26693,7 @@
    "bet": {
     "key": "AWAY",
     "label": "New Hampshire Wildcats (W) kazanır",
-    "minPlay": 1.35,
+    "minPlay": 1.36,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26738,7 +26714,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Xavier Musketeers (W) kazanır",
-    "minPlay": 1.32,
+    "minPlay": 1.33,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26796,12 +26772,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.9192,
+    "p": 0.9045,
     "lowOdds": true,
     "key": "1X",
     "label": "Ev sahibi kaybetmez (1X)",
     "minPlay": 1.3,
-    "odds": 1.09,
+    "odds": 1.1,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -26813,7 +26789,7 @@
     },
     {
      "label": "MS 1",
-     "minPlay": 1.34
+     "minPlay": 1.38
     }
    ]
   },
@@ -26831,7 +26807,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Northern Kentucky Norse kazanır",
-    "minPlay": 1.37,
+    "minPlay": 1.38,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26852,7 +26828,7 @@
    "bet": {
     "key": "HOME",
     "label": "Northern Illinois Huskies kazanır",
-    "minPlay": 1.55,
+    "minPlay": 1.56,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26894,7 +26870,7 @@
    "bet": {
     "key": "HOME",
     "label": "Connecticut Huskies kazanır",
-    "minPlay": 1.7,
+    "minPlay": 1.73,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26915,7 +26891,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Saint Peter's Peacocks kazanır",
-    "minPlay": 1.3,
+    "minPlay": 1.31,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -26981,7 +26957,7 @@
    "bet": {
     "key": "HOME",
     "label": "Florida Gators kazanır",
-    "minPlay": 1.67,
+    "minPlay": 1.69,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27023,7 +26999,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Tarleton State Texans (W) kazanır",
-    "minPlay": 1.31,
+    "minPlay": 1.34,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27044,7 +27020,7 @@
    "bet": {
     "key": "HOME",
     "label": "North Carolina Tar Heels kazanır",
-    "minPlay": 1.6,
+    "minPlay": 1.61,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27065,7 +27041,7 @@
    "bet": {
     "key": "AWAY",
     "label": "Saint Joseph's Hawks (W) kazanır",
-    "minPlay": 1.34,
+    "minPlay": 1.33,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27086,7 +27062,7 @@
    "bet": {
     "key": "HOME",
     "label": "Drake Bulldogs kazanır",
-    "minPlay": 1.79,
+    "minPlay": 1.81,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27107,7 +27083,7 @@
    "bet": {
     "key": "HOME",
     "label": "Pittsburgh Panthers kazanır",
-    "minPlay": 1.79,
+    "minPlay": 1.81,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27397,30 +27373,6 @@
    "alts": []
   },
   {
-   "id": "pm-cbb-wichst-charlt-2027-01-03",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-03T20:00:00Z",
-   "home": "Wichita State Shockers",
-   "away": "Charlotte 49ers",
-   "dayKey": "2027-01-03",
-   "date": "2027-01-03",
-   "fdDiv": null,
-   "sportKey": null,
-   "bet": {
-    "key": "PM_7935672_0",
-    "pmId": "7935672",
-    "pmIdx": 0,
-    "kind": "side",
-    "label": "Wichita State Shockers kazanır",
-    "minPlay": 1.94,
-    "odds": 1.89,
-    "unverified": true,
-    "rule": "test"
-   },
-   "alts": []
-  },
-  {
    "id": "pm-cwbb-flatl-ntx-2027-01-03",
    "sport": "basketball",
    "league": "NCAA",
@@ -27434,7 +27386,7 @@
    "bet": {
     "key": "AWAY",
     "label": "North Texas Mean Green (W) kazanır",
-    "minPlay": 1.31,
+    "minPlay": 1.3,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27497,7 +27449,7 @@
    "bet": {
     "key": "HOME",
     "label": "Duke Blue Devils kazanır",
-    "minPlay": 1.39,
+    "minPlay": 1.41,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27518,7 +27470,7 @@
    "bet": {
     "key": "HOME",
     "label": "Illinois State Redbirds kazanır",
-    "minPlay": 1.31,
+    "minPlay": 1.32,
     "odds": null,
     "unverified": true,
     "rule": "test"
@@ -27540,12 +27492,12 @@
    "bet": {
     "rule": "piyasa",
     "safe": false,
-    "p": 0.7121,
+    "p": 0.7071,
     "lowOdds": false,
     "key": "X2",
     "label": "Deplasman kaybetmez (X2)",
-    "minPlay": 1.43,
-    "odds": 1.4,
+    "minPlay": 1.44,
+    "odds": 1.42,
     "estOdds": null,
     "value": false,
     "book": "Polymarket"
@@ -27553,7 +27505,7 @@
    "alts": [
     {
      "label": "Beraberlik olmaz (12)",
-     "minPlay": 1.49
+     "minPlay": 1.47
     },
     {
      "label": "Ev sahibi kaybetmez (1X)",
@@ -27655,7 +27607,7 @@
   "test": {
    "done": 2832,
    "won": 1931,
-   "pending": 336,
+   "pending": 346,
    "profit": 50.4
   },
   "basket": {
@@ -27762,10 +27714,10 @@
    "id": "2027-01-02#deger1",
    "type": "deger",
    "dayKey": "2027-01-02",
-   "createdAt": "2027-01-01T18:49:46.876Z",
+   "createdAt": "2027-01-01T19:19:47.357Z",
    "status": "pending",
-   "odds": 3.61,
-   "conf": 0.2978,
+   "odds": 3.51,
+   "conf": 0.3064,
    "legs": [
     {
      "matchId": "fd-SC2-2027-01-02-Queen_of_Sth-Alloa",
@@ -27781,17 +27733,17 @@
      "minPlay": 1.63
     },
     {
-     "matchId": "fd-SP1-2027-01-02-Levante-Valencia",
-     "home": "Levante",
-     "away": "Valencia",
-     "league": "La Liga",
-     "kickoff": "2027-01-02T15:15:00Z",
+     "matchId": "fd-EC-2027-01-02-Sutton-Harrogate",
+     "home": "Sutton",
+     "away": "Harrogate",
+     "league": "National League",
+     "kickoff": "2027-01-02T15:00:00.000Z",
      "date": "2027-01-02",
-     "fdDiv": "SP1",
-     "key": "U25",
-     "label": "2,5 Üst",
-     "odds": 2.16,
-     "minPlay": 2.14
+     "fdDiv": "EC",
+     "key": "MS2",
+     "label": "MS 2",
+     "odds": 2.1,
+     "minPlay": 2.08
     }
    ]
   },
@@ -27799,7 +27751,7 @@
    "id": "2027-01-02#deger2",
    "type": "deger",
    "dayKey": "2027-01-02",
-   "createdAt": "2027-01-01T18:49:46.876Z",
+   "createdAt": "2027-01-01T19:19:47.357Z",
    "status": "pending",
    "odds": 3,
    "conf": 0.3532,
@@ -27823,10 +27775,10 @@
    "id": "2027-01-02#deger3",
    "type": "deger",
    "dayKey": "2027-01-02",
-   "createdAt": "2027-01-01T18:49:46.876Z",
+   "createdAt": "2027-01-01T19:19:47.357Z",
    "status": "pending",
-   "odds": 3.87,
-   "conf": 0.2706,
+   "odds": 3.65,
+   "conf": 0.2882,
    "legs": [
     {
      "matchId": "fd-F1-2027-01-02-Lorient-Auxerre",
@@ -27842,17 +27794,17 @@
      "minPlay": 1.69
     },
     {
-     "matchId": "fd-E0-2027-01-02-Bournemouth-Aston_Villa",
-     "home": "Bournemouth",
-     "away": "Aston Villa",
-     "league": "Premier League",
-     "kickoff": "2027-01-02T17:30:00Z",
+     "matchId": "fd-SP1-2027-01-02-Levante-Valencia",
+     "home": "Levante",
+     "away": "Valencia",
+     "league": "La Liga",
+     "kickoff": "2027-01-02T15:15:00Z",
      "date": "2027-01-02",
-     "fdDiv": "E0",
-     "key": "MS1",
-     "label": "MS 1",
-     "odds": 2.29,
-     "minPlay": 2.28
+     "fdDiv": "SP1",
+     "key": "U25",
+     "label": "2,5 Üst",
+     "odds": 2.16,
+     "minPlay": 2.14
     }
    ]
   }
@@ -28886,164 +28838,6 @@
  ],
  "allMatches": [
   {
-   "id": "pm-cbb-cans-marist-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Canisius Golden Griffins",
-   "away": "Marist Red Foxes",
-   "dayKey": "2027-01-01",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-ncashe-scup-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "UNC Asheville Bulldogs",
-   "away": "USC Upstate Spartans",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "UNC Asheville Bulldogs",
-    "probability": 0.505,
-    "odds": 1.98
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-gardwb-winth-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Gardner-Webb Runnin' Bulldogs",
-   "away": "Winthrop Eagles",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Winthrop Eagles",
-    "probability": 0.685,
-    "odds": 1.46
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-stpete-quin-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Saint Peter's Peacocks",
-   "away": "Quinnipiac Bobcats",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Quinnipiac Bobcats",
-    "probability": 0.645,
-    "odds": 1.55
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-niagra-sacred-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Niagara Purple Eagles",
-   "away": "Sacred Heart Pioneers",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Sacred Heart Pioneers",
-    "probability": 0.705,
-    "odds": 1.42
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-merri-manh-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Merrimack College Warriors",
-   "away": "Manhattan Jaspers",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Merrimack College Warriors",
-    "probability": 0.635,
-    "odds": 1.57
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-hamp-ncat-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Hampton Pirates",
-   "away": "North Carolina A&T Aggies (W)",
-   "dayKey": "2027-01-01",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-tows-stbr-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Towson Tigers",
-   "away": "Stony Brook Seawolves (W)",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Stony Brook Seawolves (W)",
-    "probability": 0.665,
-    "odds": 1.5
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-rider-fair-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Rider Broncs",
-   "away": "Fairfield Stags (W)",
-   "dayKey": "2027-01-01",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-iowa-mst-2027-01-01",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "home": "Iowa Hawkeyes",
-   "away": "Michigan State Spartans (W)",
-   "dayKey": "2027-01-01",
-   "top": {
-    "selection": "Iowa Hawkeyes",
-    "probability": 0.685,
-    "odds": 1.46
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "fd-E0-2027-01-01-Leeds-Everton",
    "sport": "football",
    "league": "Premier League",
@@ -29177,8 +28971,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Monmouth Hawks",
-    "probability": 0.735,
-    "odds": 1.36
+    "probability": 0.725,
+    "odds": 1.38
    },
    "lowOdds": false,
    "pick": null,
@@ -29194,8 +28988,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Quinnipiac Bobcats",
-    "probability": 0.66,
-    "odds": 1.52
+    "probability": 0.675,
+    "odds": 1.48
    },
    "lowOdds": false,
    "pick": null,
@@ -29320,40 +29114,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-south-txs-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T05:00:00Z",
-   "home": "Southern Jaguars",
-   "away": "Texas Southern Tigers",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Texas Southern Tigers",
-    "probability": 0.55,
-    "odds": 1.82
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-hawaii-sjst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T05:00:00Z",
-   "home": "Hawaii Rainbow Warriors",
-   "away": "San Jose State Spartans",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "San Jose State Spartans",
-    "probability": 0.575,
-    "odds": 1.74
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cbb-grmbst-pvam-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -29393,8 +29153,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Morgan State Bears",
-    "probability": 0.72,
-    "odds": 1.39
+    "probability": 0.73,
+    "odds": 1.37
    },
    "lowOdds": false,
    "pick": null,
@@ -29410,6 +29170,40 @@
    "dayKey": "2027-01-02",
    "top": null,
    "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-south-txs-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T05:00:00Z",
+   "home": "Southern Jaguars",
+   "away": "Texas Southern Tigers",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Texas Southern Tigers",
+    "probability": 0.55,
+    "odds": 1.82
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-hawaii-sjst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T05:00:00Z",
+   "home": "Hawaii Rainbow Warriors",
+   "away": "San Jose State Spartans",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "San Jose State Spartans",
+    "probability": 0.57,
+    "odds": 1.75
+   },
+   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -29576,8 +29370,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "MS 1",
-    "probability": 0.658,
-    "odds": 1.52
+    "probability": 0.668,
+    "odds": 1.5
    },
    "lowOdds": false,
    "pick": null,
@@ -30546,8 +30340,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "MS 1",
-    "probability": 0.538,
-    "odds": 1.86
+    "probability": 0.54,
+    "odds": 1.85
    },
    "lowOdds": false,
    "pick": null,
@@ -30695,8 +30489,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Xavier Musketeers",
-    "probability": 0.745,
-    "odds": 1.34
+    "probability": 0.73,
+    "odds": 1.37
    },
    "lowOdds": false,
    "pick": null,
@@ -30712,8 +30506,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Purdue Boilermakers",
-    "probability": 0.765,
-    "odds": 1.31
+    "probability": 0.77,
+    "odds": 1.3
    },
    "lowOdds": false,
    "pick": null,
@@ -30776,8 +30570,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "New Mexico State Aggies",
-    "probability": 0.595,
-    "odds": 1.68
+    "probability": 0.585,
+    "odds": 1.71
    },
    "lowOdds": false,
    "pick": null,
@@ -30806,8 +30600,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Massachusetts-Lowell River Hawks",
-    "probability": 0.715,
-    "odds": 1.4
+    "probability": 0.735,
+    "odds": 1.36
    },
    "lowOdds": false,
    "pick": null,
@@ -30993,8 +30787,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Coastal Carolina Chanticleers",
-    "probability": 0.7,
-    "odds": 1.43
+    "probability": 0.695,
+    "odds": 1.44
    },
    "lowOdds": false,
    "pick": null,
@@ -31010,8 +30804,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Maine Black Bears (W)",
-    "probability": 0.515,
-    "odds": 1.94
+    "probability": 0.51,
+    "odds": 1.96
    },
    "lowOdds": false,
    "pick": null,
@@ -31113,8 +30907,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Mercyhurst Lakers",
-    "probability": 0.665,
-    "odds": 1.5
+    "probability": 0.66,
+    "odds": 1.52
    },
    "lowOdds": false,
    "pick": null,
@@ -31203,8 +30997,25 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Western Michigan Broncos (W)",
-    "probability": 0.665,
-    "odds": 1.5
+    "probability": 0.635,
+    "odds": 1.57
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-bowlgr-ohio-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T18:00:00Z",
+   "home": "Bowling Green Falcons",
+   "away": "Ohio Bobcats (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Ohio Bobcats (W)",
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -31233,8 +31044,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "North Carolina State Wolfpack",
-    "probability": 0.76,
-    "odds": 1.32
+    "probability": 0.765,
+    "odds": 1.31
    },
    "lowOdds": false,
    "pick": null,
@@ -31250,8 +31061,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Austin Peay Governors",
-    "probability": 0.64,
-    "odds": 1.56
+    "probability": 0.62,
+    "odds": 1.61
    },
    "lowOdds": false,
    "pick": null,
@@ -31267,8 +31078,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "UMBC Retrievers",
-    "probability": 0.625,
-    "odds": 1.6
+    "probability": 0.62,
+    "odds": 1.61
    },
    "lowOdds": false,
    "pick": null,
@@ -31335,8 +31146,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "MS 1",
-    "probability": 0.355,
-    "odds": 2.82
+    "probability": 0.358,
+    "odds": 2.79
    },
    "lowOdds": false,
    "pick": null,
@@ -31360,36 +31171,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-utsa-templ-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "UTSA Roadrunners",
-   "away": "Temple Owls",
-   "dayKey": "2027-01-02",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-gast-loulaf-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Georgia State Panthers",
-   "away": "Louisiana-Lafayette Ragin' Cajuns (W)",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Louisiana-Lafayette Ragin' Cajuns (W)",
-    "probability": 0.72,
-    "odds": 1.39
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cwbb-applst-sala-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -31397,12 +31178,8 @@
    "home": "Appalachian State Mountaineers",
    "away": "South Alabama Jaguars (W)",
    "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Appalachian State Mountaineers",
-    "probability": 0.77,
-    "odds": 1.3
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -31459,8 +31236,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Samford Bulldogs (W)",
-    "probability": 0.74,
-    "odds": 1.35
+    "probability": 0.745,
+    "odds": 1.34
    },
    "lowOdds": false,
    "pick": null,
@@ -31515,8 +31292,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "UNC Asheville Bulldogs",
-    "probability": 0.505,
-    "odds": 1.98
+    "probability": 0.515,
+    "odds": 1.94
    },
    "lowOdds": false,
    "pick": null,
@@ -31532,8 +31309,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Navy Midshipmen",
-    "probability": 0.545,
-    "odds": 1.83
+    "probability": 0.54,
+    "odds": 1.85
    },
    "lowOdds": false,
    "pick": null,
@@ -31605,8 +31382,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Duquesne Dukes (W)",
-    "probability": 0.585,
-    "odds": 1.71
+    "probability": 0.575,
+    "odds": 1.74
    },
    "lowOdds": false,
    "pick": null,
@@ -31622,8 +31399,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Saint Louis Billikens",
-    "probability": 0.625,
-    "odds": 1.6
+    "probability": 0.62,
+    "odds": 1.61
    },
    "lowOdds": false,
    "pick": null,
@@ -31699,8 +31476,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Creighton Bluejays",
-    "probability": 0.56,
-    "odds": 1.79
+    "probability": 0.555,
+    "odds": 1.8
    },
    "lowOdds": false,
    "pick": null,
@@ -31716,8 +31493,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Incarnate Word Cardinals",
-    "probability": 0.63,
-    "odds": 1.59
+    "probability": 0.625,
+    "odds": 1.6
    },
    "lowOdds": false,
    "pick": null,
@@ -31806,8 +31583,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Lafayette Leopards",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.615,
+    "odds": 1.63
    },
    "lowOdds": false,
    "pick": null,
@@ -31862,8 +31639,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Eastern Illinois Panthers (W)",
-    "probability": 0.59,
-    "odds": 1.69
+    "probability": 0.595,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -31896,8 +31673,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Oakland Golden Grizzlies",
-    "probability": 0.62,
-    "odds": 1.61
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -31937,8 +31714,12 @@
    "home": "Abilene Christian Wildcats",
    "away": "Jacksonville Dolphins (W)",
    "dayKey": "2027-01-02",
-   "top": null,
-   "lowOdds": true,
+   "top": {
+    "selection": "Abilene Christian Wildcats",
+    "probability": 0.77,
+    "odds": 1.3
+   },
+   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -31965,70 +31746,6 @@
    "dayKey": "2027-01-02",
    "top": null,
    "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-ohio-bowlgr-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Ohio Bobcats",
-   "away": "Bowling Green Falcons",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Bowling Green Falcons",
-    "probability": 0.515,
-    "odds": 1.94
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-wmich-akron-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Western Michigan Broncos",
-   "away": "Akron Zips",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Akron Zips",
-    "probability": 0.765,
-    "odds": 1.31
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-emich-miaoh-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Eastern Michigan Eagles",
-   "away": "Miami (OH) RedHawks",
-   "dayKey": "2027-01-02",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-buf-kentst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T19:00:00Z",
-   "home": "Buffalo Bulls",
-   "away": "Kent State Golden Flashes",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Kent State Golden Flashes",
-    "probability": 0.715,
-    "odds": 1.4
-   },
-   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -32072,8 +31789,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "William & Mary Tribe",
-    "probability": 0.765,
-    "odds": 1.31
+    "probability": 0.76,
+    "odds": 1.32
    },
    "lowOdds": false,
    "pick": null,
@@ -32123,8 +31840,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Vanderbilt Commodores",
-    "probability": 0.585,
-    "odds": 1.71
+    "probability": 0.59,
+    "odds": 1.69
    },
    "lowOdds": false,
    "pick": null,
@@ -32140,8 +31857,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "LIU Sharks",
-    "probability": 0.585,
-    "odds": 1.71
+    "probability": 0.58,
+    "odds": 1.72
    },
    "lowOdds": false,
    "pick": null,
@@ -32221,8 +31938,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Stetson Hatters",
-    "probability": 0.515,
-    "odds": 1.94
+    "probability": 0.51,
+    "odds": 1.96
    },
    "lowOdds": false,
    "pick": null,
@@ -32238,8 +31955,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Northern Iowa Panthers",
-    "probability": 0.705,
-    "odds": 1.42
+    "probability": 0.695,
+    "odds": 1.44
    },
    "lowOdds": false,
    "pick": null,
@@ -32268,8 +31985,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Liberty Flames",
-    "probability": 0.69,
-    "odds": 1.45
+    "probability": 0.695,
+    "odds": 1.44
    },
    "lowOdds": false,
    "pick": null,
@@ -32289,6 +32006,36 @@
    "isPick": false
   },
   {
+   "id": "pm-cbb-utsa-templ-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "UTSA Roadrunners",
+   "away": "Temple Owls",
+   "dayKey": "2027-01-02",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-gast-loulaf-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Georgia State Panthers",
+   "away": "Louisiana-Lafayette Ragin' Cajuns (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Louisiana-Lafayette Ragin' Cajuns (W)",
+    "probability": 0.715,
+    "odds": 1.4
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-cbb-mia-pitt-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -32298,8 +32045,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Miami Hurricanes",
-    "probability": 0.68,
-    "odds": 1.47
+    "probability": 0.685,
+    "odds": 1.46
    },
    "lowOdds": false,
    "pick": null,
@@ -32317,6 +32064,53 @@
     "selection": "Wofford Terriers",
     "probability": 0.5,
     "odds": 2
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-wmich-akron-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Western Michigan Broncos",
+   "away": "Akron Zips",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Akron Zips",
+    "probability": 0.765,
+    "odds": 1.31
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-emich-miaoh-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Eastern Michigan Eagles",
+   "away": "Miami (OH) RedHawks",
+   "dayKey": "2027-01-02",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-buf-kentst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T19:00:00Z",
+   "home": "Buffalo Bulls",
+   "away": "Kent State Golden Flashes",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Kent State Golden Flashes",
+    "probability": 0.7,
+    "odds": 1.43
    },
    "lowOdds": false,
    "pick": null,
@@ -32484,40 +32278,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cwbb-marsh-arkst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T20:00:00Z",
-   "home": "Marshall Thundering Herd",
-   "away": "Arkansas State Red Wolves (W)",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Marshall Thundering Herd",
-    "probability": 0.53,
-    "odds": 1.89
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-gas-soumis-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T20:00:00Z",
-   "home": "Georgia Southern Eagles",
-   "away": "Southern Miss Golden Eagles (W)",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Southern Miss Golden Eagles (W)",
-    "probability": 0.76,
-    "odds": 1.32
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cwbb-ewash-dxst-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -32600,8 +32360,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Alabama A&M Bulldogs (W)",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
    "pick": null,
@@ -32634,8 +32394,25 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Rhode Island Rams",
-    "probability": 0.625,
-    "odds": 1.6
+    "probability": 0.62,
+    "odds": 1.61
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-lasal-fordm-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "La Salle Explorers",
+   "away": "Fordham Rams (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "La Salle Explorers",
+    "probability": 0.565,
+    "odds": 1.77
    },
    "lowOdds": false,
    "pick": null,
@@ -32651,8 +32428,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Grand Canyon Antelopes",
-    "probability": 0.65,
-    "odds": 1.54
+    "probability": 0.645,
+    "odds": 1.55
    },
    "lowOdds": false,
    "pick": null,
@@ -32668,8 +32445,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Wichita State Shockers (W)",
-    "probability": 0.565,
-    "odds": 1.77
+    "probability": 0.56,
+    "odds": 1.79
    },
    "lowOdds": false,
    "pick": null,
@@ -32728,25 +32505,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "North Alabama Lions (W)",
-    "probability": 0.64,
-    "odds": 1.56
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-toledo-cmich-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T20:00:00Z",
-   "home": "Toledo Rockets",
-   "away": "Central Michigan Chippewas",
-   "dayKey": "2027-01-02",
-   "top": {
-    "selection": "Toledo Rockets",
-    "probability": 0.59,
-    "odds": 1.69
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -32775,8 +32535,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Valparaiso Beacons",
-    "probability": 0.625,
-    "odds": 1.6
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -32809,6 +32569,57 @@
    "isPick": false
   },
   {
+   "id": "pm-cwbb-marsh-arkst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "Marshall Thundering Herd",
+   "away": "Arkansas State Red Wolves (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Marshall Thundering Herd",
+    "probability": 0.53,
+    "odds": 1.89
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-gas-soumis-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "Georgia Southern Eagles",
+   "away": "Southern Miss Golden Eagles (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Southern Miss Golden Eagles (W)",
+    "probability": 0.75,
+    "odds": 1.33
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-toledo-cmich-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "Toledo Rockets",
+   "away": "Central Michigan Chippewas",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "Toledo Rockets",
+    "probability": 0.585,
+    "odds": 1.71
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-fl1-tro-ren-2027-01-02",
    "sport": "football",
    "league": "Ligue 1",
@@ -32835,8 +32646,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "MS 1",
-    "probability": 0.35,
-    "odds": 2.86
+    "probability": 0.348,
+    "odds": 2.87
    },
    "lowOdds": false,
    "pick": null,
@@ -32854,6 +32665,23 @@
     "selection": "MS 1",
     "probability": 0.742,
     "odds": 1.3
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-nichls-txamc-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T20:30:00Z",
+   "home": "Nicholls Colonels",
+   "away": "East Texas A&M Lions (W)",
+   "dayKey": "2027-01-02",
+   "top": {
+    "selection": "East Texas A&M Lions (W)",
+    "probability": 0.76,
+    "odds": 1.32
    },
    "lowOdds": false,
    "pick": null,
@@ -32912,8 +32740,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Wake Forest Demon Deacons",
-    "probability": 0.565,
-    "odds": 1.77
+    "probability": 0.57,
+    "odds": 1.75
    },
    "lowOdds": false,
    "pick": null,
@@ -32946,55 +32774,8 @@
    "dayKey": "2027-01-02",
    "top": {
     "selection": "Nebraska Cornhuskers",
-    "probability": 0.59,
-    "odds": 1.69
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-fordm-lasal-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Fordham Rams",
-   "away": "La Salle Explorers",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "Fordham Rams",
-    "probability": 0.64,
-    "odds": 1.56
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-old-loutch-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Old Dominion Monarchs",
-   "away": "Louisiana Tech Bulldogs (W)",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-ecar-uab-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "East Carolina Pirates",
-   "away": "UAB Blazers",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "UAB Blazers",
-    "probability": 0.705,
-    "odds": 1.42
+    "probability": 0.595,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -33010,7 +32791,7 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "East Tennessee State Buccaneers (W)",
-    "probability": 0.76,
+    "probability": 0.755,
     "odds": 1.32
    },
    "lowOdds": false,
@@ -33040,8 +32821,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Idaho State Bengals",
-    "probability": 0.655,
-    "odds": 1.53
+    "probability": 0.645,
+    "odds": 1.55
    },
    "lowOdds": false,
    "pick": null,
@@ -33057,8 +32838,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Idaho Vandals",
-    "probability": 0.685,
-    "odds": 1.46
+    "probability": 0.68,
+    "odds": 1.47
    },
    "lowOdds": false,
    "pick": null,
@@ -33074,8 +32855,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Tulane Green Wave",
-    "probability": 0.675,
-    "odds": 1.48
+    "probability": 0.665,
+    "odds": 1.5
    },
    "lowOdds": false,
    "pick": null,
@@ -33091,8 +32872,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "USC Upstate Spartans (W)",
-    "probability": 0.63,
-    "odds": 1.59
+    "probability": 0.625,
+    "odds": 1.6
    },
    "lowOdds": false,
    "pick": null,
@@ -33108,8 +32889,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Portland Pilots",
-    "probability": 0.515,
-    "odds": 1.94
+    "probability": 0.51,
+    "odds": 1.96
    },
    "lowOdds": false,
    "pick": null,
@@ -33127,113 +32908,6 @@
     "selection": "Pacific Tigers",
     "probability": 0.5,
     "odds": 2
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-msrst-nmxst-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Missouri State Bears",
-   "away": "New Mexico State Aggies",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "New Mexico State Aggies",
-    "probability": 0.77,
-    "odds": 1.3
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-ncat-char-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "North Carolina A&T Aggies",
-   "away": "Charleston Cougars",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-missr-ark-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Missouri Tigers",
-   "away": "Arkansas Razorbacks",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "Arkansas Razorbacks",
-    "probability": 0.74,
-    "odds": 1.35
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-utah-ucf-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Utah Utes",
-   "away": "UCF Knights",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-stbon-stlou-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "St. Bonaventure Bonnies",
-   "away": "Saint Louis Billikens",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-stjoe-geows-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Saint Joseph's Hawks",
-   "away": "George Washington Revolutionaries",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "George Washington Revolutionaries",
-    "probability": 0.755,
-    "odds": 1.32
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-umass-akron-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T21:00:00Z",
-   "home": "Massachusetts Minutemen",
-   "away": "Akron Zips (W)",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "Massachusetts Minutemen",
-    "probability": 0.76,
-    "odds": 1.32
    },
    "lowOdds": false,
    "pick": null,
@@ -33283,6 +32957,143 @@
    "isPick": false
   },
   {
+   "id": "pm-cbb-msrst-nmxst-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Missouri State Bears",
+   "away": "New Mexico State Aggies",
+   "dayKey": "2027-01-03",
+   "top": {
+    "selection": "New Mexico State Aggies",
+    "probability": 0.77,
+    "odds": 1.3
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-ncat-char-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "North Carolina A&T Aggies",
+   "away": "Charleston Cougars",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-missr-ark-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Missouri Tigers",
+   "away": "Arkansas Razorbacks",
+   "dayKey": "2027-01-03",
+   "top": {
+    "selection": "Arkansas Razorbacks",
+    "probability": 0.73,
+    "odds": 1.37
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-utah-ucf-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Utah Utes",
+   "away": "UCF Knights",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-stbon-stlou-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "St. Bonaventure Bonnies",
+   "away": "Saint Louis Billikens",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-stjoe-geows-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Saint Joseph's Hawks",
+   "away": "George Washington Revolutionaries",
+   "dayKey": "2027-01-03",
+   "top": {
+    "selection": "George Washington Revolutionaries",
+    "probability": 0.77,
+    "odds": 1.3
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-umass-akron-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Massachusetts Minutemen",
+   "away": "Akron Zips (W)",
+   "dayKey": "2027-01-03",
+   "top": {
+    "selection": "Massachusetts Minutemen",
+    "probability": 0.755,
+    "odds": 1.32
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-old-loutch-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "Old Dominion Monarchs",
+   "away": "Louisiana Tech Bulldogs (W)",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-ecar-uab-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T21:00:00Z",
+   "home": "East Carolina Pirates",
+   "away": "UAB Blazers",
+   "dayKey": "2027-01-03",
+   "top": {
+    "selection": "UAB Blazers",
+    "probability": 0.695,
+    "odds": 1.44
+   },
+   "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
    "id": "pm-cbb-ncar-boscol-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -33291,9 +33102,9 @@
    "away": "Boston College Eagles",
    "dayKey": "2027-01-03",
    "top": {
-    "selection": "Boston College Eagles",
-    "probability": 0.505,
-    "odds": 1.98
+    "selection": "North Carolina Tar Heels",
+    "probability": 0.5,
+    "odds": 2
    },
    "lowOdds": false,
    "pick": null,
@@ -33309,8 +33120,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Tennessee Tech Golden Eagles",
-    "probability": 0.525,
-    "odds": 1.9
+    "probability": 0.52,
+    "odds": 1.92
    },
    "lowOdds": false,
    "pick": null,
@@ -33365,8 +33176,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Nevada Wolf Pack (W)",
-    "probability": 0.77,
-    "odds": 1.3
+    "probability": 0.765,
+    "odds": 1.31
    },
    "lowOdds": false,
    "pick": null,
@@ -33399,8 +33210,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Grambling State Tigers",
-    "probability": 0.75,
-    "odds": 1.33
+    "probability": 0.745,
+    "odds": 1.34
    },
    "lowOdds": false,
    "pick": null,
@@ -33429,8 +33240,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Pepperdine Waves (W)",
-    "probability": 0.745,
-    "odds": 1.34
+    "probability": 0.74,
+    "odds": 1.35
    },
    "lowOdds": false,
    "pick": null,
@@ -33467,6 +33278,32 @@
     "odds": 1.6
    },
    "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-nw-usc-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T22:00:00Z",
+   "home": "Northwestern Wildcats",
+   "away": "USC Trojans (W)",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cwbb-wisc-wash-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-02T22:00:00Z",
+   "home": "Wisconsin Badgers",
+   "away": "Washington Huskies (W)",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -33514,8 +33351,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Tarleton State Texans",
-    "probability": 0.655,
-    "odds": 1.53
+    "probability": 0.66,
+    "odds": 1.52
    },
    "lowOdds": false,
    "pick": null,
@@ -33528,32 +33365,6 @@
    "kickoff": "2027-01-02T22:00:00Z",
    "home": "Indiana State Sycamores",
    "away": "Illinois State Redbirds",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-nw-usc-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T22:00:00Z",
-   "home": "Northwestern Wildcats",
-   "away": "USC Trojans (W)",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cwbb-wisc-wash-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T22:00:00Z",
-   "home": "Wisconsin Badgers",
-   "away": "Washington Huskies (W)",
    "dayKey": "2027-01-03",
    "top": null,
    "lowOdds": true,
@@ -33596,8 +33407,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Utah Valley Wolverines",
-    "probability": 0.63,
-    "odds": 1.59
+    "probability": 0.625,
+    "odds": 1.6
    },
    "lowOdds": false,
    "pick": null,
@@ -33652,8 +33463,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "UC Davis Aggies (W)",
-    "probability": 0.575,
-    "odds": 1.74
+    "probability": 0.57,
+    "odds": 1.75
    },
    "lowOdds": false,
    "pick": null,
@@ -33669,8 +33480,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "LIU Sharks (W)",
-    "probability": 0.535,
-    "odds": 1.87
+    "probability": 0.53,
+    "odds": 1.89
    },
    "lowOdds": false,
    "pick": null,
@@ -33771,23 +33582,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-nichls-txamc-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-02T23:00:00Z",
-   "home": "Nicholls Colonels",
-   "away": "East Texas A&M Lions",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "East Texas A&M Lions",
-    "probability": 0.69,
-    "odds": 1.45
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cbb-ucla-mary-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -33797,8 +33591,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "UCLA Bruins",
-    "probability": 0.665,
-    "odds": 1.5
+    "probability": 0.67,
+    "odds": 1.49
    },
    "lowOdds": false,
    "pick": null,
@@ -33829,8 +33623,12 @@
    "home": "Indiana Hoosiers",
    "away": "Minnesota Golden Gophers (W)",
    "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
+   "top": {
+    "selection": "Minnesota Golden Gophers (W)",
+    "probability": 0.765,
+    "odds": 1.31
+   },
+   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -33904,23 +33702,10 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Kansas Jayhawks",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-cbb-duq-vcu-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-03T00:00:00Z",
-   "home": "Duquesne Dukes",
-   "away": "VCU Rams",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -33955,19 +33740,6 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-neast-ncw-2027-01-02",
-   "sport": "basketball",
-   "league": "NCAA",
-   "kickoff": "2027-01-03T00:00:00Z",
-   "home": "Northeastern Huskies",
-   "away": "UNCW Seahawks",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-nba-min-ind-2027-01-02",
    "sport": "basketball",
    "league": "NBA",
@@ -33998,6 +33770,32 @@
     "odds": 1.34
    },
    "lowOdds": false,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-neast-ncw-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T00:00:00Z",
+   "home": "Northeastern Huskies",
+   "away": "UNCW Seahawks",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-duq-vcu-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T00:00:00Z",
+   "home": "Duquesne Dukes",
+   "away": "VCU Rams",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -34041,8 +33839,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "San Francisco Dons",
-    "probability": 0.745,
-    "odds": 1.34
+    "probability": 0.74,
+    "odds": 1.35
    },
    "lowOdds": false,
    "pick": null,
@@ -34058,8 +33856,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Santa Clara Broncos",
-    "probability": 0.685,
-    "odds": 1.46
+    "probability": 0.7,
+    "odds": 1.43
    },
    "lowOdds": false,
    "pick": null,
@@ -34096,25 +33894,29 @@
    "isPick": false
   },
   {
-   "id": "pm-cbb-nmx-utep-2027-01-02",
+   "id": "pm-nba-lal-chi-2027-01-02",
    "sport": "basketball",
-   "league": "NCAA",
+   "league": "NBA",
    "kickoff": "2027-01-03T01:00:00Z",
-   "home": "New Mexico Lobos",
-   "away": "UTEP Miners",
+   "home": "Lakers",
+   "away": "Bulls",
    "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
+   "top": {
+    "selection": "Lakers",
+    "probability": 0.695,
+    "odds": 1.44
+   },
+   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
   {
-   "id": "pm-cbb-gcan-ucdv-2027-01-02",
+   "id": "pm-nba-uta-okc-2027-01-02",
    "sport": "basketball",
-   "league": "NCAA",
+   "league": "NBA",
    "kickoff": "2027-01-03T01:00:00Z",
-   "home": "Grand Canyon Antelopes",
-   "away": "UC Davis Aggies",
+   "home": "Jazz",
+   "away": "Thunder",
    "dayKey": "2027-01-03",
    "top": null,
    "lowOdds": true,
@@ -34221,36 +34023,6 @@
    "isPick": false
   },
   {
-   "id": "pm-nba-lal-chi-2027-01-02",
-   "sport": "basketball",
-   "league": "NBA",
-   "kickoff": "2027-01-03T01:00:00Z",
-   "home": "Lakers",
-   "away": "Bulls",
-   "dayKey": "2027-01-03",
-   "top": {
-    "selection": "Lakers",
-    "probability": 0.695,
-    "odds": 1.44
-   },
-   "lowOdds": false,
-   "pick": null,
-   "isPick": false
-  },
-  {
-   "id": "pm-nba-uta-okc-2027-01-02",
-   "sport": "basketball",
-   "league": "NBA",
-   "kickoff": "2027-01-03T01:00:00Z",
-   "home": "Jazz",
-   "away": "Thunder",
-   "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
-   "pick": null,
-   "isPick": false
-  },
-  {
    "id": "pm-cwbb-nebr-ucla-2027-01-02",
    "sport": "basketball",
    "league": "NCAA",
@@ -34291,6 +34063,32 @@
    "kickoff": "2027-01-03T01:00:00Z",
    "home": "Northern Colorado Bears",
    "away": "Montana State Bobcats",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-nmx-utep-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T01:00:00Z",
+   "home": "New Mexico Lobos",
+   "away": "UTEP Miners",
+   "dayKey": "2027-01-03",
+   "top": null,
+   "lowOdds": true,
+   "pick": null,
+   "isPick": false
+  },
+  {
+   "id": "pm-cbb-gcan-ucdv-2027-01-02",
+   "sport": "basketball",
+   "league": "NCAA",
+   "kickoff": "2027-01-03T01:00:00Z",
+   "home": "Grand Canyon Antelopes",
+   "away": "UC Davis Aggies",
    "dayKey": "2027-01-03",
    "top": null,
    "lowOdds": true,
@@ -34354,8 +34152,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "BYU Cougars",
-    "probability": 0.525,
-    "odds": 1.9
+    "probability": 0.53,
+    "odds": 1.89
    },
    "lowOdds": false,
    "pick": null,
@@ -34414,8 +34212,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Sacramento State Hornets",
-    "probability": 0.51,
-    "odds": 1.96
+    "probability": 0.515,
+    "odds": 1.94
    },
    "lowOdds": false,
    "pick": null,
@@ -34512,7 +34310,7 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.417,
+    "probability": 0.416,
     "odds": 2.4
    },
    "lowOdds": false,
@@ -34580,8 +34378,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.345,
-    "odds": 2.9
+    "probability": 0.342,
+    "odds": 2.93
    },
    "lowOdds": false,
    "pick": null,
@@ -34597,8 +34395,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.497,
-    "odds": 2.01
+    "probability": 0.492,
+    "odds": 2.03
    },
    "lowOdds": false,
    "pick": null,
@@ -34631,8 +34429,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 2",
-    "probability": 0.385,
-    "odds": 2.6
+    "probability": 0.382,
+    "odds": 2.62
    },
    "lowOdds": false,
    "pick": null,
@@ -34648,8 +34446,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.619,
-    "odds": 1.61
+    "probability": 0.623,
+    "odds": 1.6
    },
    "lowOdds": false,
    "pick": null,
@@ -34665,8 +34463,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 2",
-    "probability": 0.394,
-    "odds": 2.54
+    "probability": 0.396,
+    "odds": 2.53
    },
    "lowOdds": false,
    "pick": null,
@@ -34746,8 +34544,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.578,
-    "odds": 1.73
+    "probability": 0.569,
+    "odds": 1.76
    },
    "lowOdds": false,
    "pick": null,
@@ -34946,8 +34744,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Davidson Wildcats",
-    "probability": 0.635,
-    "odds": 1.57
+    "probability": 0.63,
+    "odds": 1.59
    },
    "lowOdds": false,
    "pick": null,
@@ -34963,8 +34761,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.582,
-    "odds": 1.72
+    "probability": 0.578,
+    "odds": 1.73
    },
    "lowOdds": false,
    "pick": null,
@@ -34997,8 +34795,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 2",
-    "probability": 0.548,
-    "odds": 1.82
+    "probability": 0.545,
+    "odds": 1.83
    },
    "lowOdds": false,
    "pick": null,
@@ -35048,8 +34846,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 2",
-    "probability": 0.604,
-    "odds": 1.66
+    "probability": 0.6,
+    "odds": 1.67
    },
    "lowOdds": false,
    "pick": null,
@@ -35099,8 +34897,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Villanova Wildcats",
-    "probability": 0.515,
-    "odds": 1.94
+    "probability": 0.52,
+    "odds": 1.92
    },
    "lowOdds": false,
    "pick": null,
@@ -35129,8 +34927,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Virginia Cavaliers (W)",
-    "probability": 0.765,
-    "odds": 1.31
+    "probability": 0.755,
+    "odds": 1.32
    },
    "lowOdds": false,
    "pick": null,
@@ -35231,8 +35029,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Green Bay Phoenix",
-    "probability": 0.675,
-    "odds": 1.48
+    "probability": 0.67,
+    "odds": 1.49
    },
    "lowOdds": false,
    "pick": null,
@@ -35248,8 +35046,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Iona Gaels",
-    "probability": 0.59,
-    "odds": 1.69
+    "probability": 0.605,
+    "odds": 1.65
    },
    "lowOdds": false,
    "pick": null,
@@ -35265,8 +35063,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Merrimack College Warriors",
-    "probability": 0.71,
-    "odds": 1.41
+    "probability": 0.72,
+    "odds": 1.39
    },
    "lowOdds": false,
    "pick": null,
@@ -35282,8 +35080,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "South Florida Bulls",
-    "probability": 0.505,
-    "odds": 1.98
+    "probability": 0.525,
+    "odds": 1.9
    },
    "lowOdds": false,
    "pick": null,
@@ -35342,8 +35140,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "UNCW Seahawks (W)",
-    "probability": 0.535,
-    "odds": 1.87
+    "probability": 0.53,
+    "odds": 1.89
    },
    "lowOdds": false,
    "pick": null,
@@ -35359,8 +35157,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Monmouth Hawks",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.61,
+    "odds": 1.64
    },
    "lowOdds": false,
    "pick": null,
@@ -35389,8 +35187,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "New Hampshire Wildcats (W)",
-    "probability": 0.765,
-    "odds": 1.31
+    "probability": 0.76,
+    "odds": 1.32
    },
    "lowOdds": false,
    "pick": null,
@@ -35449,8 +35247,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.763,
-    "odds": 1.31
+    "probability": 0.739,
+    "odds": 1.35
    },
    "lowOdds": false,
    "pick": null,
@@ -35466,8 +35264,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Northern Kentucky Norse",
-    "probability": 0.75,
-    "odds": 1.33
+    "probability": 0.745,
+    "odds": 1.34
    },
    "lowOdds": false,
    "pick": null,
@@ -35496,8 +35294,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Northern Illinois Huskies",
-    "probability": 0.665,
-    "odds": 1.5
+    "probability": 0.66,
+    "odds": 1.52
    },
    "lowOdds": false,
    "pick": null,
@@ -35526,8 +35324,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Connecticut Huskies",
-    "probability": 0.605,
-    "odds": 1.65
+    "probability": 0.595,
+    "odds": 1.68
    },
    "lowOdds": false,
    "pick": null,
@@ -35559,9 +35357,9 @@
    "away": "UNC Asheville Bulldogs",
    "dayKey": "2027-01-03",
    "top": {
-    "selection": "Winthrop Eagles",
-    "probability": 0.5,
-    "odds": 2
+    "selection": "UNC Asheville Bulldogs",
+    "probability": 0.505,
+    "odds": 1.98
    },
    "lowOdds": false,
    "pick": null,
@@ -35650,8 +35448,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Florida Gators",
-    "probability": 0.615,
-    "odds": 1.63
+    "probability": 0.61,
+    "odds": 1.64
    },
    "lowOdds": false,
    "pick": null,
@@ -35678,8 +35476,12 @@
    "home": "Stetson Hatters",
    "away": "Tarleton State Texans (W)",
    "dayKey": "2027-01-03",
-   "top": null,
-   "lowOdds": true,
+   "top": {
+    "selection": "Tarleton State Texans (W)",
+    "probability": 0.77,
+    "odds": 1.3
+   },
+   "lowOdds": false,
    "pick": null,
    "isPick": false
   },
@@ -35706,8 +35508,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "North Carolina Tar Heels",
-    "probability": 0.645,
-    "odds": 1.55
+    "probability": 0.64,
+    "odds": 1.56
    },
    "lowOdds": false,
    "pick": null,
@@ -35721,12 +35523,8 @@
    "home": "George Washington Revolutionaries",
    "away": "Saint Joseph's Hawks (W)",
    "dayKey": "2027-01-03",
-   "top": {
-    "selection": "Saint Joseph's Hawks (W)",
-    "probability": 0.77,
-    "odds": 1.3
-   },
-   "lowOdds": false,
+   "top": null,
+   "lowOdds": true,
    "pick": null,
    "isPick": false
   },
@@ -35740,8 +35538,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Drake Bulldogs",
-    "probability": 0.575,
-    "odds": 1.74
+    "probability": 0.57,
+    "odds": 1.75
    },
    "lowOdds": false,
    "pick": null,
@@ -35757,8 +35555,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Pittsburgh Panthers",
-    "probability": 0.575,
-    "odds": 1.74
+    "probability": 0.57,
+    "odds": 1.75
    },
    "lowOdds": false,
    "pick": null,
@@ -35927,8 +35725,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Wichita State Shockers",
-    "probability": 0.53,
-    "odds": 1.89
+    "probability": 0.535,
+    "odds": 1.87
    },
    "lowOdds": false,
    "pick": null,
@@ -35944,8 +35742,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "South Carolina Gamecocks",
-    "probability": 0.545,
-    "odds": 1.83
+    "probability": 0.54,
+    "odds": 1.85
    },
    "lowOdds": false,
    "pick": null,
@@ -36013,8 +35811,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Duke Blue Devils",
-    "probability": 0.74,
-    "odds": 1.35
+    "probability": 0.73,
+    "odds": 1.37
    },
    "lowOdds": false,
    "pick": null,
@@ -36073,8 +35871,8 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "Stanford Cardinal",
-    "probability": 0.53,
-    "odds": 1.89
+    "probability": 0.535,
+    "odds": 1.87
    },
    "lowOdds": false,
    "pick": null,
@@ -36141,7 +35939,7 @@
    "dayKey": "2027-01-03",
    "top": {
     "selection": "MS 1",
-    "probability": 0.617,
+    "probability": 0.619,
     "odds": 1.62
    },
    "lowOdds": false,
@@ -36151,14 +35949,14 @@
  ],
  "unmatched": 2,
  "stats": {
-  "evaluated": 458,
-  "withOdds": 458,
+  "evaluated": 448,
+  "withOdds": 448,
   "modelled": 161,
   "filtered": 0,
   "thin": 0,
   "byEvaluated": {
    "football": 155,
-   "basketball": 303
+   "basketball": 293
   },
   "knownToday": {
    "football": 3,
@@ -36188,7 +35986,7 @@
   },
   "Polymarket": {
    "ok": true,
-   "info": "600 maç, 108 tanesi eşleşti, 349 tanesi yeni eklendi"
+   "info": "589 maç, 107 tanesi eşleşti, 339 tanesi yeni eklendi"
   },
   "TheSportsDB (maç sayımı)": {
    "ok": true,
@@ -36208,15 +36006,15 @@
   },
   "NBA sonuçları (Polymarket kapanmış maçlar)": {
    "ok": true,
-   "info": "569 biten maç (6 sorgu), 0 alt/üst seçimi; DraftKings NBA 6 maç; {\"aday\":16,\"takim\":0,\"dkYok\":10,\"az\":0,\"oran\":6}; wizards-spurs 216.5 beklenen 217.7 q0.51 | pistons-magic 212.5 beklenen 209.3 q0.52 | raptors-clippers 218.5 beklenen 221.3 q0.52 | bucks-76ers 229.5 beklenen 222.5 q0.55 | rockets-mavericks 219.5 beklenen 226.4 q0.55 | jazz-celtics 225.5 beklenen 239.1 q0.60"
+   "info": "569 biten maç (6 sorgu), 0 alt/üst seçimi; DraftKings NBA 6 maç; {\"aday\":16,\"takim\":0,\"dkYok\":11,\"az\":0,\"oran\":5}; wizards-spurs 216.5 beklenen 217.7 q0.51 | pistons-magic 212.5 beklenen 209.3 q0.52 | raptors-clippers 218.5 beklenen 221.3 q0.52 | bucks-76ers 229.5 beklenen 222.5 q0.55 | rockets-mavericks 219.5 beklenen 226.4 q0.55"
   },
   "Voleybol (Polymarket)": {
    "ok": true,
-   "info": "8 açık etkinlik, 0 seçim {\"cokdusukoran\":1,\"toplampazariyok\":2,\"fiyatyok\":5}"
+   "info": "8 açık etkinlik, 0 seçim {\"cokdusukoran\":1,\"fiyatyok\":7}"
   },
   "Canlı maçlar (Polymarket)": {
    "ok": true,
-   "info": "22 canlı etkinlik, 4 tahmin"
+   "info": "31 canlı etkinlik, 10 tahmin"
   },
   "API-Football (sakat/cezalı)": {
    "ok": false,
@@ -36224,7 +36022,7 @@
   }
  },
  "everyMatch": {
-  "pending": 2099,
+  "pending": 2096,
   "done": 2860,
   "motor": 0.5746,
   "piyasa": 0.576,
